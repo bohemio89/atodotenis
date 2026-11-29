@@ -78547,7 +78547,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T00:00:48.533Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|San Salvador (El Salvador)",
   "tier": "challenger_50",
   "importante": false,
@@ -78555,11 +78555,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-29T00:00:43.876226Z",
-   "age_seconds": 4,
-   "changing_sources_count": 2,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "accepted_at": "2026-11-29T00:44:48.169801Z",
+   "age_seconds": 37,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -78567,34 +78567,36 @@
    },
    "games": [
     [
-     4
+     7,
+     1
     ],
     [
-     1
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
     "0",
-    "30"
+    "0"
    ],
-   "received_at": "2026-11-29T00:00:43.679327Z",
-   "sequence": 35,
-   "server": 2,
+   "received_at": "2026-11-29T00:44:47.951045Z",
+   "sequence": 92,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-11-29T00:00:43.876220Z",
+   "timestamp": "2026-11-29T00:45:20.911929Z",
    "puntos": [
     "0",
-    "30"
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -78603,8 +78605,8 @@
   "id": 225878,
   "tour": "challenger_doubles",
   "torneo": "San Salvador (El Salvador)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "San Salvador - Final",
+  "rondaCod": "F",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -78630,9 +78632,9 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
-  "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "estado": "cancelado",
+  "motivo": "walkover",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|San Salvador (El Salvador)",
   "tier": "challenger_50",
   "importante": false
@@ -78641,31 +78643,78 @@
   "id": 225883,
   "tour": "challenger",
   "torneo": "Playford 2",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Playford 2 - Final",
+  "rondaCod": "F",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-11-29T00:30:00Z",
+  "horario": "2026-11-29T00:45:00Z",
   "j1": {
-   "id": 842,
-   "nombre": "Dane Sweeny",
-   "pais": "aus",
-   "ranking": 123
-  },
-  "j2": {
    "id": 117,
    "nombre": "Tristan Schoolkate",
    "pais": "aus",
    "ranking": 143
   },
+  "j2": {
+   "id": 842,
+   "nombre": "Dane Sweeny",
+   "pais": "aus",
+   "ranking": 123
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Playford 2",
   "tier": "challenger_75",
-  "importante": false
+  "importante": true,
+  "torneoId": "3191",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-29T00:45:09.648222Z",
+   "age_seconds": 15,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "40",
+    "15"
+   ],
+   "received_at": "2026-11-29T00:45:09.522889Z",
+   "sequence": 11,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-11-29T00:45:19.331784Z",
+   "puntos": [
+    "40",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "225903": {
   "id": 225903,
@@ -78692,7 +78741,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Yokohama",
   "tier": "challenger_75",
   "importante": true
@@ -78918,7 +78967,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Ankara (Turkey) - Qualification",
   "tier": "challenger_50",
   "importante": false
@@ -78927,8 +78976,8 @@
   "id": 225928,
   "tour": "challenger",
   "torneo": "Hersonissos 4",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Hersonissos 4 - Final",
+  "rondaCod": "F",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -78948,17 +78997,17 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Hersonissos 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": true
  },
  "225929": {
   "id": 225929,
   "tour": "challenger_doubles",
   "torneo": "Chisinau 2 (Moldova)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Chisinau 2 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -78986,7 +79035,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.986Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": null,
   "importante": false
@@ -78995,8 +79044,8 @@
   "id": 225930,
   "tour": "challenger_doubles",
   "torneo": "Chisinau 2 (Moldova)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Chisinau 2 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79024,7 +79073,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": null,
   "importante": false
@@ -79033,8 +79082,8 @@
   "id": 225931,
   "tour": "challenger_doubles",
   "torneo": "Chisinau 2 (Moldova)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Chisinau 2 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79062,7 +79111,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": null,
   "importante": false
@@ -79071,8 +79120,8 @@
   "id": 225932,
   "tour": "challenger_doubles",
   "torneo": "Chisinau 2 (Moldova)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Chisinau 2 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79100,7 +79149,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": null,
   "importante": false
@@ -79109,8 +79158,8 @@
   "id": 225933,
   "tour": "challenger_doubles",
   "torneo": "Chisinau 2 (Moldova)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Chisinau 2 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79138,7 +79187,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": null,
   "importante": false
@@ -79147,8 +79196,8 @@
   "id": 225934,
   "tour": "challenger_doubles",
   "torneo": "Chisinau 2 (Moldova)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Chisinau 2 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79176,7 +79225,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": null,
   "importante": false
@@ -79185,8 +79234,8 @@
   "id": 225935,
   "tour": "challenger_doubles",
   "torneo": "Chisinau 2 (Moldova)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Chisinau 2 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79214,7 +79263,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": null,
   "importante": false
@@ -79223,8 +79272,8 @@
   "id": 225936,
   "tour": "challenger_doubles",
   "torneo": "Chisinau 2 (Moldova)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Chisinau 2 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79252,7 +79301,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": null,
   "importante": false
@@ -79261,8 +79310,8 @@
   "id": 225937,
   "tour": "challenger_doubles",
   "torneo": "Hersonissos 5",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Hersonissos 5 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79290,7 +79339,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": null,
   "importante": false
@@ -79299,8 +79348,8 @@
   "id": 225938,
   "tour": "challenger_doubles",
   "torneo": "Hersonissos 5",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Hersonissos 5 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79328,7 +79377,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": null,
   "importante": false
@@ -79337,8 +79386,8 @@
   "id": 225939,
   "tour": "challenger_doubles",
   "torneo": "Hersonissos 5",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Hersonissos 5 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79366,7 +79415,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": null,
   "importante": false
@@ -79375,8 +79424,8 @@
   "id": 225940,
   "tour": "challenger_doubles",
   "torneo": "Hersonissos 5",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Hersonissos 5 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79404,7 +79453,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": null,
   "importante": false
@@ -79413,8 +79462,8 @@
   "id": 225941,
   "tour": "challenger_doubles",
   "torneo": "Hersonissos 5",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Hersonissos 5 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79442,7 +79491,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": null,
   "importante": false
@@ -79451,8 +79500,8 @@
   "id": 225942,
   "tour": "challenger_doubles",
   "torneo": "Hersonissos 5",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Hersonissos 5 - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79480,7 +79529,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": null,
   "importante": false
@@ -79489,8 +79538,8 @@
   "id": 225943,
   "tour": "challenger_doubles",
   "torneo": "Soma Bay",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Soma Bay - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79518,7 +79567,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": null,
   "importante": false
@@ -79527,8 +79576,8 @@
   "id": 225944,
   "tour": "challenger_doubles",
   "torneo": "Soma Bay",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Soma Bay - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79556,7 +79605,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": null,
   "importante": false
@@ -79565,8 +79614,8 @@
   "id": 225945,
   "tour": "challenger_doubles",
   "torneo": "Soma Bay",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Soma Bay - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79594,7 +79643,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": null,
   "importante": false
@@ -79603,8 +79652,8 @@
   "id": 225946,
   "tour": "challenger_doubles",
   "torneo": "Soma Bay",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Soma Bay - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79632,7 +79681,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": null,
   "importante": false
@@ -79641,8 +79690,8 @@
   "id": 225947,
   "tour": "challenger_doubles",
   "torneo": "Soma Bay",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Soma Bay - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79670,7 +79719,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": null,
   "importante": false
@@ -79679,8 +79728,8 @@
   "id": 225948,
   "tour": "challenger_doubles",
   "torneo": "Soma Bay",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Soma Bay - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79708,7 +79757,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": null,
   "importante": false
@@ -79717,8 +79766,8 @@
   "id": 225949,
   "tour": "challenger_doubles",
   "torneo": "Soma Bay",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Soma Bay - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79746,7 +79795,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": null,
   "importante": false
@@ -79755,8 +79804,8 @@
   "id": 225950,
   "tour": "challenger_doubles",
   "torneo": "Soma Bay",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Soma Bay - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79784,7 +79833,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": null,
   "importante": false
@@ -79793,8 +79842,8 @@
   "id": 225951,
   "tour": "challenger_doubles",
   "torneo": "Trnava (Slovakia)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Trnava - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79822,7 +79871,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": null,
   "importante": false
@@ -79831,8 +79880,8 @@
   "id": 225952,
   "tour": "challenger_doubles",
   "torneo": "Trnava (Slovakia)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Trnava - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79860,7 +79909,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": null,
   "importante": false
@@ -79869,8 +79918,8 @@
   "id": 225953,
   "tour": "challenger_doubles",
   "torneo": "Trnava (Slovakia)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Trnava - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79898,7 +79947,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": null,
   "importante": false
@@ -79907,8 +79956,8 @@
   "id": 225954,
   "tour": "challenger_doubles",
   "torneo": "Trnava (Slovakia)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Trnava - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79936,7 +79985,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": null,
   "importante": false
@@ -79945,8 +79994,8 @@
   "id": 225955,
   "tour": "challenger_doubles",
   "torneo": "Trnava (Slovakia)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Trnava - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -79974,7 +80023,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": null,
   "importante": false
@@ -79983,8 +80032,8 @@
   "id": 225956,
   "tour": "challenger_doubles",
   "torneo": "Trnava (Slovakia)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Trnava - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -80012,7 +80061,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": null,
   "importante": false
@@ -80021,8 +80070,8 @@
   "id": 225957,
   "tour": "challenger_doubles",
   "torneo": "Trnava (Slovakia)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Trnava - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -80050,7 +80099,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": null,
   "importante": false
@@ -80059,8 +80108,8 @@
   "id": 225958,
   "tour": "challenger_doubles",
   "torneo": "Trnava (Slovakia)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Trnava - 1/8-finals",
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -80088,7 +80137,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": null,
   "importante": false
@@ -80097,8 +80146,8 @@
   "id": 225968,
   "tour": "challenger",
   "torneo": "Monastir 2 (Tunisia) - Qualification",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Monastir 2 - Final",
+  "rondaCod": "F",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -80118,9 +80167,4401 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Monastir 2 (Tunisia) - Qualification",
   "tier": "challenger_50",
+  "importante": true
+ },
+ "225982": {
+  "id": 225982,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T08:00:00Z",
+  "j1": {
+   "id": 28210,
+   "nombre": "N. Chatziavraam",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2185,
+   "nombre": "I. Kountourakis",
+   "pais": "gre",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225983": {
+  "id": 225983,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T08:00:00Z",
+  "j1": {
+   "id": 1023,
+   "nombre": "J. Cizek",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 39400,
+   "nombre": "V. Kalaitzis",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225984": {
+  "id": 225984,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T08:00:00Z",
+  "j1": {
+   "id": 16174,
+   "nombre": "A. Jones",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2250,
+   "nombre": "V. Markov",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225985": {
+  "id": 225985,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T09:30:00Z",
+  "j1": {
+   "id": 1085,
+   "nombre": "L. Castagnola",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2259,
+   "nombre": "K. Kajin",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225986": {
+  "id": 225986,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T09:30:00Z",
+  "j1": {
+   "id": 1996,
+   "nombre": "E. Kypriotis",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 1143,
+   "nombre": "J. Bilardo",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225987": {
+  "id": 225987,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T09:30:00Z",
+  "j1": {
+   "id": 1318,
+   "nombre": "I. Lopez Morillo",
+   "pais": "esp",
+   "ranking": null
+  },
+  "j2": {
+   "id": 12942,
+   "nombre": "G. Mitalas",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225988": {
+  "id": 225988,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T09:30:00Z",
+  "j1": {
+   "id": 5091,
+   "nombre": "D. Rolland",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2011,
+   "nombre": "T. Curras Abasolo",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225989": {
+  "id": 225989,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T11:00:00Z",
+  "j1": {
+   "id": 5076,
+   "nombre": "M. Jones",
+   "pais": "usa",
+   "ranking": null
+  },
+  "j2": {
+   "id": 17161,
+   "nombre": "A. Tarrio Ponte",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225990": {
+  "id": 225990,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T11:00:00Z",
+  "j1": {
+   "id": 2238,
+   "nombre": "B. Pietri",
+   "pais": "fra",
+   "ranking": null
+  },
+  "j2": {
+   "id": 17680,
+   "nombre": "S. Schinas",
+   "pais": "gre",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225991": {
+  "id": 225991,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T11:00:00Z",
+  "j1": {
+   "id": 385,
+   "nombre": "L. Raquillet",
+   "pais": "fra",
+   "ranking": null
+  },
+  "j2": {
+   "id": 1459,
+   "nombre": "M. Whitehouse",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225992": {
+  "id": 225992,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T11:00:00Z",
+  "j1": {
+   "id": 13066,
+   "nombre": "G. Volpi",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 903,
+   "nombre": "M. Fondriest",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225993": {
+  "id": 225993,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T12:30:00Z",
+  "j1": {
+   "id": 8756,
+   "nombre": "V. Uzhylovskyi",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 3566,
+   "nombre": "B. Pujol Navarro",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "225994": {
+  "id": 225994,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 322,
+   "nombre": "Yaroslav Demin",
+   "pais": "rus",
+   "ranking": 362
+  },
+  "j2": {
+   "id": 1068,
+   "nombre": "Ioannis Xilas",
+   "pais": "gre",
+   "ranking": 519
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "tier": null,
+  "importante": false
+ },
+ "225995": {
+  "id": 225995,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 672,
+   "nombre": "Sergey Fomin",
+   "pais": "uzb",
+   "ranking": 332
+  },
+  "j2": {
+   "id": 1025,
+   "nombre": "Radu Mihai Papoe",
+   "pais": "rou",
+   "ranking": 280
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "tier": null,
+  "importante": false
+ },
+ "225996": {
+  "id": 225996,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 949,
+   "nombre": "Michael Geerts",
+   "pais": "bel",
+   "ranking": 350
+  },
+  "j2": {
+   "id": 2631,
+   "nombre": "Jacopo Vasamì",
+   "pais": "ita",
+   "ranking": 382
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "tier": null,
+  "importante": false
+ },
+ "225997": {
+  "id": 225997,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 919,
+   "nombre": "Philip Henning",
+   "pais": "rsa",
+   "ranking": 233
+  },
+  "j2": {
+   "id": 1480,
+   "nombre": "Pe. Tsitsipas",
+   "pais": "gre",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "tier": null,
+  "importante": false
+ },
+ "225998": {
+  "id": 225998,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 1050,
+   "nombre": "Georgii Kravchenko",
+   "pais": "ukr",
+   "ranking": 275
+  },
+  "j2": {
+   "id": 13416,
+   "nombre": "R. Peniston",
+   "pais": "gbr",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "tier": null,
+  "importante": false
+ },
+ "225999": {
+  "id": 225999,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 922,
+   "nombre": "Oleksii Krutykh",
+   "pais": "ukr",
+   "ranking": 429
+  },
+  "j2": {
+   "id": 384,
+   "nombre": "Federico Arnaboldi",
+   "pais": "ita",
+   "ranking": 467
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "tier": null,
+  "importante": false
+ },
+ "226000": {
+  "id": 226000,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 333,
+   "nombre": "Juan Cruz Martin Manzano",
+   "pais": "ita",
+   "ranking": 385
+  },
+  "j2": {
+   "id": 7607,
+   "nombre": "Mees Rottgering",
+   "pais": "ned",
+   "ranking": 302
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "tier": null,
+  "importante": false
+ },
+ "226001": {
+  "id": 226001,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 2001,
+   "nombre": "Nikita Mashtakov",
+   "pais": "ukr",
+   "ranking": 432
+  },
+  "j2": {
+   "id": 1180,
+   "nombre": "Pierluigi Basile",
+   "pais": "ita",
+   "ranking": 500
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "tier": null,
+  "importante": false
+ },
+ "226002": {
+  "id": 226002,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 11732,
+   "nombre": "O. Ovcharenko",
+   "pais": "ukr",
+   "ranking": null
+  },
+  "j2": {
+   "id": 96,
+   "nombre": "Alejo Sanchez Quilez",
+   "pais": "esp",
+   "ranking": 319
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "tier": null,
+  "importante": false
+ },
+ "226003": {
+  "id": 226003,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 1168,
+   "nombre": "Pa. Tsitsipas",
+   "pais": "gre",
+   "ranking": null
+  },
+  "j2": {
+   "id": 2149,
+   "nombre": "Dimitris Sakellaridis",
+   "pais": "gre",
+   "ranking": 536
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "tier": null,
+  "importante": false
+ },
+ "226004": {
+  "id": 226004,
+  "tour": "challenger",
+  "torneo": "Hersonissos 5",
+  "ronda": "Hersonissos 5 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 103,
+   "nombre": "A. Vasilev",
+   "pais": "bul",
+   "ranking": null
+  },
+  "j2": {
+   "id": 6151,
+   "nombre": "Andres Martin",
+   "pais": "usa",
+   "ranking": 373
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "tier": null,
+  "importante": false
+ },
+ "226005": {
+  "id": 226005,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T09:00:00Z",
+  "j1": {
+   "id": 15555,
+   "nombre": "J. Maute",
+   "pais": "ger",
+   "ranking": null
+  },
+  "j2": {
+   "id": 5169,
+   "nombre": "J. Beaven",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226006": {
+  "id": 226006,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T09:00:00Z",
+  "j1": {
+   "id": 2144,
+   "nombre": "T. Radovanovic",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2251,
+   "nombre": "V. Manukyan",
+   "pais": "rus",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226007": {
+  "id": 226007,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T09:00:00Z",
+  "j1": {
+   "id": 12944,
+   "nombre": "F. Reilly",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 29936,
+   "nombre": "W. Marek",
+   "pais": "pol",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226008": {
+  "id": 226008,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T10:30:00Z",
+  "j1": {
+   "id": 2194,
+   "nombre": "F. F. Garbero",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 10225,
+   "nombre": "L. Hignett",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226009": {
+  "id": 226009,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T10:30:00Z",
+  "j1": {
+   "id": 2181,
+   "nombre": "M. Sciahbasi",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 1594,
+   "nombre": "S. Agostini",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226010": {
+  "id": 226010,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T10:30:00Z",
+  "j1": {
+   "id": 14286,
+   "nombre": "M. Zhukov",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2314,
+   "nombre": "P. Aunion",
+   "pais": "esp",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226011": {
+  "id": 226011,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T12:00:00Z",
+  "j1": {
+   "id": 2186,
+   "nombre": "M. Ehab",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2183,
+   "nombre": "K. Ibrahim",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226012": {
+  "id": 226012,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T12:00:00Z",
+  "j1": {
+   "id": 5037,
+   "nombre": "K. Szymkowiak",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 47530,
+   "nombre": "B. Kirilov",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226013": {
+  "id": 226013,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T12:00:00Z",
+  "j1": {
+   "id": 1210,
+   "nombre": "I. Vasa",
+   "pais": "fin",
+   "ranking": null
+  },
+  "j2": {
+   "id": 932,
+   "nombre": "A. Chekhov",
+   "pais": "rus",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226014": {
+  "id": 226014,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T13:30:00Z",
+  "j1": {
+   "id": 33292,
+   "nombre": "B. Dal Zilio",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 1220,
+   "nombre": "C. Papa",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226015": {
+  "id": 226015,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T13:30:00Z",
+  "j1": {
+   "id": 1662,
+   "nombre": "A. Sharma",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 5032,
+   "nombre": "E. Agafonov",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226016": {
+  "id": 226016,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 937,
+   "nombre": "Petr Bar Biryukov",
+   "pais": "rus",
+   "ranking": 272
+  },
+  "j2": {
+   "id": 992,
+   "nombre": "Viktor Durasovic",
+   "pais": "nor",
+   "ranking": 535
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Soma Bay",
+  "tier": null,
+  "importante": false
+ },
+ "226017": {
+  "id": 226017,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 1652,
+   "nombre": "Alec Beckley",
+   "pais": "rsa",
+   "ranking": 552
+  },
+  "j2": {
+   "id": 2184,
+   "nombre": "Fares Zakaria",
+   "pais": "egy",
+   "ranking": 534
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Soma Bay",
+  "tier": null,
+  "importante": false
+ },
+ "226018": {
+  "id": 226018,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 227,
+   "nombre": "Karim Bennani",
+   "pais": "mar",
+   "ranking": 456
+  },
+  "j2": {
+   "id": 33301,
+   "nombre": "O. Kandil",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Soma Bay",
+  "tier": null,
+  "importante": false
+ },
+ "226019": {
+  "id": 226019,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 1323,
+   "nombre": "Y. Dzhavakian",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 1037,
+   "nombre": "M. Cerny",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Soma Bay",
+  "tier": null,
+  "importante": false
+ },
+ "226020": {
+  "id": 226020,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 2140,
+   "nombre": "G. Lazarov",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 13409,
+   "nombre": "Filip Misolic",
+   "pais": "aut",
+   "ranking": 548
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Soma Bay",
+  "tier": null,
+  "importante": false
+ },
+ "226021": {
+  "id": 226021,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 1962,
+   "nombre": "Yanaki Milev",
+   "pais": "bul",
+   "ranking": 529
+  },
+  "j2": {
+   "id": 2201,
+   "nombre": "A. Funk",
+   "pais": "ger",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Soma Bay",
+  "tier": null,
+  "importante": false
+ },
+ "226022": {
+  "id": 226022,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 10217,
+   "nombre": "H. Naw",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 89,
+   "nombre": "Lorenzo Giustino",
+   "pais": "ita",
+   "ranking": 286
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Soma Bay",
+  "tier": null,
+  "importante": false
+ },
+ "226023": {
+  "id": 226023,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 2008,
+   "nombre": "Adrian Oetzbach",
+   "pais": "ger",
+   "ranking": 501
+  },
+  "j2": {
+   "id": 72,
+   "nombre": "Paul Jubb",
+   "pais": "gbr",
+   "ranking": 368
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Soma Bay",
+  "tier": null,
+  "importante": false
+ },
+ "226024": {
+  "id": 226024,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 1256,
+   "nombre": "Aziz Ouakaa",
+   "pais": "tun",
+   "ranking": 478
+  },
+  "j2": {
+   "id": 550,
+   "nombre": "Svyatoslav Gulin",
+   "pais": "rus",
+   "ranking": 407
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Soma Bay",
+  "tier": null,
+  "importante": false
+ },
+ "226025": {
+  "id": 226025,
+  "tour": "challenger",
+  "torneo": "Soma Bay",
+  "ronda": "Soma Bay - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 1622,
+   "nombre": "K. Yilmaz",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 4864,
+   "nombre": "A. Arzhankin",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Soma Bay",
+  "tier": null,
+  "importante": false
+ },
+ "226026": {
+  "id": 226026,
+  "tour": "challenger_doubles",
+  "torneo": "Bogota 4",
+  "ronda": "Bogota 2 - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "clay",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T15:00:00Z",
+  "j1": {
+   "id": 15516,
+   "nombre": "Ambrogi/ Farjat",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    null
+   ]
+  },
+  "j2": {
+   "id": 8948,
+   "nombre": "Oliveira/ Rodrigues",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "bra"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Bogota 4",
+  "tier": null,
+  "importante": false
+ },
+ "226027": {
+  "id": 226027,
+  "tour": "challenger_doubles",
+  "torneo": "Bogota 4",
+  "ronda": "Bogota 2 - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "clay",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T15:00:00Z",
+  "j1": {
+   "id": 47531,
+   "nombre": "Bicknell/ Flores",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "jam",
+    "crc"
+   ]
+  },
+  "j2": {
+   "id": 31220,
+   "nombre": "Covato/ Voelzke",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "ita",
+    "usa"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Bogota 4",
+  "tier": null,
+  "importante": false
+ },
+ "226028": {
+  "id": 226028,
+  "tour": "challenger_doubles",
+  "torneo": "Bogota 4",
+  "ronda": "Bogota 2 - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "clay",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T15:00:00Z",
+  "j1": {
+   "id": 24687,
+   "nombre": "Barrientos/ Reyes-Varela",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "col",
+    null
+   ]
+  },
+  "j2": {
+   "id": 21740,
+   "nombre": "Gomez/ Urrea",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    null
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Bogota 4",
+  "tier": null,
+  "importante": false
+ },
+ "226029": {
+  "id": 226029,
+  "tour": "challenger_doubles",
+  "torneo": "Bogota 4",
+  "ronda": "Bogota 2 - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "clay",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T15:00:00Z",
+  "j1": {
+   "id": 47532,
+   "nombre": "Nikles/ Sakamoto",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "sui",
+    "bra"
+   ]
+  },
+  "j2": {
+   "id": 47533,
+   "nombre": "Agamenone/ Hollender",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "arg"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Bogota 4",
+  "tier": null,
+  "importante": false
+ },
+ "226030": {
+  "id": 226030,
+  "tour": "challenger_doubles",
+  "torneo": "Bogota 4",
+  "ronda": "Bogota 2 - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "clay",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T15:00:00Z",
+  "j1": {
+   "id": 47535,
+   "nombre": "Osorio/ Serrano",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    null
+   ]
+  },
+  "j2": {
+   "id": 47536,
+   "nombre": "Claverie/ Perez",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "ita",
+    "chi"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Bogota 4",
+  "tier": null,
+  "importante": false
+ },
+ "226031": {
+  "id": 226031,
+  "tour": "challenger_doubles",
+  "torneo": "Bogota 4",
+  "ronda": "Bogota 2 - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "clay",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T15:00:00Z",
+  "j1": {
+   "id": 47537,
+   "nombre": "Chepelev/ Tenti",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "rus",
+    null
+   ]
+  },
+  "j2": {
+   "id": 12382,
+   "nombre": "Heredia/ Tobon",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "col",
+    null
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Bogota 4",
+  "tier": null,
+  "importante": false
+ },
+ "226032": {
+  "id": 226032,
+  "tour": "challenger_doubles",
+  "torneo": "Bogota 4",
+  "ronda": "Bogota 2 - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "clay",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T15:00:00Z",
+  "j1": {
+   "id": 6740,
+   "nombre": "Haita/ Turcanu",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    null
+   ]
+  },
+  "j2": {
+   "id": 13685,
+   "nombre": "Aboian/ Dellien Velasco",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "arg",
+    null
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Bogota 4",
+  "tier": null,
+  "importante": false
+ },
+ "226033": {
+  "id": 226033,
+  "tour": "challenger_doubles",
+  "torneo": "Temuco",
+  "ronda": "Temuco - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T13:00:00Z",
+  "j1": {
+   "id": 25177,
+   "nombre": "Arias/ Carou",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "bol",
+    "uru"
+   ]
+  },
+  "j2": {
+   "id": 27823,
+   "nombre": "Torrealba/ Villalon",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    null
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226034": {
+  "id": 226034,
+  "tour": "challenger_doubles",
+  "torneo": "Temuco",
+  "ronda": "Temuco - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T13:00:00Z",
+  "j1": {
+   "id": 45602,
+   "nombre": "Barranco Cosano/ Dutra Da Silva",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "esp",
+    "bra"
+   ]
+  },
+  "j2": {
+   "id": null,
+   "nombre": "Remondy Pagotto/ Ratti",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "arg"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226035": {
+  "id": 226035,
+  "tour": "challenger_doubles",
+  "torneo": "Temuco",
+  "ronda": "Temuco - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T13:00:00Z",
+  "j1": {
+   "id": 47538,
+   "nombre": "Brown/ Kuhar",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "usa"
+   ]
+  },
+  "j2": {
+   "id": 47539,
+   "nombre": "De La Pena/ Perez",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "chi"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226036": {
+  "id": 226036,
+  "tour": "challenger_doubles",
+  "torneo": "Temuco",
+  "ronda": "Temuco - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T13:00:00Z",
+  "j1": {
+   "id": 47540,
+   "nombre": "Dickerson/ Saraiva Dos Santos",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    null
+   ]
+  },
+  "j2": {
+   "id": 47541,
+   "nombre": "Ayeni/ Fancutt",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "usa",
+    "aus"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226037": {
+  "id": 226037,
+  "tour": "challenger_doubles",
+  "torneo": "Temuco",
+  "ronda": "Temuco - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T13:00:00Z",
+  "j1": {
+   "id": 47542,
+   "nombre": "Cossu/ Soto",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "chi"
+   ]
+  },
+  "j2": {
+   "id": 47543,
+   "nombre": "Leite/ Loureiro",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "bra",
+    null
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226038": {
+  "id": 226038,
+  "tour": "challenger_doubles",
+  "torneo": "Temuco",
+  "ronda": "Temuco - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T13:00:00Z",
+  "j1": {
+   "id": 42952,
+   "nombre": "Villanueva/ Zarate",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "arg",
+    null
+   ]
+  },
+  "j2": {
+   "id": 32277,
+   "nombre": "Marcondes/ Zormann Da Silva",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "bra",
+    null
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226039": {
+  "id": 226039,
+  "tour": "challenger_doubles",
+  "torneo": "Temuco",
+  "ronda": "Temuco - 1/8-finals",
+  "rondaCod": "R16",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-01T13:00:00Z",
+  "j1": {
+   "id": 47544,
+   "nombre": "Bagnis/ Zeballos",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "bol"
+   ]
+  },
+  "j2": {
+   "id": 47546,
+   "nombre": "Zuniga/ Inostroza",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    null
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226049": {
+  "id": 226049,
+  "tour": "challenger",
+  "torneo": "Florianopolis",
+  "ronda": "Florianopolis - Final",
+  "rondaCod": "F",
+  "superficie": "clay",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T15:30:00Z",
+  "j1": {
+   "id": 422,
+   "nombre": "Juan Manuel La Serna",
+   "pais": "arg",
+   "ranking": 217
+  },
+  "j2": {
+   "id": 114,
+   "nombre": "Felipe Meligeni Alves",
+   "pais": "bra",
+   "ranking": 345
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Florianopolis",
+  "tier": "challenger_75",
+  "importante": true
+ },
+ "226050": {
+  "id": 226050,
+  "tour": "challenger_women",
+  "torneo": "Buenos Aires",
+  "ronda": "Buenos Aires - Final",
+  "rondaCod": "F",
+  "superficie": "clay",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-29T16:00:00Z",
+  "j1": {
+   "id": 766,
+   "nombre": "Veronika Erjavec",
+   "pais": "slo",
+   "ranking": 160
+  },
+  "j2": {
+   "id": 270,
+   "nombre": "Guiomar Zuleta De Reales Maristany",
+   "pais": "esp"
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Buenos Aires",
+  "tier": "wta_125",
+  "importante": true
+ },
+ "226051": {
+  "id": 226051,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 4821,
+   "nombre": "Darya Astakhova",
+   "pais": "rus",
+   "ranking": 179
+  },
+  "j2": {
+   "id": 303,
+   "nombre": "Shuai Zhang",
+   "pais": "chn",
+   "ranking": 98
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226052": {
+  "id": 226052,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 7988,
+   "nombre": "Rositsa Dencheva",
+   "pais": "bul",
+   "ranking": 202
+  },
+  "j2": {
+   "id": 1076,
+   "nombre": "Weronika Falkowska",
+   "pais": "pol",
+   "ranking": 256
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226053": {
+  "id": 226053,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 1182,
+   "nombre": "Samira De Stefano",
+   "pais": "ita",
+   "ranking": 205
+  },
+  "j2": {
+   "id": 638,
+   "nombre": "Mina Hodzic",
+   "pais": "ger",
+   "ranking": 293
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226054": {
+  "id": 226054,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 6006,
+   "nombre": "Lidia Encheva",
+   "pais": "bul",
+   "ranking": 314
+  },
+  "j2": {
+   "id": 850,
+   "nombre": "Greet Minnen",
+   "pais": "bel",
+   "ranking": 226
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226055": {
+  "id": 226055,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 1192,
+   "nombre": "Aliona Falei",
+   "pais": "blr",
+   "ranking": 199
+  },
+  "j2": {
+   "id": 3014,
+   "nombre": "A. Soulie",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226056": {
+  "id": 226056,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 547,
+   "nombre": "Anna-Lena Friedsam",
+   "pais": "ger",
+   "ranking": 251
+  },
+  "j2": {
+   "id": 723,
+   "nombre": "Lisa Pigato",
+   "pais": "ita",
+   "ranking": 117
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226057": {
+  "id": 226057,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 2915,
+   "nombre": "S. Iliev",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2951,
+   "nombre": "Jenny Lim",
+   "pais": "fra",
+   "ranking": 325
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226058": {
+  "id": 226058,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 696,
+   "nombre": "Elsa Jacquemot",
+   "pais": "fra",
+   "ranking": 132
+  },
+  "j2": {
+   "id": 3061,
+   "nombre": "L. Boulard",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226059": {
+  "id": 226059,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 14475,
+   "nombre": "Sonay Kartal",
+   "pais": "gbr",
+   "ranking": 53
+  },
+  "j2": {
+   "id": 881,
+   "nombre": "Barbora Palicova",
+   "pais": "cze",
+   "ranking": 196
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226060": {
+  "id": 226060,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 4921,
+   "nombre": "Daria Khomutsianskaya",
+   "pais": null,
+   "ranking": 287
+  },
+  "j2": {
+   "id": 661,
+   "nombre": "Jessika Ponchet",
+   "pais": "fra",
+   "ranking": 284
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226061": {
+  "id": 226061,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 792,
+   "nombre": "Manon Leonard",
+   "pais": "fra",
+   "ranking": 340
+  },
+  "j2": {
+   "id": 147,
+   "nombre": "Teodora Kostovic",
+   "pais": "srb",
+   "ranking": 149
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226062": {
+  "id": 226062,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 2606,
+   "nombre": "C. Ngounoue",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 1111,
+   "nombre": "Clara Burel",
+   "pais": "fra",
+   "ranking": 151
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226063": {
+  "id": 226063,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 796,
+   "nombre": "Veronika Podrez",
+   "pais": "ukr",
+   "ranking": 120
+  },
+  "j2": {
+   "id": 711,
+   "nombre": "Mariam Bolkvadze",
+   "pais": "geo",
+   "ranking": 312
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226064": {
+  "id": 226064,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 681,
+   "nombre": "Elena Pridankina",
+   "pais": "rus",
+   "ranking": 186
+  },
+  "j2": {
+   "id": 1899,
+   "nombre": "Valentina Ryser",
+   "pais": "sui",
+   "ranking": 242
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226065": {
+  "id": 226065,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 1123,
+   "nombre": "Alice Tubello",
+   "pais": "fra",
+   "ranking": 142
+  },
+  "j2": {
+   "id": 541,
+   "nombre": "Oceane Dodin",
+   "pais": "fra",
+   "ranking": 257
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226066": {
+  "id": 226066,
+  "tour": "challenger_women",
+  "torneo": "Angers",
+  "ronda": "Angers - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 259,
+   "nombre": "Katarina Zavatska",
+   "pais": "ukr",
+   "ranking": 249
+  },
+  "j2": {
+   "id": 790,
+   "nombre": "Diana Martynov",
+   "pais": "fra",
+   "ranking": 386
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Angers",
+  "tier": null,
+  "importante": false
+ },
+ "226068": {
+  "id": 226068,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 857,
+   "nombre": "Geoffrey Blancaneaux",
+   "pais": "fra",
+   "ranking": 441
+  },
+  "j2": {
+   "id": 216,
+   "nombre": "G. Ghetu",
+   "pais": "rou",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "tier": null,
+  "importante": false
+ },
+ "226069": {
+  "id": 226069,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 1883,
+   "nombre": "M. Braun",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2013,
+   "nombre": "Jack Loge",
+   "pais": "bel",
+   "ranking": 402
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "tier": null,
+  "importante": false
+ },
+ "226070": {
+  "id": 226070,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 1924,
+   "nombre": "Daniel De Jonge",
+   "pais": "ned",
+   "ranking": 558
+  },
+  "j2": {
+   "id": 952,
+   "nombre": "Niels Visker",
+   "pais": "ned",
+   "ranking": 418
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "tier": null,
+  "importante": false
+ },
+ "226071": {
+  "id": 226071,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 2195,
+   "nombre": "N. Ehrenschneider",
+   "pais": "ger",
+   "ranking": null
+  },
+  "j2": {
+   "id": 934,
+   "nombre": "N. Belozertsev",
+   "pais": "uzb",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "tier": null,
+  "importante": false
+ },
+ "226072": {
+  "id": 226072,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 586,
+   "nombre": "Kilian Feldbausch",
+   "pais": "sui",
+   "ranking": 196
+  },
+  "j2": {
+   "id": 1316,
+   "nombre": "Tuncay Duran",
+   "pais": "tur",
+   "ranking": 540
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "tier": null,
+  "importante": false
+ },
+ "226073": {
+  "id": 226073,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 10221,
+   "nombre": "K. Ivanovski",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 382,
+   "nombre": "Denis Yevseyev",
+   "pais": "kaz",
+   "ranking": 469
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "tier": null,
+  "importante": false
+ },
+ "226074": {
+  "id": 226074,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 1974,
+   "nombre": "Filip Jeff Planinsek",
+   "pais": "slo",
+   "ranking": 474
+  },
+  "j2": {
+   "id": 215,
+   "nombre": "S. Purtseladze",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "tier": null,
+  "importante": false
+ },
+ "226075": {
+  "id": 226075,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 943,
+   "nombre": "Oleg Prihodko",
+   "pais": "mkd",
+   "ranking": 436
+  },
+  "j2": {
+   "id": 1848,
+   "nombre": "Johannus Monday",
+   "pais": "gbr",
+   "ranking": 482
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "tier": null,
+  "importante": false
+ },
+ "226076": {
+  "id": 226076,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 8725,
+   "nombre": "B. Sanchez Martinez",
+   "pais": "ger",
+   "ranking": null
+  },
+  "j2": {
+   "id": 13888,
+   "nombre": "A. Bakshi",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "tier": null,
+  "importante": false
+ },
+ "226077": {
+  "id": 226077,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T08:00:00Z",
+  "j1": {
+   "id": 927,
+   "nombre": "K. Wehnelt",
+   "pais": "ger",
+   "ranking": null
+  },
+  "j2": {
+   "id": 168,
+   "nombre": "Louis Wessels",
+   "pais": "ger",
+   "ranking": 457
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "tier": null,
+  "importante": false
+ },
+ "226078": {
+  "id": 226078,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 90,
+   "nombre": "Carlo Alberto Caniato",
+   "pais": "ita",
+   "ranking": 311
+  },
+  "j2": {
+   "id": 2005,
+   "nombre": "J. Hrazdil",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Trnava (Slovakia)",
+  "tier": null,
+  "importante": false
+ },
+ "226079": {
+  "id": 226079,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 430,
+   "nombre": "R. Catry",
+   "pais": "fra",
+   "ranking": null
+  },
+  "j2": {
+   "id": 165,
+   "nombre": "Hynek Barton",
+   "pais": "cze",
+   "ranking": 284
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Trnava (Slovakia)",
+  "tier": null,
+  "importante": false
+ },
+ "226080": {
+  "id": 226080,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 1458,
+   "nombre": "D. Chan",
+   "pais": "can",
+   "ranking": null
+  },
+  "j2": {
+   "id": 6151,
+   "nombre": "Andres Martin",
+   "pais": "usa",
+   "ranking": 373
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Trnava (Slovakia)",
+  "tier": null,
+  "importante": false
+ },
+ "226081": {
+  "id": 226081,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 2290,
+   "nombre": "H. Heck",
+   "pais": "usa",
+   "ranking": null
+  },
+  "j2": {
+   "id": 1031,
+   "nombre": "Daniel Siniakov",
+   "pais": "cze",
+   "ranking": 492
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Trnava (Slovakia)",
+  "tier": null,
+  "importante": false
+ },
+ "226082": {
+  "id": 226082,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 517,
+   "nombre": "Calvin Hemery",
+   "pais": "fra",
+   "ranking": 268
+  },
+  "j2": {
+   "id": 5846,
+   "nombre": "Kenta Miyoshi",
+   "pais": "jpn",
+   "ranking": 470
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Trnava (Slovakia)",
+  "tier": null,
+  "importante": false
+ },
+ "226083": {
+  "id": 226083,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 10924,
+   "nombre": "Lui Maxted",
+   "pais": "gbr",
+   "ranking": 364
+  },
+  "j2": {
+   "id": 67,
+   "nombre": "C. Kingsley",
+   "pais": "usa",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Trnava (Slovakia)",
+  "tier": null,
+  "importante": false
+ },
+ "226084": {
+  "id": 226084,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 47547,
+   "nombre": "M. Milko",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 169,
+   "nombre": "Matthew Donald",
+   "pais": "cze",
+   "ranking": 352
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Trnava (Slovakia)",
+  "tier": null,
+  "importante": false
+ },
+ "226085": {
+  "id": 226085,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 14740,
+   "nombre": "T. Paroulek",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2004,
+   "nombre": "Marek Gengel",
+   "pais": "cze",
+   "ranking": 421
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Trnava (Slovakia)",
+  "tier": null,
+  "importante": false
+ },
+ "226086": {
+  "id": 226086,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 1295,
+   "nombre": "Mika Petkovic",
+   "pais": "ger",
+   "ranking": 381
+  },
+  "j2": {
+   "id": 311,
+   "nombre": "Martin Krumich",
+   "pais": "cze",
+   "ranking": 301
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Trnava (Slovakia)",
+  "tier": null,
+  "importante": false
+ },
+ "226087": {
+  "id": 226087,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 1240,
+   "nombre": "Lukas Pokorny",
+   "pais": "svk",
+   "ranking": 496
+  },
+  "j2": {
+   "id": 320,
+   "nombre": "M. Karol",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Trnava (Slovakia)",
+  "tier": null,
+  "importante": false
+ },
+ "226088": {
+  "id": 226088,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - 1/16-finals",
+  "rondaCod": "R32",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T09:00:00Z",
+  "j1": {
+   "id": 913,
+   "nombre": "Sebastian Sorger",
+   "pais": "aut",
+   "ranking": 388
+  },
+  "j2": {
+   "id": 1888,
+   "nombre": "T. Lanik",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Trnava (Slovakia)",
+  "tier": null,
+  "importante": false
+ },
+ "226097": {
+  "id": 226097,
+  "tour": "challenger_women_doubles",
+  "torneo": "Buenos Aires",
+  "ronda": "Buenos Aires - Final",
+  "rondaCod": "F",
+  "superficie": "clay",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2026-11-29T14:00:00Z",
+  "j1": {
+   "id": 47318,
+   "nombre": "Brancaccio/ Oz",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "ita",
+    "tur"
+   ]
+  },
+  "j2": {
+   "id": 47319,
+   "nombre": "Akli/ Rencheli",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "usa",
+    "mda"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger_women|Buenos Aires",
+  "tier": "wta_125",
+  "importante": false
+ },
+ "226098": {
+  "id": 226098,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T08:30:00Z",
+  "j1": {
+   "id": 16383,
+   "nombre": "A. Gorban",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 614,
+   "nombre": "J. Charlton",
+   "pais": "aus",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226099": {
+  "id": 226099,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T08:30:00Z",
+  "j1": {
+   "id": 2158,
+   "nombre": "N. Guttau",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 1979,
+   "nombre": "G. Crisostomo",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226100": {
+  "id": 226100,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T08:30:00Z",
+  "j1": {
+   "id": 315,
+   "nombre": "L. Rottoli",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 25624,
+   "nombre": "A. Gliga",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226101": {
+  "id": 226101,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T10:00:00Z",
+  "j1": {
+   "id": 9073,
+   "nombre": "T. Genier",
+   "pais": "sui",
+   "ranking": null
+  },
+  "j2": {
+   "id": 2022,
+   "nombre": "O. Okonkwo",
+   "pais": "gbr",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226102": {
+  "id": 226102,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T10:00:00Z",
+  "j1": {
+   "id": 1985,
+   "nombre": "V. Melnic",
+   "pais": "rou",
+   "ranking": null
+  },
+  "j2": {
+   "id": 929,
+   "nombre": "D. Klok",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226103": {
+  "id": 226103,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T10:00:00Z",
+  "j1": {
+   "id": 2236,
+   "nombre": "R. T. Pieleanu",
+   "pais": "rou",
+   "ranking": null
+  },
+  "j2": {
+   "id": 2329,
+   "nombre": "M. A. Coman",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226104": {
+  "id": 226104,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T11:30:00Z",
+  "j1": {
+   "id": 2190,
+   "nombre": "V. Frydrych",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 5179,
+   "nombre": "A. Colombo",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226105": {
+  "id": 226105,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T11:30:00Z",
+  "j1": {
+   "id": 2325,
+   "nombre": "R. Guna",
+   "pais": "rou",
+   "ranking": null
+  },
+  "j2": {
+   "id": 1321,
+   "nombre": "Cem Ilkel",
+   "pais": "tur",
+   "ranking": 521
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226106": {
+  "id": 226106,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T11:30:00Z",
+  "j1": {
+   "id": 8826,
+   "nombre": "J. MacKinlay",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 629,
+   "nombre": "B. Jones",
+   "pais": "gbr",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226107": {
+  "id": 226107,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T13:00:00Z",
+  "j1": {
+   "id": 1236,
+   "nombre": "M. Gonzalez Fernandez",
+   "pais": "bra",
+   "ranking": null
+  },
+  "j2": {
+   "id": 2272,
+   "nombre": "K. Malirz",
+   "pais": "pol",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226108": {
+  "id": 226108,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T13:00:00Z",
+  "j1": {
+   "id": 1022,
+   "nombre": "S. M. Ozdemir",
+   "pais": "tur",
+   "ranking": null
+  },
+  "j2": {
+   "id": 4851,
+   "nombre": "L. Talan Lopatic",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226109": {
+  "id": 226109,
+  "tour": "challenger",
+  "torneo": "Chisinau 2 (Moldova)",
+  "ronda": "Chisinau 2 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T13:00:00Z",
+  "j1": {
+   "id": 595,
+   "nombre": "J. Sheehy",
+   "pais": "usa",
+   "ranking": null
+  },
+  "j2": {
+   "id": 5043,
+   "nombre": "P. Jovanovic",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226110": {
+  "id": 226110,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T09:00:00Z",
+  "j1": {
+   "id": 25291,
+   "nombre": "J. Fekete",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 10869,
+   "nombre": "B. Bozemoj",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226111": {
+  "id": 226111,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T09:00:00Z",
+  "j1": {
+   "id": 1258,
+   "nombre": "J. Simundza",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 1043,
+   "nombre": "G. Hausberger",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226112": {
+  "id": 226112,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T10:30:00Z",
+  "j1": {
+   "id": 1371,
+   "nombre": "S. Pel",
+   "pais": "ned",
+   "ranking": null
+  },
+  "j2": {
+   "id": 323,
+   "nombre": "M. Vrbensky",
+   "pais": "cze",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226113": {
+  "id": 226113,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T10:30:00Z",
+  "j1": {
+   "id": 8021,
+   "nombre": "Gavin Young",
+   "pais": "usa",
+   "ranking": 539
+  },
+  "j2": {
+   "id": 47549,
+   "nombre": "D. Blazka",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226114": {
+  "id": 226114,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T12:00:00Z",
+  "j1": {
+   "id": 11219,
+   "nombre": "M. Borisiouk",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 47550,
+   "nombre": "T. Krajcovic",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226115": {
+  "id": 226115,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T12:00:00Z",
+  "j1": {
+   "id": 5681,
+   "nombre": "B. Kisantal",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 1036,
+   "nombre": "D. Recek",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226116": {
+  "id": 226116,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T12:00:00Z",
+  "j1": {
+   "id": 43693,
+   "nombre": "T. Talajka",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2366,
+   "nombre": "M. Savano",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226117": {
+  "id": 226117,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T13:30:00Z",
+  "j1": {
+   "id": 1322,
+   "nombre": "A. Braynin",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": null,
+   "nombre": "A. Tiutchenko",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226118": {
+  "id": 226118,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T13:30:00Z",
+  "j1": {
+   "id": 1557,
+   "nombre": "D. Molchanov",
+   "pais": "ukr",
+   "ranking": null
+  },
+  "j2": {
+   "id": 1032,
+   "nombre": "P. Juszczak",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226119": {
+  "id": 226119,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T13:30:00Z",
+  "j1": {
+   "id": 1245,
+   "nombre": "O. Paldanius",
+   "pais": "fin",
+   "ranking": null
+  },
+  "j2": {
+   "id": 19221,
+   "nombre": "A. Poritskyi",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226120": {
+  "id": 226120,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T15:00:00Z",
+  "j1": {
+   "id": 7962,
+   "nombre": "P. Homola",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 2227,
+   "nombre": "S. Baum",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226121": {
+  "id": 226121,
+  "tour": "challenger",
+  "torneo": "Trnava (Slovakia)",
+  "ronda": "Trnava - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2026-11-29T15:00:00Z",
+  "j1": {
+   "id": 2164,
+   "nombre": "J. Sperle",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 1874,
+   "nombre": "E. Ambarzumjan",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "tier": null,
+  "importante": false
+ },
+ "226122": {
+  "id": 226122,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T15:00:00Z",
+  "j1": {
+   "id": 9144,
+   "nombre": "J. Barranco Cosano",
+   "pais": "esp",
+   "ranking": null
+  },
+  "j2": {
+   "id": 10376,
+   "nombre": "M. Cossu",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226123": {
+  "id": 226123,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T15:00:00Z",
+  "j1": {
+   "id": 11145,
+   "nombre": "M. A. Galarraga",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 867,
+   "nombre": "B. Arias",
+   "pais": "bol",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226124": {
+  "id": 226124,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T15:00:00Z",
+  "j1": {
+   "id": 15351,
+   "nombre": "D. Ortiz Gamonal",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 10925,
+   "nombre": "I. Dreycopp",
+   "pais": "arg",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226125": {
+  "id": 226125,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T16:30:00Z",
+  "j1": {
+   "id": 344,
+   "nombre": "W. Leite",
+   "pais": "bra",
+   "ranking": null
+  },
+  "j2": {
+   "id": 47551,
+   "nombre": "N. Rebolledo",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226126": {
+  "id": 226126,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T16:30:00Z",
+  "j1": {
+   "id": 2410,
+   "nombre": "T. Martinez",
+   "pais": "arg",
+   "ranking": null
+  },
+  "j2": {
+   "id": 13980,
+   "nombre": "A. Vasquez",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226127": {
+  "id": 226127,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T16:30:00Z",
+  "j1": {
+   "id": 46119,
+   "nombre": "M. Olivero Vidal",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 870,
+   "nombre": "E. Monferrer",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226128": {
+  "id": 226128,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T18:00:00Z",
+  "j1": {
+   "id": 7466,
+   "nombre": "I. Carou",
+   "pais": "uru",
+   "ranking": null
+  },
+  "j2": {
+   "id": 8070,
+   "nombre": "D. Fernandez Flores",
+   "pais": "crc",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226129": {
+  "id": 226129,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T18:00:00Z",
+  "j1": {
+   "id": 9136,
+   "nombre": "A. Nefve",
+   "pais": "usa",
+   "ranking": null
+  },
+  "j2": {
+   "id": 3336,
+   "nombre": "J. Blando",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226130": {
+  "id": 226130,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T18:00:00Z",
+  "j1": {
+   "id": 157,
+   "nombre": "N. Villalon",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 47552,
+   "nombre": "B. Perez Mora",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226131": {
+  "id": 226131,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T19:30:00Z",
+  "j1": {
+   "id": 11761,
+   "nombre": "F. Aguilar Cardozo",
+   "pais": "uru",
+   "ranking": null
+  },
+  "j2": {
+   "id": 30530,
+   "nombre": "V. Costa Goncalves",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226132": {
+  "id": 226132,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T19:30:00Z",
+  "j1": {
+   "id": 907,
+   "nombre": "L. Bataljin",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 15312,
+   "nombre": "I. A. Becerra Otarola",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226133": {
+  "id": 226133,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-29T19:30:00Z",
+  "j1": {
+   "id": 5980,
+   "nombre": "J. Fradkin",
+   "pais": "usa",
+   "ranking": null
+  },
+  "j2": {
+   "id": 358,
+   "nombre": "F. Zeballos",
+   "pais": "bol",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226134": {
+  "id": 226134,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T15:00:00Z",
+  "j1": {
+   "id": 1163,
+   "nombre": "B. Braga",
+   "pais": "bra",
+   "ranking": null
+  },
+  "j2": {
+   "id": 1885,
+   "nombre": "M. Janvier",
+   "pais": "fra",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226135": {
+  "id": 226135,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T15:00:00Z",
+  "j1": {
+   "id": 372,
+   "nombre": "P. Brown",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 151,
+   "nombre": "Matias Soto",
+   "pais": "chi",
+   "ranking": 261
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226136": {
+  "id": 226136,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T15:00:00Z",
+  "j1": {
+   "id": 868,
+   "nombre": "R. Dickerson",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 1166,
+   "nombre": "B. Fernandez",
+   "pais": "bra",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226137": {
+  "id": 226137,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T15:00:00Z",
+  "j1": {
+   "id": 419,
+   "nombre": "Daniel Dutra Da Silva",
+   "pais": "bra",
+   "ranking": 575
+  },
+  "j2": {
+   "id": 968,
+   "nombre": "M. Kuhar",
+   "pais": "usa",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226138": {
+  "id": 226138,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T15:00:00Z",
+  "j1": {
+   "id": 1701,
+   "nombre": "T. J. Fancutt",
+   "pais": "aus",
+   "ranking": null
+  },
+  "j2": {
+   "id": 11111,
+   "nombre": "Igor Marcondes",
+   "pais": "bra",
+   "ranking": 292
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226139": {
+  "id": 226139,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T15:00:00Z",
+  "j1": {
+   "id": 174,
+   "nombre": "Federico Agustin Gomez",
+   "pais": "arg",
+   "ranking": 207
+  },
+  "j2": {
+   "id": 334,
+   "nombre": "V. C. Loureiro J.",
+   "pais": "bra",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226140": {
+  "id": 226140,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T15:00:00Z",
+  "j1": {
+   "id": 626,
+   "nombre": "Nicolas Kicker",
+   "pais": "arg",
+   "ranking": 339
+  },
+  "j2": {
+   "id": 911,
+   "nombre": "B. Perez",
+   "pais": "chi",
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226141": {
+  "id": 226141,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T15:00:00Z",
+  "j1": {
+   "id": 425,
+   "nombre": "Paulo Andre Saraiva Dos Santos",
+   "pais": "bra",
+   "ranking": 424
+  },
+  "j2": {
+   "id": 360,
+   "nombre": "Alafia Ayeni",
+   "pais": "usa",
+   "ranking": 419
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226142": {
+  "id": 226142,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T15:00:00Z",
+  "j1": {
+   "id": 335,
+   "nombre": "B. Torrealba",
+   "pais": null,
+   "ranking": null
+  },
+  "j2": {
+   "id": 353,
+   "nombre": "Lucio Ratti",
+   "pais": "arg",
+   "ranking": 401
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
+  "importante": false
+ },
+ "226143": {
+  "id": 226143,
+  "tour": "challenger",
+  "torneo": "Temuco",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-11-30T15:00:00Z",
+  "j1": {
+   "id": 337,
+   "nombre": "Carlos Maria Zarate",
+   "pais": "arg",
+   "ranking": 333
+  },
+  "j2": {
+   "id": 5851,
+   "nombre": "L. Bojicic Ono",
+   "pais": null,
+   "ranking": null
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-11-29T00:45:26.985Z",
+  "torneoClave": "challenger|Temuco",
+  "tier": null,
   "importante": false
  },
  "null": {
@@ -80128,11 +84569,11 @@
   "tour": "challenger_doubles",
   "torneo": "Taipei",
   "ronda": "Taipei - 1/8-finals",
-  "rondaCod": null,
+  "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-01T08:00:00Z",
+  "horario": "2026-12-01T13:00:00Z",
   "j1": {
    "id": null,
    "nombre": "Delaney/ Delaney",
@@ -80156,7 +84597,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-11-28T18:22:27.829Z",
+  "visto": "2026-11-29T00:45:26.985Z",
   "importante": false,
   "tier": null,
   "torneoClave": "challenger|Taipei"
