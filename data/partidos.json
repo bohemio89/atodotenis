@@ -41309,7 +41309,7 @@
    "ranking": null,
    "paises": [
     "rus",
-    null
+    "srb"
    ]
   },
   "j2": {
@@ -79028,26 +79028,75 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-11-29T09:00:00Z",
+  "horario": "2026-11-29T09:10:00Z",
   "j1": {
    "id": 669,
    "nombre": "Thomas Faurel",
    "pais": "fra",
-   "ranking": 295
+   "ranking": 293
   },
   "j2": {
    "id": 1316,
    "nombre": "Tuncay Duran",
    "pais": "tur",
-   "ranking": 540
+   "ranking": 530
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T06:30:34.022Z",
+  "visto": "2026-11-29T09:45:25.951Z",
   "torneoClave": "challenger|Ankara (Turkey) - Qualification",
   "tier": "challenger_50",
-  "importante": true
+  "importante": true,
+  "torneoId": "14881",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-29T09:45:21.332141Z",
+   "age_seconds": 4,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     6,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "15",
+    "40"
+   ],
+   "received_at": "2026-11-29T09:45:21.087780Z",
+   "sequence": 57,
+   "server": 2,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-11-29T09:45:21.332139Z",
+   "puntos": [
+    "15",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "225928": {
   "id": 225928,
@@ -79074,7 +79123,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T09:00:40.430Z",
+  "visto": "2026-11-29T09:45:25.951Z",
   "torneoClave": "challenger|Hersonissos 4",
   "tier": "challenger_50",
   "importante": true,
@@ -79082,11 +79131,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-29T09:00:26.648608Z",
-   "age_seconds": 12,
+   "accepted_at": "2026-11-29T09:44:40.877088Z",
+   "age_seconds": 44,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -79094,34 +79143,36 @@
    },
    "games": [
     [
-     6
+     7,
+     3
     ],
     [
+     5,
      5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "15",
+    "0",
     "0"
    ],
-   "received_at": "2026-11-29T09:00:26.395565Z",
-   "sequence": 70,
-   "server": 1,
+   "received_at": "2026-11-29T09:44:40.074971Z",
+   "sequence": 131,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-11-29T09:00:26.648601Z",
+   "timestamp": "2026-11-29T09:45:19.624871Z",
    "puntos": [
-    "15",
+    "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -79570,7 +79621,7 @@
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
+    "gre",
     null
    ]
   },
@@ -79693,7 +79744,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225944": {
@@ -79731,7 +79782,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225945": {
@@ -79769,7 +79820,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225946": {
@@ -79807,7 +79858,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225947": {
@@ -79827,7 +79878,7 @@
    "ranking": null,
    "paises": [
     "rus",
-    null
+    "srb"
    ]
   },
   "j2": {
@@ -79845,7 +79896,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225948": {
@@ -79865,7 +79916,7 @@
    "ranking": null,
    "paises": [
     null,
-    null
+    "gbr"
    ]
   },
   "j2": {
@@ -79874,7 +79925,7 @@
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
+    "gbr",
     null
    ]
   },
@@ -79883,7 +79934,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225949": {
@@ -79921,7 +79972,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225950": {
@@ -79959,7 +80010,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225951": {
@@ -79997,7 +80048,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225952": {
@@ -80035,7 +80086,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225953": {
@@ -80073,7 +80124,7 @@
   "motivo": null,
   "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225954": {
@@ -80092,7 +80143,7 @@
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
+    "ned",
     null
    ]
   },
@@ -80111,7 +80162,7 @@
   "motivo": null,
   "visto": "2026-11-29T00:45:26.985Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225955": {
@@ -80149,7 +80200,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225956": {
@@ -80168,7 +80219,7 @@
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
+    "svk",
     null
    ]
   },
@@ -80187,7 +80238,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225957": {
@@ -80225,7 +80276,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225958": {
@@ -80263,7 +80314,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "225968": {
@@ -80321,18 +80372,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T09:00:40.430Z",
+  "visto": "2026-11-29T09:45:25.951Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "13315",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-29T08:58:58.095372Z",
-   "age_seconds": 100,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "accepted_at": "2026-11-29T09:45:24.470879Z",
+   "age_seconds": 1,
+   "changing_sources_count": 3,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -80341,35 +80392,35 @@
    "games": [
     [
      7,
-     0
+     6
     ],
     [
      6,
-     0
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-11-29T08:58:57.850355Z",
-   "sequence": 75,
-   "server": 1,
+   "received_at": "2026-11-29T09:45:23.297541Z",
+   "sequence": 131,
+   "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-11-29T09:00:30.049351Z",
+   "timestamp": "2026-11-29T09:45:24.470871Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -80397,7 +80448,7 @@
    "ranking": null
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-11-29T09:00:40.430Z",
   "tier": "challenger_50",
@@ -80475,7 +80526,7 @@
    "ranking": 1584
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-11-29T09:00:40.430Z",
   "tier": "challenger_50",
@@ -80597,25 +80648,72 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-11-29T09:30:00Z",
+  "horario": "2026-11-29T09:20:00Z",
   "j1": {
    "id": 1318,
-   "nombre": "I. Lopez Morillo",
+   "nombre": "Imanol Lopez Morillo",
    "pais": "esp",
-   "ranking": null
+   "ranking": 607
   },
   "j2": {
    "id": 12942,
-   "nombre": "G. Mitalas",
-   "pais": null,
+   "nombre": "Georgios Mitalas",
+   "pais": "gre",
    "ranking": null
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T06:30:34.021Z",
+  "visto": "2026-11-29T09:45:25.951Z",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "13315",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-29T09:45:11.727925Z",
+   "age_seconds": 13,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "15",
+    "15"
+   ],
+   "received_at": "2026-11-29T09:45:11.196328Z",
+   "sequence": 39,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-11-29T09:45:21.275960Z",
+   "puntos": [
+    "15",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "225988": {
   "id": 225988,
@@ -80628,23 +80726,70 @@
   "genero": "men",
   "horario": "2026-11-29T09:30:00Z",
   "j1": {
-   "id": 5091,
-   "nombre": "D. Rolland",
-   "pais": null,
-   "ranking": null
+   "id": 2011,
+   "nombre": "Tomas Curras Abasolo",
+   "pais": "esp",
+   "ranking": 1061
   },
   "j2": {
-   "id": 2011,
-   "nombre": "T. Curras Abasolo",
-   "pais": null,
-   "ranking": null
+   "id": 5091,
+   "nombre": "Dominique Rolland",
+   "pais": "usa",
+   "ranking": 1588
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T06:30:34.021Z",
+  "visto": "2026-11-29T09:45:25.951Z",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "13315",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-29T09:45:07.170803Z",
+   "age_seconds": 18,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     5
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "15",
+    "0"
+   ],
+   "received_at": "2026-11-29T09:45:06.653470Z",
+   "sequence": 26,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-11-29T09:45:24.260873Z",
+   "puntos": [
+    "15",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "225989": {
   "id": 225989,
@@ -81130,25 +81275,72 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-11-29T09:00:00Z",
+  "horario": "2026-11-29T09:10:00Z",
   "j1": {
-   "id": 15555,
-   "nombre": "J. Maute",
-   "pais": "ger",
-   "ranking": null
+   "id": 5169,
+   "nombre": "James Beaven",
+   "pais": "gbr",
+   "ranking": 1325
   },
   "j2": {
-   "id": 5169,
-   "nombre": "J. Beaven",
-   "pais": null,
-   "ranking": null
+   "id": 15555,
+   "nombre": "Jannik Maute",
+   "pais": "ger",
+   "ranking": 901
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T06:30:34.022Z",
-  "tier": null,
-  "importante": false
+  "visto": "2026-11-29T09:45:25.951Z",
+  "tier": "challenger_50",
+  "importante": false,
+  "torneoId": "13480",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-29T09:44:25.923895Z",
+   "age_seconds": 59,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-11-29T09:44:25.574078Z",
+   "sequence": 51,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-11-29T09:45:24.945631Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226006": {
   "id": 226006,
@@ -81159,25 +81351,74 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-11-29T09:00:00Z",
+  "horario": "2026-11-29T09:05:00Z",
   "j1": {
    "id": 2144,
-   "nombre": "T. Radovanovic",
-   "pais": null,
-   "ranking": null
+   "nombre": "Tadija Radovanović",
+   "pais": "srb",
+   "ranking": 2219
   },
   "j2": {
    "id": 2251,
-   "nombre": "V. Manukyan",
+   "nombre": "Vardan Manukyan",
    "pais": "rus",
-   "ranking": null
+   "ranking": 1204
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T06:30:34.022Z",
-  "tier": null,
-  "importante": false
+  "visto": "2026-11-29T09:45:25.951Z",
+  "tier": "challenger_50",
+  "importante": false,
+  "torneoId": "13480",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-29T09:45:10.749033Z",
+   "age_seconds": 14,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2,
+     0
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "15",
+    "15"
+   ],
+   "received_at": "2026-11-29T09:45:10.127882Z",
+   "sequence": 57,
+   "server": 1,
+   "sets": [
+    0,
+    1
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-11-29T09:45:24.378643Z",
+   "puntos": [
+    "15",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226007": {
   "id": 226007,
@@ -81188,25 +81429,74 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-11-29T09:00:00Z",
+  "horario": "2026-11-29T09:05:00Z",
   "j1": {
    "id": 12944,
-   "nombre": "F. Reilly",
-   "pais": null,
+   "nombre": "Finn Reilly",
+   "pais": "gbr",
    "ranking": null
   },
   "j2": {
    "id": 29936,
-   "nombre": "W. Marek",
+   "nombre": "Wojciech Marek",
    "pais": "pol",
-   "ranking": null
+   "ranking": 1132
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T06:30:34.022Z",
-  "tier": null,
-  "importante": false
+  "visto": "2026-11-29T09:45:25.951Z",
+  "tier": "challenger_50",
+  "importante": false,
+  "torneoId": "13480",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-29T09:44:37.204873Z",
+   "age_seconds": 48,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-11-29T09:44:35.787192Z",
+   "sequence": 49,
+   "server": 1,
+   "sets": [
+    0,
+    1
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-11-29T09:44:45.903558Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226008": {
   "id": 226008,
@@ -81234,7 +81524,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226009": {
@@ -81263,7 +81553,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226010": {
@@ -81292,7 +81582,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226011": {
@@ -81321,7 +81611,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226012": {
@@ -81350,7 +81640,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226013": {
@@ -81379,7 +81669,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226014": {
@@ -81408,7 +81698,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226015": {
@@ -81437,7 +81727,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226016": {
@@ -81467,7 +81757,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226017": {
@@ -81497,7 +81787,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226018": {
@@ -81527,7 +81817,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226019": {
@@ -81557,7 +81847,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226020": {
@@ -81587,7 +81877,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226021": {
@@ -81617,7 +81907,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226022": {
@@ -81647,7 +81937,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226023": {
@@ -81677,7 +81967,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226024": {
@@ -81707,7 +81997,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226025": {
@@ -81737,7 +82027,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Soma Bay",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226026": {
@@ -83138,7 +83428,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226079": {
@@ -83168,7 +83458,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226080": {
@@ -83198,7 +83488,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226081": {
@@ -83228,7 +83518,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226082": {
@@ -83258,7 +83548,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226083": {
@@ -83288,7 +83578,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226084": {
@@ -83318,7 +83608,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226085": {
@@ -83348,7 +83638,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226086": {
@@ -83378,7 +83668,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226087": {
@@ -83408,7 +83698,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226088": {
@@ -83438,7 +83728,7 @@
   "motivo": null,
   "visto": "2026-11-29T06:30:34.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226097": {
@@ -83504,18 +83794,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T09:00:40.430Z",
+  "visto": "2026-11-29T09:45:25.951Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14904",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-29T09:00:00.539951Z",
-   "age_seconds": 38,
+   "accepted_at": "2026-11-29T09:44:08.440575Z",
+   "age_seconds": 77,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 2,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -83523,34 +83813,36 @@
    },
    "games": [
     [
-     2
+     6,
+     3
     ],
     [
-     2
+     4,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "40",
-    "AD"
+    "0",
+    "0"
    ],
-   "received_at": "2026-11-29T09:00:00.342533Z",
-   "sequence": 28,
-   "server": 2,
+   "received_at": "2026-11-29T09:44:07.742858Z",
+   "sequence": 78,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 1,
    "stale": false,
-   "timestamp": "2026-11-29T09:00:00.539946Z",
+   "timestamp": "2026-11-29T09:44:08.440572Z",
    "puntos": [
-    "40",
-    "AD"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -83580,15 +83872,15 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T09:00:40.430Z",
+  "visto": "2026-11-29T09:45:25.951Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14904",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-29T09:00:23.746927Z",
-   "age_seconds": 14,
+   "accepted_at": "2026-11-29T09:45:08.290721Z",
+   "age_seconds": 17,
    "changing_sources_count": 2,
    "corroborated": true,
    "corroborated_age_seconds": 5,
@@ -83599,29 +83891,31 @@
    },
    "games": [
     [
-     4
+     6,
+     2
     ],
     [
-     1
+     4,
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-11-29T09:00:23.335053Z",
-   "sequence": 29,
+   "received_at": "2026-11-29T09:45:07.923081Z",
+   "sequence": 83,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-11-29T09:00:34.534170Z",
+   "timestamp": "2026-11-29T09:45:19.695882Z",
    "puntos": [
     "0",
     "0"
@@ -83654,7 +83948,7 @@
    "ranking": null
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-11-29T09:00:40.430Z",
   "tier": "challenger_50",
@@ -83774,25 +84068,72 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-11-29T10:00:00Z",
+  "horario": "2026-11-29T09:40:00Z",
   "j1": {
    "id": 2236,
-   "nombre": "R. T. Pieleanu",
+   "nombre": "Rares Teodor Pieleanu",
    "pais": "rou",
-   "ranking": null
+   "ranking": 781
   },
   "j2": {
    "id": 2329,
-   "nombre": "M. A. Coman",
-   "pais": null,
-   "ranking": null
+   "nombre": "Mihai Alexandru Coman",
+   "pais": "rou",
+   "ranking": 1671
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T06:30:34.022Z",
+  "visto": "2026-11-29T09:45:25.951Z",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14904",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-29T09:45:22.584044Z",
+   "age_seconds": 2,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "30",
+    "40"
+   ],
+   "received_at": "2026-11-29T09:45:22.089779Z",
+   "sequence": 11,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-11-29T09:45:22.584041Z",
+   "puntos": [
+    "30",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226104": {
   "id": 226104,
@@ -83977,25 +84318,72 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-11-29T09:00:00Z",
+  "horario": "2026-11-29T09:10:00Z",
   "j1": {
-   "id": 25291,
-   "nombre": "J. Fekete",
-   "pais": null,
-   "ranking": null
+   "id": 10869,
+   "nombre": "Brian Bozemoj",
+   "pais": "ned",
+   "ranking": 1168
   },
   "j2": {
-   "id": 10869,
-   "nombre": "B. Bozemoj",
-   "pais": null,
-   "ranking": null
+   "id": 25291,
+   "nombre": "Janos Fekete",
+   "pais": "svk",
+   "ranking": 1674
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
-  "importante": false
+  "visto": "2026-11-29T09:45:25.951Z",
+  "tier": "challenger_50",
+  "importante": false,
+  "torneoId": "14905",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-29T09:44:40.807845Z",
+   "age_seconds": 44,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "40",
+    "40"
+   ],
+   "received_at": "2026-11-29T09:44:40.488465Z",
+   "sequence": 54,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-11-29T09:45:22.594037Z",
+   "puntos": [
+    "40",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226111": {
   "id": 226111,
@@ -84006,25 +84394,74 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-11-29T09:00:00Z",
+  "horario": "2026-11-29T09:05:00Z",
   "j1": {
-   "id": 1258,
-   "nombre": "J. Simundza",
-   "pais": null,
-   "ranking": null
+   "id": 1043,
+   "nombre": "Gregor Hausberger",
+   "pais": "aut",
+   "ranking": 1571
   },
   "j2": {
-   "id": 1043,
-   "nombre": "G. Hausberger",
-   "pais": null,
-   "ranking": null
+   "id": 1258,
+   "nombre": "Josip Simundza",
+   "pais": "cro",
+   "ranking": 717
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
-  "importante": false
+  "visto": "2026-11-29T09:45:25.951Z",
+  "tier": "challenger_50",
+  "importante": false,
+  "torneoId": "14905",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-29T09:45:03.451433Z",
+   "age_seconds": 22,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3,
+     0
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-11-29T09:45:03.043527Z",
+   "sequence": 64,
+   "server": 1,
+   "sets": [
+    0,
+    1
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-11-29T09:45:14.954595Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226112": {
   "id": 226112,
@@ -84052,7 +84489,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226113": {
@@ -84081,7 +84518,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226114": {
@@ -84110,7 +84547,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226115": {
@@ -84139,7 +84576,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226116": {
@@ -84168,7 +84605,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226117": {
@@ -84197,7 +84634,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226118": {
@@ -84226,7 +84663,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226119": {
@@ -84255,7 +84692,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226120": {
@@ -84284,7 +84721,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226121": {
@@ -84313,7 +84750,7 @@
   "estado": "programado",
   "motivo": null,
   "visto": "2026-11-29T06:30:34.021Z",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "226122": {
