@@ -78662,9 +78662,9 @@
    "ranking": 123
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-11-29T03:15:28.974Z",
+  "visto": "2026-11-29T03:45:38.502Z",
   "torneoClave": "challenger|Playford 2",
   "tier": "challenger_75",
   "importante": true,
@@ -78672,11 +78672,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-29T03:14:53.163917Z",
-   "age_seconds": 35,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "accepted_at": "2026-11-29T03:20:17.472402Z",
+   "age_seconds": 1520,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -78691,34 +78691,47 @@
     [
      6,
      3,
-     6
+     7
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 1,
+   "is_tiebreak": false,
+   "observed_age_seconds": 1520,
    "origin": "observed",
    "points": [
-    "10",
-    "11"
+    "0",
+    "0"
    ],
-   "received_at": "2026-11-29T03:14:52.888480Z",
-   "sequence": 233,
-   "server": 1,
+   "received_at": "2026-11-29T03:20:16.879357Z",
+   "sequence": 240,
+   "server": 2,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-11-29T03:15:26.565846Z",
-   "puntos": [
-    "10",
-    "11"
+   "tiebreaks": [
+    null,
+    null,
+    {
+     "p1": 13,
+     "p2": 15
+    }
    ],
-   "saca": 1
+   "tiebreaks_source": [
+    null,
+    null,
+    "summary"
+   ],
+   "timestamp": "2026-11-29T03:20:17.472397Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "225903": {
   "id": 225903,
@@ -78745,7 +78758,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T03:15:28.974Z",
+  "visto": "2026-11-29T03:45:38.189Z",
   "torneoClave": "challenger|Yokohama",
   "tier": "challenger_75",
   "importante": true,
@@ -78753,11 +78766,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-29T03:14:40.990243Z",
-   "age_seconds": 47,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-11-29T03:45:24.262333Z",
+   "age_seconds": 13,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -78766,33 +78779,33 @@
    "games": [
     [
      6,
-     0
+     3
     ],
     [
      3,
-     0
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "40",
+    "40"
    ],
-   "received_at": "2026-11-29T03:14:40.575568Z",
-   "sequence": 55,
+   "received_at": "2026-11-29T03:45:24.147332Z",
+   "sequence": 91,
    "server": 1,
    "sets": [
     1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-11-29T03:15:22.198216Z",
+   "timestamp": "2026-11-29T03:45:34.666036Z",
    "puntos": [
-    "0",
-    "0"
+    "40",
+    "40"
    ],
    "saca": 1
   },
