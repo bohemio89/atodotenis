@@ -50,6 +50,65 @@
   ],
   "bloques": [
     {
+      "despuesDe": 1,
+      "tipo": "datos",
+      "titulo": {
+        "es": "La final en números",
+        "en": "The final in numbers"
+      },
+      "items": [
+        {
+          "valor": "4",
+          "texto": {
+            "es": "títulos seguidos de Italia, algo que no pasaba desde Estados Unidos a principios de los 70",
+            "en": "straight titles for Italy, unmatched since the United States in the early 1970s"
+          }
+        },
+        {
+          "valor": "5",
+          "texto": {
+            "es": "Copas Davis en la historia de Italia: 1976, 2023, 2024, 2025 y 2026",
+            "en": "Davis Cup titles in Italy's history: 1976, 2023, 2024, 2025 and 2026"
+          }
+        },
+        {
+          "valor": "5",
+          "texto": {
+            "es": "partidos ganados por Musetti en la semana: tres en singles y dos en dobles",
+            "en": "matches won by Musetti this week: three in singles and two in doubles"
+          }
+        },
+        {
+          "valor": {
+            "es": "3 de 3",
+            "en": "3 of 3"
+          },
+          "texto": {
+            "es": "series de Italia terminaron 2-1 y las definió el dobles",
+            "en": "Italian ties ended 2-1, each decided by the doubles"
+          }
+        },
+        {
+          "valor": "2",
+          "texto": {
+            "es": "match points que Cobolli le salvó a Alcaraz antes del tie-break",
+            "en": "match points Cobolli saved against Alcaraz before the tie-break"
+          }
+        },
+        {
+          "valor": "9-6",
+          "texto": {
+            "es": "el historial entre Italia y España en la Copa Davis, ahora a favor de los italianos",
+            "en": "Italy's Davis Cup head-to-head lead over Spain after this final"
+          }
+        }
+      ],
+      "fuente": {
+        "es": "Copa Davis (daviscup.com)",
+        "en": "Davis Cup (daviscup.com)"
+      }
+    },
+    {
       "despuesDe": 4,
       "tipo": "serie",
       "titulo": {
@@ -144,6 +203,58 @@
               5
             ]
           ]
+        }
+      ],
+      "fuente": {
+        "es": "Copa Davis (daviscup.com)",
+        "en": "Davis Cup (daviscup.com)"
+      }
+    },
+    {
+      "despuesDe": 5,
+      "tipo": "imagen",
+      "url": "/notas/copa-davis-2026-final-dobles-italia.jpg",
+      "alt": {
+        "es": "Musetti y Vavassori se saludan durante el dobles de la final ante España",
+        "en": "Musetti and Vavassori touch hands during the doubles in the final against Spain"
+      },
+      "epigrafe": {
+        "es": "Musetti y Vavassori, la pareja que cerró las tres series de Italia. Foto: Davis Cup",
+        "en": "Musetti and Vavassori, the pair who closed out all three Italian ties. Photo: Davis Cup"
+      }
+    },
+    {
+      "despuesDe": 6,
+      "tipo": "barras",
+      "titulo": {
+        "es": "Minutos de juego en la final",
+        "en": "Minutes played in the final"
+      },
+      "items": [
+        {
+          "nombre": {
+            "es": "Musetti-Jódar",
+            "en": "Musetti-Jódar"
+          },
+          "valor": 182,
+          "etiqueta": "3 h 02 min",
+          "destacado": true
+        },
+        {
+          "nombre": {
+            "es": "Dobles",
+            "en": "Doubles"
+          },
+          "valor": 99,
+          "etiqueta": "1 h 39 min"
+        },
+        {
+          "nombre": {
+            "es": "Alcaraz-Cobolli",
+            "en": "Alcaraz-Cobolli"
+          },
+          "valor": 93,
+          "etiqueta": "1 h 33 min"
         }
       ],
       "fuente": {
@@ -321,6 +432,60 @@
           ]
         }
       ]
+    },
+    {
+      "despuesDe": 8,
+      "tipo": "linea",
+      "titulo": {
+        "es": "Las cinco Copas Davis de Italia",
+        "en": "Italy's five Davis Cup titles"
+      },
+      "items": [
+        {
+          "cuando": "1976",
+          "que": {
+            "es": "Final ante Chile en Santiago",
+            "en": "Final against Chile in Santiago"
+          },
+          "estado": "gano"
+        },
+        {
+          "cuando": "2023",
+          "que": {
+            "es": "Final ante Australia en Málaga",
+            "en": "Final against Australia in Malaga"
+          },
+          "estado": "gano"
+        },
+        {
+          "cuando": "2024",
+          "que": {
+            "es": "Final ante Países Bajos en Málaga",
+            "en": "Final against the Netherlands in Malaga"
+          },
+          "estado": "gano"
+        },
+        {
+          "cuando": "2025",
+          "que": {
+            "es": "Final ante España en Bolonia",
+            "en": "Final against Spain in Bologna"
+          },
+          "estado": "gano"
+        },
+        {
+          "cuando": "2026",
+          "que": {
+            "es": "Final ante España en Bolonia",
+            "en": "Final against Spain in Bologna"
+          },
+          "estado": "gano"
+        }
+      ],
+      "fuente": {
+        "es": "Copa Davis (daviscup.com)",
+        "en": "Davis Cup (daviscup.com)"
+      }
     }
   ],
   "en": {
