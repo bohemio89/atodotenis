@@ -78664,7 +78664,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T02:00:47.513Z",
+  "visto": "2026-11-29T02:45:26.236Z",
   "torneoClave": "challenger|Playford 2",
   "tier": "challenger_75",
   "importante": true,
@@ -78672,11 +78672,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-29T01:59:25.525185Z",
-   "age_seconds": 80,
+   "accepted_at": "2026-11-29T02:44:43.482682Z",
+   "age_seconds": 42,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "corroborated_age_seconds": 7,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -78685,33 +78685,35 @@
    "games": [
     [
      4,
-     3
+     6,
+     4
     ],
     [
      6,
-     2
+     3,
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 7,
    "origin": "observed",
    "points": [
     "0",
-    "0"
+    "30"
    ],
-   "received_at": "2026-11-29T01:59:25.211038Z",
-   "sequence": 119,
+   "received_at": "2026-11-29T02:44:42.849637Z",
+   "sequence": 188,
    "server": 2,
    "sets": [
-    0,
+    1,
     1
    ],
-   "sources_count": 1,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-11-29T01:59:36.341782Z",
+   "timestamp": "2026-11-29T02:45:05.875405Z",
    "puntos": [
     "0",
-    "0"
+    "30"
    ],
    "saca": 2
   },
@@ -78727,26 +78729,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-11-29T02:30:00Z",
+  "horario": "2026-11-29T02:40:00Z",
   "j1": {
-   "id": 84,
-   "nombre": "Hayato Matsuoka",
-   "pais": "jpn",
-   "ranking": 274
-  },
-  "j2": {
    "id": 75,
    "nombre": "Masamichi Imamura",
    "pais": "jpn",
-   "ranking": 434
+   "ranking": 419
+  },
+  "j2": {
+   "id": 84,
+   "nombre": "Hayato Matsuoka",
+   "pais": "jpn",
+   "ranking": 338
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-29T00:45:26.985Z",
+  "visto": "2026-11-29T02:45:26.236Z",
   "torneoClave": "challenger|Yokohama",
   "tier": "challenger_75",
-  "importante": true
+  "importante": true,
+  "torneoId": "2510",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-29T02:45:12.058850Z",
+   "age_seconds": 13,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "40",
+    "0"
+   ],
+   "received_at": "2026-11-29T02:45:11.783766Z",
+   "sequence": 9,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-11-29T02:45:12.058841Z",
+   "puntos": [
+    "40",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "225908": {
   "id": 225908,
