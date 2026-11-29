@@ -64882,7 +64882,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-11-25T16:30:41.365Z",
+  "visto": "2026-11-29T04:30:45.758Z",
   "torneoClave": "challenger|Hersonissos 4",
   "tier": "challenger_50",
   "importante": false,
@@ -64890,11 +64890,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-25T11:45:01.397579Z",
-   "age_seconds": 26,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-11-25T11:55:27.074694Z",
+   "age_seconds": 318918,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 318898,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -64903,38 +64903,38 @@
    "games": [
     [
      7,
-     5
+     6
     ],
     [
      5,
-     3
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 318898,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-11-25T11:45:01.155960Z",
-   "sequence": 143,
+   "received_at": "2026-11-25T11:55:25.387056Z",
+   "sequence": 152,
    "server": 1,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-11-25T11:45:26.305567Z",
+   "timestamp": "2026-11-25T11:55:27.074689Z",
    "puntos": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "224930": {
   "id": 224930,
@@ -78545,21 +78545,21 @@
    "ranking": 544
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-11-29T01:15:27.393Z",
+  "visto": "2026-11-29T04:30:45.647Z",
   "torneoClave": "challenger|San Salvador (El Salvador)",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14883",
   "cubierto": false,
-  "resultado": null,
+  "resultado": "retired",
   "score": {
    "accepted_at": "2026-11-29T01:03:07.775953Z",
-   "age_seconds": 737,
+   "age_seconds": 12457,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 174,
+   "corroborated_age_seconds": 11894,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -78576,7 +78576,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 174,
+   "observed_age_seconds": 11894,
    "origin": "observed",
    "points": [
     "0",
@@ -78590,7 +78590,18 @@
     0
    ],
    "sources_count": 0,
-   "stale": true,
+   "stale": false,
+   "tiebreaks": [
+    {
+     "p1": 7,
+     "p2": 4
+    },
+    null
+   ],
+   "tiebreaks_source": [
+    "summary",
+    null
+   ],
    "timestamp": "2026-11-29T01:04:46.436858Z",
    "puntos": [
     "0",
@@ -78598,8 +78609,8 @@
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "225878": {
   "id": 225878,
@@ -78756,9 +78767,9 @@
    "ranking": 338
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-11-29T03:45:38.189Z",
+  "visto": "2026-11-29T04:30:45.446Z",
   "torneoClave": "challenger|Yokohama",
   "tier": "challenger_75",
   "importante": true,
@@ -78766,11 +78777,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-29T03:45:24.262333Z",
+   "accepted_at": "2026-11-29T04:30:32.157948Z",
    "age_seconds": 13,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "changing_sources_count": 2,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -78779,38 +78790,38 @@
    "games": [
     [
      6,
-     3
+     7
     ],
     [
      3,
-     1
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 13,
    "origin": "observed",
    "points": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-11-29T03:45:24.147332Z",
-   "sequence": 91,
+   "received_at": "2026-11-29T04:30:31.727033Z",
+   "sequence": 148,
    "server": 1,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-11-29T03:45:34.666036Z",
+   "timestamp": "2026-11-29T04:30:32.157942Z",
    "puntos": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "225908": {
   "id": 225908,
