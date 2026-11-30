@@ -81618,17 +81618,17 @@
  },
  "226035": {
   "id": 226035,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Temuco",
   "ronda": "Temuco - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-11-30T22:30:00Z",
+  "horario": "2026-11-30T23:20:00Z",
   "j1": {
    "id": 47538,
-   "nombre": "Brown/ Kuhar",
+   "nombre": "Brown / Kuhar",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -81638,7 +81638,7 @@
   },
   "j2": {
    "id": 47539,
-   "nombre": "De La Pena/ Perez",
+   "nombre": "Bautista De La Pena / Perez",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -81647,12 +81647,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-30T19:45:48.687Z",
+  "visto": "2026-11-30T23:45:30.312Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "8324",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-30T23:45:15.971770Z",
+   "age_seconds": 10,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "40"
+   ],
+   "received_at": "2026-11-30T23:45:15.613376Z",
+   "sequence": 41,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-11-30T23:45:24.234916Z",
+   "puntos": [
+    "0",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226036": {
   "id": 226036,
@@ -81723,7 +81770,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-11-30T23:00:45.931Z",
   "torneoClave": "challenger|Temuco, Chile, Doubles",
@@ -88715,7 +88762,7 @@
    "ranking": 1378
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-11-30T23:00:46.073Z",
   "torneoClave": "challenger|Hersonissos 5",
@@ -89031,7 +89078,7 @@
    "ranking": 1454
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-11-30T23:00:46.170Z",
   "torneoClave": "challenger|Hersonissos 5",
@@ -89583,7 +89630,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-30T23:00:45.932Z",
+  "visto": "2026-11-30T23:45:30.313Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": "challenger_50",
   "importante": false,
@@ -89592,10 +89639,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-11-30T15:42:41.535103Z",
-   "age_seconds": 26283,
+   "age_seconds": 28965,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 25709,
+   "corroborated_age_seconds": 28391,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -89610,7 +89657,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "40",
@@ -89625,7 +89672,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-11-30T23:00:38.890907Z",
+   "timestamp": "2026-11-30T23:45:25.707674Z",
    "puntos": [
     "40",
     "40"
@@ -91669,7 +91716,7 @@
    "ranking": 336
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-11-30T23:00:45.932Z",
   "torneoClave": "challenger|Quito, Ecuador",
