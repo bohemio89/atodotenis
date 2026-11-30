@@ -81648,17 +81648,17 @@
  },
  "226030": {
   "id": 226030,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Bogota 4",
   "ronda": "Bogota 2 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-11-30T21:25:00Z",
+  "horario": "2026-11-30T21:35:00Z",
   "j1": {
    "id": 47535,
-   "nombre": "Osorio/ Serrano",
+   "nombre": "Osorio / Serrano",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -81668,7 +81668,7 @@
   },
   "j2": {
    "id": 47536,
-   "nombre": "Claverie/ Perez",
+   "nombre": "Lorenzo Claverie / Perez",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -81677,12 +81677,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-30T19:45:48.687Z",
+  "visto": "2026-11-30T21:45:34.535Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "13511",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-30T21:44:38.628040Z",
+   "age_seconds": 55,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 9,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-11-30T21:44:38.346908Z",
+   "sequence": 18,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-11-30T21:45:32.498100Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226031": {
   "id": 226031,
@@ -81793,7 +81840,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-30T21:00:50.048Z",
+  "visto": "2026-11-30T21:45:34.535Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -81801,11 +81848,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-30T21:00:26.543726Z",
-   "age_seconds": 22,
+   "accepted_at": "2026-11-30T21:45:28.727224Z",
+   "age_seconds": 5,
    "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -81813,34 +81860,36 @@
    },
    "games": [
     [
-     2
+     6,
+     4
     ],
     [
+     3,
      3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "40",
+    "15"
    ],
-   "received_at": "2026-11-30T21:00:25.648074Z",
-   "sequence": 25,
-   "server": 2,
+   "received_at": "2026-11-30T21:45:28.609424Z",
+   "sequence": 91,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-11-30T21:00:26.543722Z",
+   "timestamp": "2026-11-30T21:45:28.727222Z",
    "puntos": [
-    "0",
-    "0"
+    "40",
+    "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -81961,17 +82010,17 @@
  },
  "226037": {
   "id": 226037,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Temuco",
   "ronda": "Temuco - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-11-30T21:00:00Z",
+  "horario": "2026-11-30T21:10:00Z",
   "j1": {
    "id": 47542,
-   "nombre": "Cossu/ Soto",
+   "nombre": "Milledge Cossu / Soto",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -81981,7 +82030,7 @@
   },
   "j2": {
    "id": 47543,
-   "nombre": "Leite/ Loureiro",
+   "nombre": "Leite / Loureiro",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -81990,12 +82039,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-30T19:45:48.687Z",
+  "visto": "2026-11-30T21:45:34.535Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "8324",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-11-30T21:45:19.766228Z",
+   "age_seconds": 14,
+   "changing_sources_count": 2,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-11-30T21:45:19.184105Z",
+   "sequence": 56,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-11-30T21:45:28.739018Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226038": {
   "id": 226038,
@@ -82799,7 +82895,7 @@
    "ranking": 335
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-11-30T21:00:50.048Z",
   "torneoClave": "challenger|Angers",
@@ -88149,7 +88245,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-30T21:00:50.048Z",
+  "visto": "2026-11-30T21:45:34.535Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -88157,11 +88253,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-30T21:00:34.791535Z",
-   "age_seconds": 14,
+   "accepted_at": "2026-11-30T21:45:06.856512Z",
+   "age_seconds": 27,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 5,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -88169,34 +88265,36 @@
    },
    "games": [
     [
+     4,
      2
     ],
     [
-     4
+     6,
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-11-30T21:00:34.387975Z",
-   "sequence": 39,
-   "server": 1,
+   "received_at": "2026-11-30T21:45:05.633390Z",
+   "sequence": 98,
+   "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-11-30T21:00:42.897563Z",
+   "timestamp": "2026-11-30T21:45:32.465522Z",
    "puntos": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -88256,7 +88354,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-30T21:00:50.048Z",
+  "visto": "2026-11-30T21:45:34.535Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -88264,11 +88362,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-30T21:00:22.871731Z",
-   "age_seconds": 26,
+   "accepted_at": "2026-11-30T21:45:00.802223Z",
+   "age_seconds": 33,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 8,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -88277,35 +88375,37 @@
    "games": [
     [
      1,
-     4
+     6,
+     2
     ],
     [
      6,
+     3,
      3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 8,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-11-30T21:00:22.451900Z",
-   "sequence": 85,
-   "server": 2,
+   "received_at": "2026-11-30T21:44:59.292114Z",
+   "sequence": 145,
+   "server": 1,
    "sets": [
-    0,
+    1,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-11-30T21:00:32.722455Z",
+   "timestamp": "2026-11-30T21:45:09.310425Z",
    "puntos": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -89780,7 +89880,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-30T21:00:50.048Z",
+  "visto": "2026-11-30T21:45:34.535Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": "challenger_50",
   "importante": false,
@@ -89789,10 +89889,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-11-30T15:42:41.535103Z",
-   "age_seconds": 19087,
+   "age_seconds": 21772,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 18513,
+   "corroborated_age_seconds": 21198,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -89807,7 +89907,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
     "40",
@@ -89822,7 +89922,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-11-30T21:00:41.651970Z",
+   "timestamp": "2026-11-30T21:45:33.553772Z",
    "puntos": [
     "40",
     "40"
@@ -91896,7 +91996,7 @@
    "ranking": 1496
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-11-30T21:00:50.048Z",
   "torneoClave": "challenger|Quito",
@@ -92240,7 +92340,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-11-30T21:00:50.047Z",
+  "visto": "2026-11-30T21:45:34.535Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -92248,11 +92348,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-11-30T21:00:25.579227Z",
-   "age_seconds": 23,
+   "accepted_at": "2026-11-30T21:45:32.522403Z",
+   "age_seconds": 1,
    "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -92262,23 +92362,23 @@
     [
      6,
      6,
-     0
+     5
     ],
     [
      1,
      7,
-     1
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "30",
-    "30"
+    "0",
+    "40"
    ],
-   "received_at": "2026-11-30T21:00:25.351389Z",
-   "sequence": 146,
+   "received_at": "2026-11-30T21:45:32.107456Z",
+   "sequence": 200,
    "server": 1,
    "sets": [
     1,
@@ -92286,10 +92386,10 @@
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-11-30T21:00:42.293031Z",
+   "timestamp": "2026-11-30T21:45:32.522402Z",
    "puntos": [
-    "30",
-    "30"
+    "0",
+    "40"
    ],
    "saca": 1
   },
