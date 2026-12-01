@@ -83962,9 +83962,9 @@
    "ranking": 143
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-01T20:15:29.262Z",
+  "visto": "2026-12-01T22:00:43.103Z",
   "torneoClave": "challenger|Angers",
   "tier": "wta_125",
   "importante": false,
@@ -83972,11 +83972,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T20:15:11.414239Z",
-   "age_seconds": 17,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 8,
+   "accepted_at": "2026-12-01T20:44:40.420842Z",
+   "age_seconds": 4562,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -83985,38 +83985,38 @@
    "games": [
     [
      6,
-     1
+     6
     ],
     [
      1,
-     0
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 4562,
    "origin": "observed",
    "points": [
     "0",
-    "15"
+    "0"
    ],
-   "received_at": "2026-12-01T20:15:11.104511Z",
-   "sequence": 54,
+   "received_at": "2026-12-01T20:44:08.505566Z",
+   "sequence": 100,
    "server": 1,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-01T20:15:27.932087Z",
+   "timestamp": "2026-12-01T20:44:40.420836Z",
    "puntos": [
     "0",
-    "15"
+    "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "226066": {
   "id": 226066,
@@ -88672,7 +88672,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T21:30:42.088Z",
+  "visto": "2026-12-01T22:00:42.172Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -88680,11 +88680,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T21:29:13.004123Z",
-   "age_seconds": 87,
+   "accepted_at": "2026-12-01T22:00:30.477709Z",
+   "age_seconds": 10,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -88692,34 +88692,36 @@
    },
    "games": [
     [
-     2
+     6,
+     0
     ],
     [
-     1
+     4,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-01T21:29:12.270173Z",
-   "sequence": 30,
-   "server": 2,
+   "received_at": "2026-12-01T22:00:29.996297Z",
+   "sequence": 72,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 1,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-01T21:29:22.574096Z",
+   "timestamp": "2026-12-01T22:00:38.745582Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -89714,8 +89716,8 @@
  "226193": {
   "id": 226193,
   "tour": "challenger",
-  "torneo": "Bogota (Los Lagartos), Colombia",
-  "ronda": "Round of 32",
+  "torneo": "Bogota 4",
+  "ronda": "Bogota 2 - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
@@ -89734,21 +89736,21 @@
    "ranking": 412
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-01T20:45:38.414Z",
-  "torneoClave": "challenger|Bogota (Los Lagartos), Colombia",
+  "visto": "2026-12-01T22:00:42.294Z",
+  "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
   "torneoId": "13512",
   "cubierto": false,
-  "resultado": null,
+  "resultado": "retired",
   "score": {
-   "accepted_at": "2026-12-01T20:45:01.124999Z",
-   "age_seconds": 35,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-01T21:17:26.292686Z",
+   "age_seconds": 2595,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 2267,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -89756,37 +89758,39 @@
    },
    "games": [
     [
-     2
+     7,
+     0
     ],
     [
-     1
+     5,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 2267,
    "origin": "observed",
    "points": [
-    "15",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-01T20:44:59.830024Z",
-   "sequence": 21,
-   "server": 2,
+   "received_at": "2026-12-01T21:17:26.112743Z",
+   "sequence": 70,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-01T20:45:24.355170Z",
+   "timestamp": "2026-12-01T21:22:36.609971Z",
    "puntos": [
-    "15",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "226194": {
   "id": 226194,
@@ -89813,7 +89817,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T21:30:42.087Z",
+  "visto": "2026-12-01T22:00:42.172Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -89821,11 +89825,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T21:30:09.199457Z",
-   "age_seconds": 31,
+   "accepted_at": "2026-12-01T22:00:11.967255Z",
+   "age_seconds": 28,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 9,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -89833,32 +89837,34 @@
    },
    "games": [
     [
-     4
+     4,
+     2
     ],
     [
-     5
+     6,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "0",
+    "30"
    ],
-   "received_at": "2026-12-01T21:30:08.274851Z",
-   "sequence": 58,
+   "received_at": "2026-12-01T22:00:11.599952Z",
+   "sequence": 97,
    "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-01T21:30:37.031297Z",
+   "timestamp": "2026-12-01T22:00:35.595750Z",
    "puntos": [
-    "30",
-    "40"
+    "0",
+    "30"
    ],
    "saca": 2
   },
@@ -89997,9 +90003,9 @@
    "ranking": 976
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-01T19:30:55.970Z",
+  "visto": "2026-12-01T22:00:43.500Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -90007,11 +90013,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T19:30:22.896157Z",
-   "age_seconds": 32,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 8,
+   "accepted_at": "2026-12-01T20:14:28.117973Z",
+   "age_seconds": 6375,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -90019,37 +90025,39 @@
    },
    "games": [
     [
-     4
+     6,
+     6
     ],
     [
+     2,
      2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 6375,
    "origin": "observed",
    "points": [
-    "40",
+    "0",
     "0"
    ],
-   "received_at": "2026-12-01T19:30:22.734989Z",
-   "sequence": 40,
+   "received_at": "2026-12-01T20:14:06.669662Z",
+   "sequence": 91,
    "server": 2,
    "sets": [
-    0,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-01T19:30:50.355816Z",
+   "timestamp": "2026-12-01T20:14:28.117967Z",
    "puntos": [
-    "40",
+    "0",
     "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "226198": {
   "id": 226198,
@@ -90405,9 +90413,9 @@
    "ranking": 642
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-01T20:15:29.262Z",
+  "visto": "2026-12-01T22:00:43.302Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -90415,54 +90423,57 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T20:15:28.245471Z",
-   "age_seconds": 0,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-01T20:37:51.920434Z",
+   "age_seconds": 4971,
+   "changing_sources_count": 0,
    "corroborated": false,
    "corroborated_age_seconds": null,
-   "deciding_match_tiebreak_next": null,
-   "deciding_set": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
    "games": [
     [
      6,
-     3
+     6
     ],
     [
      4,
-     2
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 4971,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-01T20:15:27.587737Z",
-   "sequence": 80,
+   "received_at": "2026-12-01T20:37:08.259258Z",
+   "sequence": 111,
    "server": 1,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-01T20:15:28.245467Z",
+   "timestamp": "2026-12-01T20:37:51.920428Z",
    "puntos": [
     "0",
     "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "226203": {
   "id": 226203,
   "tour": "challenger",
-  "torneo": "Bogota (Los Lagartos), Colombia",
-  "ronda": "Round of 32",
+  "torneo": "Bogota 4",
+  "ronda": "Bogota 2 - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
@@ -90481,21 +90492,21 @@
    "ranking": 367
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-01T20:45:38.413Z",
-  "torneoClave": "challenger|Bogota (Los Lagartos), Colombia",
+  "visto": "2026-12-01T22:00:43.384Z",
+  "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
   "torneoId": "13512",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T20:45:17.798286Z",
-   "age_seconds": 18,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "accepted_at": "2026-12-01T21:03:49.460194Z",
+   "age_seconds": 3413,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -90504,38 +90515,38 @@
    "games": [
     [
      6,
-     2
+     6
     ],
     [
      4,
-     1
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 3413,
    "origin": "observed",
    "points": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-01T20:45:17.057408Z",
-   "sequence": 124,
+   "received_at": "2026-12-01T21:03:08.288497Z",
+   "sequence": 155,
    "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-01T20:45:27.488588Z",
+   "timestamp": "2026-12-01T21:03:49.460188Z",
    "puntos": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "226589": {
   "id": 226589,
@@ -94883,7 +94894,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T21:30:42.087Z",
+  "visto": "2026-12-01T22:00:42.172Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -94891,11 +94902,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T21:30:35.207664Z",
-   "age_seconds": 5,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-01T21:50:48.751775Z",
+   "age_seconds": 591,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 122,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -94905,34 +94916,34 @@
     [
      7,
      3,
-     1
+     3
     ],
     [
      5,
      6,
-     2
+     4
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "15",
-    "30"
+    "40",
+    "40"
    ],
-   "received_at": "2026-12-01T21:30:34.099530Z",
-   "sequence": 171,
+   "received_at": "2026-12-01T21:50:48.518786Z",
+   "sequence": 205,
    "server": 2,
    "sets": [
     1,
     1
    ],
-   "sources_count": 3,
-   "stale": false,
-   "timestamp": "2026-12-01T21:30:35.207660Z",
+   "sources_count": 1,
+   "stale": true,
+   "timestamp": "2026-12-01T22:00:37.991767Z",
    "puntos": [
-    "15",
-    "30"
+    "40",
+    "40"
    ],
    "saca": 2
   },
@@ -96751,7 +96762,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T21:30:42.088Z",
+  "visto": "2026-12-01T22:00:42.172Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -96759,11 +96770,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T21:30:09.149703Z",
-   "age_seconds": 31,
+   "accepted_at": "2026-12-01T22:00:39.867208Z",
+   "age_seconds": 0,
    "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -96771,31 +96782,33 @@
    },
    "games": [
     [
-     1
+     6,
+     0
     ],
     [
-     0
+     1,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "30",
+    "0",
     "0"
    ],
-   "received_at": "2026-12-01T21:30:08.274851Z",
-   "sequence": 12,
+   "received_at": "2026-12-01T22:00:39.165196Z",
+   "sequence": 59,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-01T21:30:37.080803Z",
+   "timestamp": "2026-12-01T22:00:39.867201Z",
    "puntos": [
-    "30",
+    "0",
     "0"
    ],
    "saca": 1
@@ -97342,8 +97355,8 @@
  "227292": {
   "id": 227292,
   "tour": "challenger",
-  "torneo": "Temuco, Chile",
-  "ronda": "Round of 32",
+  "torneo": "Temuco",
+  "ronda": "Temuco - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
@@ -97362,21 +97375,21 @@
    "ranking": 816
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-01T20:45:38.414Z",
-  "torneoClave": "challenger|Temuco, Chile",
+  "visto": "2026-12-01T22:00:42.395Z",
+  "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
   "torneoId": "8312",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T20:45:17.787062Z",
-   "age_seconds": 18,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "accepted_at": "2026-12-01T21:07:15.168515Z",
+   "age_seconds": 3207,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -97385,44 +97398,44 @@
    "games": [
     [
      1,
-     1
+     2
     ],
     [
      6,
-     1
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 3207,
    "origin": "observed",
    "points": [
-    "15",
-    "30"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-01T20:45:17.057407Z",
-   "sequence": 64,
+   "received_at": "2026-12-01T21:06:48.157162Z",
+   "sequence": 93,
    "server": 1,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 4,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-01T20:45:27.291701Z",
+   "timestamp": "2026-12-01T21:07:15.168509Z",
    "puntos": [
-    "15",
-    "30"
+    "0",
+    "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "227293": {
   "id": 227293,
   "tour": "challenger",
-  "torneo": "Temuco, Chile",
-  "ronda": "Round of 32",
+  "torneo": "Temuco",
+  "ronda": "Temuco - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
@@ -97443,19 +97456,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T21:30:42.087Z",
-  "torneoClave": "challenger|Temuco, Chile",
+  "visto": "2026-12-01T22:00:42.172Z",
+  "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
   "torneoId": "8312",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T21:30:14.515621Z",
-   "age_seconds": 26,
+   "accepted_at": "2026-12-01T22:00:30.417757Z",
+   "age_seconds": 10,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 9,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -97463,34 +97476,36 @@
    },
    "games": [
     [
+     6,
      4
     ],
     [
+     1,
      1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
     "15",
-    "0"
+    "15"
    ],
-   "received_at": "2026-12-01T21:30:13.687734Z",
-   "sequence": 30,
-   "server": 1,
+   "received_at": "2026-12-01T22:00:29.996297Z",
+   "sequence": 73,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-01T21:30:35.119900Z",
+   "timestamp": "2026-12-01T22:00:38.550669Z",
    "puntos": [
     "15",
-    "0"
+    "15"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -97819,7 +97834,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T21:30:42.087Z",
+  "visto": "2026-12-01T22:00:42.172Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -97827,11 +97842,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T21:30:06.750592Z",
-   "age_seconds": 34,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-01T21:52:01.907403Z",
+   "age_seconds": 518,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 123,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -97841,36 +97856,36 @@
     [
      4,
      6,
-     1
+     2
     ],
     [
      6,
      3,
-     1
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "40",
+    "15"
    ],
-   "received_at": "2026-12-01T21:30:06.075889Z",
-   "sequence": 160,
-   "server": 2,
+   "received_at": "2026-12-01T21:52:01.536502Z",
+   "sequence": 196,
+   "server": 1,
    "sets": [
     1,
     1
    ],
-   "sources_count": 2,
-   "stale": false,
-   "timestamp": "2026-12-01T21:30:37.063231Z",
+   "sources_count": 1,
+   "stale": true,
+   "timestamp": "2026-12-01T22:00:33.719848Z",
    "puntos": [
-    "0",
-    "0"
+    "40",
+    "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
