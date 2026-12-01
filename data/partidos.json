@@ -82130,7 +82130,7 @@
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
+    "ita",
     "arg"
    ]
   },
@@ -88656,26 +88656,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-01T21:00:00Z",
+  "horario": "2026-12-01T21:15:00Z",
   "j1": {
    "id": 174,
    "nombre": "Federico Agustin Gomez",
    "pais": "arg",
-   "ranking": 207
+   "ranking": 349
   },
   "j2": {
    "id": 334,
-   "nombre": "V. C. Loureiro J.",
+   "nombre": "Joao Victor Couto Loureiro",
    "pais": "bra",
-   "ranking": null
+   "ranking": 796
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T19:30:55.970Z",
+  "visto": "2026-12-01T21:30:42.088Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "8312",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-01T21:29:13.004123Z",
+   "age_seconds": 87,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-01T21:29:12.270173Z",
+   "sequence": 30,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 1,
+   "stale": false,
+   "timestamp": "2026-12-01T21:29:22.574096Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226140": {
   "id": 226140,
@@ -89687,7 +89734,7 @@
    "ranking": 412
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-01T20:45:38.414Z",
   "torneoClave": "challenger|Bogota (Los Lagartos), Colombia",
@@ -89750,26 +89797,73 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-01T20:50:00Z",
+  "horario": "2026-12-01T21:00:00Z",
   "j1": {
+   "id": 7581,
+   "nombre": "Johan Alexander Rodriguez Rodriguez",
+   "pais": "col",
+   "ranking": 789
+  },
+  "j2": {
    "id": 10112,
    "nombre": "Lucas Andrade da Silva",
    "pais": "bra",
-   "ranking": 574
-  },
-  "j2": {
-   "id": 7581,
-   "nombre": "J. A. Rodriguez",
-   "pais": "col",
-   "ranking": null
+   "ranking": 525
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T19:30:55.970Z",
+  "visto": "2026-12-01T21:30:42.087Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "13512",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-01T21:30:09.199457Z",
+   "age_seconds": 31,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 9,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     5
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "30",
+    "40"
+   ],
+   "received_at": "2026-12-01T21:30:08.274851Z",
+   "sequence": 58,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-01T21:30:37.031297Z",
+   "puntos": [
+    "30",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226195": {
   "id": 226195,
@@ -90387,7 +90481,7 @@
    "ranking": 367
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-01T20:45:38.413Z",
   "torneoClave": "challenger|Bogota (Los Lagartos), Colombia",
@@ -94767,8 +94861,8 @@
  "226961": {
   "id": 226961,
   "tour": "challenger",
-  "torneo": "Quito, Ecuador",
-  "ronda": "Round of 32",
+  "torneo": "Quito",
+  "ronda": "Quito - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
@@ -94789,19 +94883,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T20:45:38.413Z",
-  "torneoClave": "challenger|Quito, Ecuador",
+  "visto": "2026-12-01T21:30:42.087Z",
+  "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "13547",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T20:45:27.327383Z",
-   "age_seconds": 9,
+   "accepted_at": "2026-12-01T21:30:35.207664Z",
+   "age_seconds": 5,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "corroborated_age_seconds": 2,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -94810,33 +94904,35 @@
    "games": [
     [
      7,
-     2
+     3,
+     1
     ],
     [
      5,
-     4
+     6,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
     "15",
-    "0"
+    "30"
    ],
-   "received_at": "2026-12-01T20:45:27.066720Z",
-   "sequence": 112,
+   "received_at": "2026-12-01T21:30:34.099530Z",
+   "sequence": 171,
    "server": 2,
    "sets": [
     1,
-    0
+    1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-01T20:45:27.327381Z",
+   "timestamp": "2026-12-01T21:30:35.207660Z",
    "puntos": [
     "15",
-    "0"
+    "30"
    ],
    "saca": 2
   },
@@ -96639,26 +96735,73 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-01T20:50:00Z",
+  "horario": "2026-12-01T21:25:00Z",
   "j1": {
-   "id": 2021,
-   "nombre": "A. Ganesan",
-   "pais": "usa",
-   "ranking": null
-  },
-  "j2": {
    "id": 408,
    "nombre": "Franco Agamenone",
    "pais": "ita",
-   "ranking": 378
+   "ranking": 374
+  },
+  "j2": {
+   "id": 2021,
+   "nombre": "Adhithya Ganesan",
+   "pais": "usa",
+   "ranking": 926
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T19:30:55.970Z",
+  "visto": "2026-12-01T21:30:42.088Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "13512",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-01T21:30:09.149703Z",
+   "age_seconds": 31,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "30",
+    "0"
+   ],
+   "received_at": "2026-12-01T21:30:08.274851Z",
+   "sequence": 12,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-01T21:30:37.080803Z",
+   "puntos": [
+    "30",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227265": {
   "id": 227265,
@@ -97219,7 +97362,7 @@
    "ranking": 816
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-01T20:45:38.414Z",
   "torneoClave": "challenger|Temuco, Chile",
@@ -97278,32 +97421,79 @@
  "227293": {
   "id": 227293,
   "tour": "challenger",
-  "torneo": "Temuco",
-  "ronda": "Temuco - 1/16-finals",
+  "torneo": "Temuco, Chile",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-01T21:00:00Z",
+  "horario": "2026-12-01T21:15:00Z",
   "j1": {
    "id": 13980,
-   "nombre": "A. Vasquez",
+   "nombre": "Alessio Vasquez",
    "pais": "ger",
-   "ranking": null
+   "ranking": 1739
   },
   "j2": {
    "id": 15672,
-   "nombre": "T. Menzel",
-   "pais": null,
-   "ranking": null
+   "nombre": "Thomas Menzel",
+   "pais": "chi",
+   "ranking": 2287
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T19:30:55.970Z",
-  "torneoClave": "challenger|Temuco",
+  "visto": "2026-12-01T21:30:42.087Z",
+  "torneoClave": "challenger|Temuco, Chile",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "8312",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-01T21:30:14.515621Z",
+   "age_seconds": 26,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "15",
+    "0"
+   ],
+   "received_at": "2026-12-01T21:30:13.687734Z",
+   "sequence": 30,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-01T21:30:35.119900Z",
+   "puntos": [
+    "15",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227294": {
   "id": 227294,
@@ -97607,8 +97797,8 @@
  "227306": {
   "id": 227306,
   "tour": "challenger",
-  "torneo": "Quito, Ecuador",
-  "ronda": "Round of 32",
+  "torneo": "Quito",
+  "ronda": "Quito - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
@@ -97629,16 +97819,16 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T20:45:38.414Z",
-  "torneoClave": "challenger|Quito, Ecuador",
+  "visto": "2026-12-01T21:30:42.087Z",
+  "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "13547",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T20:43:16.873153Z",
-   "age_seconds": 139,
+   "accepted_at": "2026-12-01T21:30:06.750592Z",
+   "age_seconds": 34,
    "changing_sources_count": 1,
    "corroborated": true,
    "corroborated_age_seconds": 1,
@@ -97650,11 +97840,13 @@
    "games": [
     [
      4,
-     0
+     6,
+     1
     ],
     [
      6,
-     0
+     3,
+     1
     ]
    ],
    "is_tiebreak": false,
@@ -97664,21 +97856,21 @@
     "0",
     "0"
    ],
-   "received_at": "2026-12-01T20:43:16.626780Z",
-   "sequence": 87,
-   "server": 1,
+   "received_at": "2026-12-01T21:30:06.075889Z",
+   "sequence": 160,
+   "server": 2,
    "sets": [
-    0,
+    1,
     1
    ],
    "sources_count": 2,
-   "stale": true,
-   "timestamp": "2026-12-01T20:45:27.276759Z",
+   "stale": false,
+   "timestamp": "2026-12-01T21:30:37.063231Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
