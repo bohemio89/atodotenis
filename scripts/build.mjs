@@ -126,7 +126,7 @@ const tx = (v) => (v && typeof v === 'object' && !Array.isArray(v)) ? (EN ? (v.e
 function bloqueNota(b) {
   const tit = b.titulo ? `<h3 class="bq-tit">${esc(tx(b.titulo))}</h3>` : '';
   const pie = b.fuente ? `<p class="bq-fuente">${EN ? 'Source' : 'Fuente'}: ${esc(tx(b.fuente))}</p>` : '';
-  if (b.tipo === 'datos') return `<section class="bq bq-datos">${tit}<div class="bq-grid">${b.items.map((x) => `<div class="bq-dato"><strong>${esc(tx(x.valor))}</strong><span>${esc(tx(x.texto))}</span></div>`).join('')}</div>${pie}</section>`;
+  if (b.tipo === 'datos') return `<section class="bq bq-datos">${tit}<div class="bq-grid">${b.items.map((x) => `<div class="bq-dato"><strong${String(tx(x.valor)).length > 8 ? ' class="xl"' : String(tx(x.valor)).length > 5 ? ' class="l"' : ''}>${esc(tx(x.valor))}</strong><span>${esc(tx(x.texto))}</span></div>`).join('')}</div>${pie}</section>`;
   if (b.tipo === 'barras') {
     const max = Math.max(...b.items.map((x) => +x.valor || 0)) || 1;
     return `<section class="bq bq-barras">${tit}${b.items.map((x) => `<div class="bq-fila${x.destacado ? ' dest' : ''}"><span class="bq-nom">${esc(tx(x.nombre))}</span><span class="bq-barra"><i style="width:${Math.max(4, Math.round((+x.valor || 0) / max * 100))}%"></i></span><span class="bq-val">${esc(tx(x.etiqueta ?? Number(x.valor).toLocaleString(EN ? 'en-US' : 'es-AR')))}</span></div>`).join('')}${pie}</section>`;
