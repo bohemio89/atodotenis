@@ -68187,27 +68187,17 @@
  },
  "226026": {
   "id": 226026,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Bogota 4",
   "ronda": "Bogota 2 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-02T17:30:00Z",
+  "horario": "2026-12-02T16:20:00Z",
   "j1": {
-   "id": 15516,
-   "nombre": "Ambrogi/ Farjat",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    null,
-    "arg"
-   ]
-  },
-  "j2": {
    "id": 8948,
-   "nombre": "Oliveira/ Rodrigues",
+   "nombre": "Bruno Oliveira / Natan Rodrigues",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -68215,13 +68205,70 @@
     "bra"
    ]
   },
+  "j2": {
+   "id": 15516,
+   "nombre": "Ambrogi / Tomas Farjat",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "arg"
+   ]
+  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T13:30:53.748Z",
+  "visto": "2026-12-02T16:45:34.090Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "13511",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-02T16:45:21.476222Z",
+   "age_seconds": 11,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     5
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 11,
+   "origin": "observed",
+   "points": [
+    "30",
+    "15"
+   ],
+   "received_at": "2026-12-02T16:45:20.946161Z",
+   "sequence": 40,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-02T16:45:21.476221Z",
+   "puntos": [
+    "30",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "226027": {
   "id": 226027,
@@ -84319,7 +84366,7 @@
    "ranking": 946
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-02T16:15:29.007Z",
   "torneoClave": "challenger|Temuco",
@@ -85663,7 +85710,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T16:15:29.007Z",
+  "visto": "2026-12-02T16:45:34.090Z",
   "torneoClave": "challenger|Angers",
   "tier": "wta_125",
   "importante": false,
@@ -85671,11 +85718,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T16:14:43.735131Z",
-   "age_seconds": 45,
+   "accepted_at": "2026-12-02T16:45:08.101457Z",
+   "age_seconds": 24,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 10,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -85683,34 +85730,36 @@
    },
    "games": [
     [
-     2
+     6,
+     3
     ],
     [
-     3
+     4,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-02T16:14:42.929444Z",
-   "sequence": 38,
-   "server": 1,
+   "received_at": "2026-12-02T16:45:07.582197Z",
+   "sequence": 83,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 4,
    "stale": false,
-   "timestamp": "2026-12-02T16:15:27.818443Z",
+   "timestamp": "2026-12-02T16:45:25.691867Z",
    "puntos": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -86024,26 +86073,73 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-02T16:00:00Z",
+  "horario": "2026-12-02T16:20:00Z",
   "j1": {
    "id": 418,
    "nombre": "Murkel Alejandro Dellien Velasco",
    "pais": "bol",
-   "ranking": 476
+   "ranking": 510
   },
   "j2": {
    "id": 436,
    "nombre": "Stefan Kozlov",
    "pais": "usa",
-   "ranking": 260
+   "ranking": 270
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T13:30:53.749Z",
+  "visto": "2026-12-02T16:45:34.090Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "13512",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-02T16:45:10.210881Z",
+   "age_seconds": 22,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 11,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 11,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-02T16:45:09.478800Z",
+   "sequence": 31,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-02T16:45:21.510388Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227737": {
   "id": 227737,
@@ -86138,7 +86234,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T16:15:29.007Z",
+  "visto": "2026-12-02T16:45:34.090Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -86146,11 +86242,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T16:10:25.210971Z",
-   "age_seconds": 303,
-   "changing_sources_count": 0,
+   "accepted_at": "2026-12-02T16:45:00.089938Z",
+   "age_seconds": 32,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 11,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -86159,30 +86255,30 @@
    "games": [
     [
      2,
-     0
+     4
     ],
     [
      6,
-     0
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-02T16:10:24.122168Z",
-   "sequence": 54,
+   "received_at": "2026-12-02T16:44:59.434973Z",
+   "sequence": 95,
    "server": 1,
    "sets": [
     0,
     1
    ],
    "sources_count": 2,
-   "stale": true,
-   "timestamp": "2026-12-02T16:15:20.755028Z",
+   "stale": false,
+   "timestamp": "2026-12-02T16:45:28.666220Z",
    "puntos": [
     "0",
     "0"
@@ -86277,7 +86373,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T16:15:29.007Z",
+  "visto": "2026-12-02T16:45:34.089Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -86285,11 +86381,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T16:15:10.489438Z",
-   "age_seconds": 18,
+   "accepted_at": "2026-12-02T16:45:21.189256Z",
+   "age_seconds": 11,
    "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -86297,32 +86393,34 @@
    },
    "games": [
     [
-     4
+     6,
+     2
     ],
     [
-     4
+     4,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 11,
    "origin": "observed",
    "points": [
-    "30",
-    "15"
+    "15",
+    "40"
    ],
-   "received_at": "2026-12-02T16:15:09.964767Z",
-   "sequence": 55,
+   "received_at": "2026-12-02T16:45:20.946162Z",
+   "sequence": 92,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-02T16:15:27.739043Z",
+   "timestamp": "2026-12-02T16:45:21.189252Z",
    "puntos": [
-    "30",
-    "15"
+    "15",
+    "40"
    ],
    "saca": 2
   },
@@ -86869,24 +86967,71 @@
   "genero": "men",
   "horario": "2026-12-02T16:30:00Z",
   "j1": {
-   "id": 868,
-   "nombre": "R. Dickerson",
-   "pais": "usa",
-   "ranking": null
-  },
-  "j2": {
    "id": 425,
    "nombre": "Paulo Andre Saraiva Dos Santos",
    "pais": "bra",
-   "ranking": 439
+   "ranking": 446
+  },
+  "j2": {
+   "id": 868,
+   "nombre": "Ryan Dickerson",
+   "pais": "usa",
+   "ranking": 852
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T13:30:53.749Z",
+  "visto": "2026-12-02T16:45:34.090Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "8312",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-02T16:45:00.040678Z",
+   "age_seconds": 32,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 12,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-02T16:44:59.434972Z",
+   "sequence": 14,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-02T16:45:28.688255Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227816": {
   "id": 227816,
@@ -86987,26 +87132,73 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-02T16:00:00Z",
+  "horario": "2026-12-02T16:20:00Z",
   "j1": {
-   "id": 437,
-   "nombre": "Alan Magadan",
-   "pais": "mex",
-   "ranking": 451
-  },
-  "j2": {
    "id": 114,
    "nombre": "Felipe Meligeni Alves",
    "pais": "bra",
-   "ranking": 322
+   "ranking": 235
+  },
+  "j2": {
+   "id": 437,
+   "nombre": "Alan Magadan",
+   "pais": "mex",
+   "ranking": 431
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T13:30:53.749Z",
+  "visto": "2026-12-02T16:45:34.090Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "13512",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-02T16:45:12.109919Z",
+   "age_seconds": 20,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 10,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 10,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-02T16:45:11.696799Z",
+   "sequence": 41,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-02T16:45:21.217927Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227933": {
   "id": 227933,
