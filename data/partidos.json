@@ -68293,17 +68293,27 @@
  },
  "225949": {
   "id": 225949,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Soma Bay",
   "ronda": "Soma Bay - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-02T12:00:00Z",
+  "horario": "2026-12-02T11:55:00Z",
   "j1": {
+   "id": 3292,
+   "nombre": "Filippo Francesco Garbero / Matteo Sciahbasi",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "ita",
+    "ita"
+   ]
+  },
+  "j2": {
    "id": 47516,
-   "nombre": "Papa/ Vasa",
+   "nombre": "Christopher Papa / Vasa",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -68311,23 +68321,60 @@
     "fin"
    ]
   },
-  "j2": {
-   "id": 3292,
-   "nombre": "Garbero/ Sciahbasi",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    null,
-    "ita"
-   ]
-  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T07:30:42.331Z",
+  "visto": "2026-12-02T12:00:46.892Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "13481",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-02T12:00:44.027079Z",
+   "age_seconds": 2,
+   "changing_sources_count": 2,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "15",
+    "40"
+   ],
+   "received_at": "2026-12-02T12:00:42.916194Z",
+   "sequence": 25,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-02T12:00:44.027073Z",
+   "puntos": [
+    "15",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "225950": {
   "id": 225950,
@@ -74456,7 +74503,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T11:30:39.389Z",
+  "visto": "2026-12-02T12:00:46.891Z",
   "torneoClave": "challenger|Angers",
   "tier": "wta_125",
   "importante": false,
@@ -74464,11 +74511,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T11:30:17.748468Z",
-   "age_seconds": 21,
+   "accepted_at": "2026-12-02T12:00:07.282434Z",
+   "age_seconds": 39,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -74476,34 +74523,34 @@
    },
    "games": [
     [
-     1
+     5
     ],
     [
-     1
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "0",
-    "15"
+    "40",
+    "0"
    ],
-   "received_at": "2026-12-02T11:30:17.512039Z",
-   "sequence": 13,
-   "server": 2,
+   "received_at": "2026-12-02T12:00:06.701009Z",
+   "sequence": 54,
+   "server": 1,
    "sets": [
     0,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-02T11:30:38.634703Z",
+   "timestamp": "2026-12-02T12:00:29.251350Z",
    "puntos": [
-    "0",
-    "15"
+    "40",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -75877,7 +75924,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T11:30:39.389Z",
+  "visto": "2026-12-02T12:00:46.891Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": "challenger_50",
   "importante": false,
@@ -75885,11 +75932,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T11:30:35.142972Z",
-   "age_seconds": 4,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "accepted_at": "2026-12-02T11:59:23.333089Z",
+   "age_seconds": 83,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -75898,35 +75945,35 @@
    "games": [
     [
      1,
-     4
+     6
     ],
     [
      6,
-     5
+     7
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 83,
    "origin": "observed",
    "points": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-02T11:30:34.713701Z",
-   "sequence": 126,
-   "server": 2,
+   "received_at": "2026-12-02T11:59:20.265728Z",
+   "sequence": 162,
+   "server": 1,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-02T11:30:35.142967Z",
+   "timestamp": "2026-12-02T11:59:23.333083Z",
    "puntos": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -87396,13 +87443,13 @@
  "227187": {
   "id": 227187,
   "tour": "challenger",
-  "torneo": "Trnava (Slovakia)",
-  "ronda": "Trnava - 1/8-finals",
+  "torneo": "Trnava, Slovakia",
+  "ronda": "Round of 16",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-02T11:20:00Z",
+  "horario": "2026-12-02T11:15:00Z",
   "j1": {
    "id": 320,
    "nombre": "Milos Karol",
@@ -87418,51 +87465,56 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T11:30:39.389Z",
-  "torneoClave": "challenger|Trnava (Slovakia)",
+  "visto": "2026-12-02T12:00:46.891Z",
+  "torneoClave": "challenger|Trnava, Slovakia",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14905",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T11:30:39.087779Z",
-   "age_seconds": 0,
+   "accepted_at": "2026-12-02T12:00:29.257730Z",
+   "age_seconds": 17,
    "changing_sources_count": 2,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
-   "deciding_match_tiebreak_next": null,
-   "deciding_set": null,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
    "games": [
     [
-     2
+     6,
+     0
     ],
     [
+     3,
      1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "15",
+    "AD",
     "40"
    ],
-   "received_at": "2026-12-02T11:30:38.239082Z",
-   "sequence": 24,
-   "server": 2,
+   "received_at": "2026-12-02T12:00:29.046240Z",
+   "sequence": 71,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-02T11:30:39.087775Z",
+   "timestamp": "2026-12-02T12:00:29.257725Z",
    "puntos": [
-    "15",
+    "AD",
     "40"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -88919,38 +88971,85 @@
  "227577": {
   "id": 227577,
   "tour": "challenger",
-  "torneo": "Chisinau 2 (Moldova)",
-  "ronda": "Chisinau 2 - 1/8-finals",
+  "torneo": "Chisinau Indoors, Moldova",
+  "ronda": "Round of 16",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-02T11:30:00Z",
+  "horario": "2026-12-02T11:40:00Z",
   "j1": {
    "id": 308,
-   "nombre": "R. Albot",
+   "nombre": "Radu Albot",
    "pais": "mda",
-   "ranking": null
+   "ranking": 613
   },
   "j2": {
    "id": 2013,
    "nombre": "Jack Loge",
    "pais": "bel",
-   "ranking": 405
+   "ranking": 408
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T07:30:42.331Z",
-  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "visto": "2026-12-02T12:00:46.891Z",
+  "torneoClave": "challenger|Chisinau Indoors, Moldova",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14904",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-02T12:00:10.220805Z",
+   "age_seconds": 36,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 8,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 8,
+   "origin": "observed",
+   "points": [
+    "30",
+    "0"
+   ],
+   "received_at": "2026-12-02T12:00:09.313094Z",
+   "sequence": 25,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-02T12:00:29.290434Z",
+   "puntos": [
+    "30",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227578": {
   "id": 227578,
   "tour": "challenger",
-  "torneo": "Chisinau 2 (Moldova)",
-  "ronda": "Chisinau 2 - 1/8-finals",
+  "torneo": "Chisinau Indoors, Moldova",
+  "ronda": "Round of 16",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
@@ -88971,19 +89070,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T11:30:39.389Z",
-  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "visto": "2026-12-02T12:00:46.891Z",
+  "torneoClave": "challenger|Chisinau Indoors, Moldova",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14904",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T11:30:06.902455Z",
-   "age_seconds": 32,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-02T12:00:10.291129Z",
+   "age_seconds": 36,
+   "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 15,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -88991,34 +89090,34 @@
    },
    "games": [
     [
-     0
+     3
     ],
     [
-     0
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "0",
-    "30"
+    "0"
    ],
-   "received_at": "2026-12-02T11:30:06.273589Z",
-   "sequence": 4,
-   "server": 2,
+   "received_at": "2026-12-02T12:00:08.899371Z",
+   "sequence": 44,
+   "server": 1,
    "sets": [
     0,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-02T11:30:33.575666Z",
+   "timestamp": "2026-12-02T12:00:22.727982Z",
    "puntos": [
     "0",
-    "30"
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -89135,8 +89234,8 @@
  "227581": {
   "id": 227581,
   "tour": "challenger",
-  "torneo": "Soma Bay",
-  "ronda": "Soma Bay - 1/8-finals",
+  "torneo": "Soma Bay 2, Egypt",
+  "ronda": "Round of 16",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
@@ -89157,19 +89256,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T11:30:39.389Z",
-  "torneoClave": "challenger|Soma Bay",
+  "visto": "2026-12-02T12:00:46.891Z",
+  "torneoClave": "challenger|Soma Bay 2, Egypt",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "13480",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T11:30:18.496178Z",
-   "age_seconds": 20,
+   "accepted_at": "2026-12-02T12:00:14.787527Z",
+   "age_seconds": 32,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 17,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -89177,34 +89276,34 @@
    },
    "games": [
     [
-     3
+     5
     ],
     [
-     3
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 17,
    "origin": "observed",
    "points": [
-    "15",
-    "0"
+    "30",
+    "30"
    ],
-   "received_at": "2026-12-02T11:30:17.584554Z",
-   "sequence": 47,
-   "server": 2,
+   "received_at": "2026-12-02T12:00:12.955058Z",
+   "sequence": 84,
+   "server": 1,
    "sets": [
     0,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-02T11:30:29.811426Z",
+   "timestamp": "2026-12-02T12:00:25.312740Z",
    "puntos": [
-    "15",
-    "0"
+    "30",
+    "30"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -89293,8 +89392,8 @@
  "227605": {
   "id": 227605,
   "tour": "challenger",
-  "torneo": "Chisinau 2 (Moldova)",
-  "ronda": "Chisinau 2 - 1/8-finals",
+  "torneo": "Chisinau Indoors, Moldova",
+  "ronda": "Round of 16",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
@@ -89315,19 +89414,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T11:30:39.389Z",
-  "torneoClave": "challenger|Chisinau 2 (Moldova)",
+  "visto": "2026-12-02T12:00:46.891Z",
+  "torneoClave": "challenger|Chisinau Indoors, Moldova",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14904",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T11:29:52.841866Z",
-   "age_seconds": 46,
+   "accepted_at": "2026-12-02T12:00:36.548183Z",
+   "age_seconds": 10,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 8,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -89335,34 +89434,36 @@
    },
    "games": [
     [
-     4
+     6,
+     0
     ],
     [
-     2
+     4,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 8,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "30",
+    "30"
    ],
-   "received_at": "2026-12-02T11:29:50.639189Z",
-   "sequence": 39,
-   "server": 2,
+   "received_at": "2026-12-02T12:00:35.032935Z",
+   "sequence": 73,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-02T11:30:38.555543Z",
+   "timestamp": "2026-12-02T12:00:36.548178Z",
    "puntos": [
-    "0",
-    "0"
+    "30",
+    "30"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -89370,8 +89471,8 @@
  "227606": {
   "id": 227606,
   "tour": "challenger",
-  "torneo": "Soma Bay",
-  "ronda": "Soma Bay - 1/8-finals",
+  "torneo": "Soma Bay 2, Egypt",
+  "ronda": "Round of 16",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
@@ -89392,17 +89493,17 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T11:30:39.389Z",
-  "torneoClave": "challenger|Soma Bay",
+  "visto": "2026-12-02T12:00:46.891Z",
+  "torneoClave": "challenger|Soma Bay 2, Egypt",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "13480",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T11:30:09.871117Z",
-   "age_seconds": 29,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-02T12:00:36.615547Z",
+   "age_seconds": 10,
+   "changing_sources_count": 2,
    "corroborated": true,
    "corroborated_age_seconds": 7,
    "deciding_match_tiebreak_next": false,
@@ -89412,34 +89513,36 @@
    },
    "games": [
     [
+     4,
      1
     ],
     [
-     4
+     6,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 7,
    "origin": "observed",
    "points": [
-    "0",
-    "15"
+    "40",
+    "40"
    ],
-   "received_at": "2026-12-02T11:30:08.985397Z",
-   "sequence": 37,
-   "server": 2,
+   "received_at": "2026-12-02T12:00:35.032936Z",
+   "sequence": 79,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-02T11:30:38.642182Z",
+   "timestamp": "2026-12-02T12:00:36.615541Z",
    "puntos": [
-    "0",
-    "15"
+    "40",
+    "40"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -89507,8 +89610,8 @@
  "227609": {
   "id": 227609,
   "tour": "challenger",
-  "torneo": "Trnava (Slovakia)",
-  "ronda": "Trnava - 1/8-finals",
+  "torneo": "Trnava, Slovakia",
+  "ronda": "Round of 16",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
@@ -89529,19 +89632,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T11:30:39.389Z",
-  "torneoClave": "challenger|Trnava (Slovakia)",
+  "visto": "2026-12-02T12:00:46.891Z",
+  "torneoClave": "challenger|Trnava, Slovakia",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14905",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T11:30:35.907155Z",
-   "age_seconds": 3,
+   "accepted_at": "2026-12-02T12:00:23.015063Z",
+   "age_seconds": 23,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 10,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -89549,34 +89652,36 @@
    },
    "games": [
     [
-     2
+     6,
+     1
     ],
     [
+     2,
      1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
     "0",
-    "15"
+    "0"
    ],
-   "received_at": "2026-12-02T11:30:34.726286Z",
-   "sequence": 29,
-   "server": 1,
+   "received_at": "2026-12-02T12:00:20.577610Z",
+   "sequence": 69,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-02T11:30:35.907153Z",
+   "timestamp": "2026-12-02T12:00:41.207831Z",
    "puntos": [
     "0",
-    "15"
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -91043,7 +91148,7 @@
     "pol"
    ]
   },
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-02T11:30:22.633328Z",
