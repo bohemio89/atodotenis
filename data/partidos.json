@@ -88764,9 +88764,9 @@
    "ranking": 1804
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-01T23:51:55.038Z",
+  "visto": "2026-12-02T00:30:37.189Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -88774,11 +88774,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T23:51:51.904891Z",
-   "age_seconds": 3,
+   "accepted_at": "2026-12-02T00:27:57.964069Z",
+   "age_seconds": 159,
    "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -88787,38 +88787,49 @@
    "games": [
     [
      7,
-     1
+     7
     ],
     [
      6,
-     2
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 159,
    "origin": "observed",
    "points": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-01T23:51:51.529826Z",
-   "sequence": 105,
-   "server": 1,
+   "received_at": "2026-12-02T00:27:57.602700Z",
+   "sequence": 156,
+   "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-01T23:51:51.904886Z",
-   "puntos": [
-    "40",
-    "40"
+   "tiebreaks": [
+    {
+     "p1": 7,
+     "p2": 4
+    },
+    null
    ],
-   "saca": 1
+   "tiebreaks_source": [
+    "summary",
+    null
+   ],
+   "timestamp": "2026-12-02T00:27:57.964063Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "226141": {
   "id": 226141,
@@ -96999,7 +97010,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-01T23:51:55.038Z",
+  "visto": "2026-12-02T00:30:36.988Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -97007,11 +97018,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T23:51:48.918970Z",
+   "accepted_at": "2026-12-02T00:30:30.177675Z",
    "age_seconds": 6,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -97019,32 +97030,34 @@
    },
    "games": [
     [
-     3
+     4,
+     1
     ],
     [
+     6,
      5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "AD",
-    "40"
+    "0",
+    "15"
    ],
-   "received_at": "2026-12-01T23:51:48.186191Z",
-   "sequence": 55,
+   "received_at": "2026-12-02T00:30:30.018442Z",
+   "sequence": 107,
    "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-01T23:51:48.918965Z",
+   "timestamp": "2026-12-02T00:30:30.177670Z",
    "puntos": [
-    "AD",
-    "40"
+    "0",
+    "15"
    ],
    "saca": 1
   },
