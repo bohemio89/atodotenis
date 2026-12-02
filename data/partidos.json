@@ -63836,7 +63836,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-02T15:30:49.030Z",
   "torneoClave": "challenger|Soma Bay",
@@ -84299,8 +84299,8 @@
  "227294": {
   "id": 227294,
   "tour": "challenger",
-  "torneo": "Temuco, Chile",
-  "ronda": "Round of 16",
+  "torneo": "Temuco",
+  "ronda": "Temuco - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
@@ -84321,19 +84321,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T15:30:49.030Z",
-  "torneoClave": "challenger|Temuco, Chile",
+  "visto": "2026-12-02T16:15:29.007Z",
+  "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
   "torneoId": "8312",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T15:30:12.553034Z",
-   "age_seconds": 36,
+   "accepted_at": "2026-12-02T16:14:38.053131Z",
+   "age_seconds": 50,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 49,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -84341,34 +84341,36 @@
    },
    "games": [
     [
-     4
+     6,
+     5
     ],
     [
-     1
+     1,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-02T15:30:11.870124Z",
-   "sequence": 38,
-   "server": 2,
+   "received_at": "2026-12-02T16:14:36.974682Z",
+   "sequence": 105,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-02T15:30:41.472185Z",
+   "timestamp": "2026-12-02T16:15:22.185528Z",
    "puntos": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -84396,9 +84398,9 @@
    "ranking": 276
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-02T15:30:49.030Z",
+  "visto": "2026-12-02T16:15:29.210Z",
   "torneoClave": "challenger|Angers",
   "tier": "wta_125",
   "importante": false,
@@ -84406,11 +84408,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T15:30:11.063095Z",
-   "age_seconds": 37,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "accepted_at": "2026-12-02T15:45:17.414543Z",
+   "age_seconds": 1811,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -84420,7 +84422,7 @@
     [
      7,
      3,
-     4
+     6
     ],
     [
      6,
@@ -84429,30 +84431,43 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 1811,
    "origin": "observed",
    "points": [
-    "15",
-    "0"
+    "30",
+    "15"
    ],
-   "received_at": "2026-12-02T15:30:10.578597Z",
-   "sequence": 189,
+   "received_at": "2026-12-02T15:45:14.302080Z",
+   "sequence": 202,
    "server": 2,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-02T15:30:47.704804Z",
+   "tiebreaks": [
+    {
+     "p1": 8,
+     "p2": 6
+    },
+    null,
+    null
+   ],
+   "tiebreaks_source": [
+    "summary",
+    null,
+    null
+   ],
+   "timestamp": "2026-12-02T15:45:17.414539Z",
    "puntos": [
-    "15",
-    "0"
+    "30",
+    "15"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "227303": {
   "id": 227303,
@@ -85458,9 +85473,9 @@
    "ranking": 556
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-02T13:30:53.749Z",
+  "visto": "2026-12-02T16:15:29.303Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": "challenger_50",
   "importante": false,
@@ -85468,11 +85483,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T13:30:31.592930Z",
-   "age_seconds": 16,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "accepted_at": "2026-12-02T13:43:15.175572Z",
+   "age_seconds": 9134,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -85481,7 +85496,7 @@
    "games": [
     [
      6,
-     4
+     7
     ],
     [
      4,
@@ -85489,30 +85504,30 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 9134,
    "origin": "observed",
    "points": [
-    "30",
+    "0",
     "0"
    ],
-   "received_at": "2026-12-02T13:30:31.275298Z",
-   "sequence": 113,
-   "server": 1,
+   "received_at": "2026-12-02T13:43:12.847506Z",
+   "sequence": 128,
+   "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-02T13:30:40.561446Z",
+   "timestamp": "2026-12-02T13:43:15.175566Z",
    "puntos": [
-    "30",
+    "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "227608": {
   "id": 227608,
@@ -85625,33 +85640,80 @@
  },
  "227635": {
   "id": 227635,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Angers",
   "ronda": "Angers - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-02T14:30:00Z",
+  "horario": "2026-12-02T15:50:00Z",
   "j1": {
-   "id": 14475,
-   "nombre": "Sonay Kartal",
-   "pais": "gbr",
-   "ranking": 53
-  },
-  "j2": {
    "id": 850,
    "nombre": "Greet Minnen",
    "pais": "bel",
    "ranking": 194
   },
+  "j2": {
+   "id": 14475,
+   "nombre": "Sonay Kartal",
+   "pais": "gbr",
+   "ranking": 53
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T13:30:53.749Z",
-  "torneoClave": "challenger_women|Angers",
+  "visto": "2026-12-02T16:15:29.007Z",
+  "torneoClave": "challenger|Angers",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "5089",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-02T16:14:43.735131Z",
+   "age_seconds": 45,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "40",
+    "40"
+   ],
+   "received_at": "2026-12-02T16:14:42.929444Z",
+   "sequence": 38,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-02T16:15:27.818443Z",
+   "puntos": [
+    "40",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227641": {
   "id": 227641,
@@ -86053,33 +86115,82 @@
  },
  "227744": {
   "id": 227744,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Quito",
   "ronda": "Quito - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-02T15:30:00Z",
+  "horario": "2026-12-02T15:35:00Z",
   "j1": {
    "id": 1069,
    "nombre": "Zhibek Kulambayeva",
    "pais": "kaz",
-   "ranking": 382
+   "ranking": 378
   },
   "j2": {
    "id": 1115,
    "nombre": "Anastasia Zolotareva",
    "pais": "rus",
-   "ranking": 319
+   "ranking": 322
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T13:30:53.749Z",
-  "torneoClave": "challenger_women|Quito",
+  "visto": "2026-12-02T16:15:29.007Z",
+  "torneoClave": "challenger|Quito",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "13547",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-02T16:10:25.210971Z",
+   "age_seconds": 303,
+   "changing_sources_count": 0,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-02T16:10:24.122168Z",
+   "sequence": 54,
+   "server": 1,
+   "sets": [
+    0,
+    1
+   ],
+   "sources_count": 2,
+   "stale": true,
+   "timestamp": "2026-12-02T16:15:20.755028Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227745": {
   "id": 227745,
@@ -86143,33 +86254,80 @@
  },
  "227747": {
   "id": 227747,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Quito",
   "ronda": "Quito - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-02T15:30:00Z",
+  "horario": "2026-12-02T15:35:00Z",
   "j1": {
-   "id": 735,
-   "nombre": "Ipek Oz",
-   "pais": "tur",
-   "ranking": 261
-  },
-  "j2": {
    "id": 144,
    "nombre": "Polona Hercog",
    "pais": "slo",
    "ranking": 183
   },
+  "j2": {
+   "id": 735,
+   "nombre": "Ipek Oz",
+   "pais": "tur",
+   "ranking": 259
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-02T13:30:53.749Z",
-  "torneoClave": "challenger_women|Quito",
+  "visto": "2026-12-02T16:15:29.007Z",
+  "torneoClave": "challenger|Quito",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "13547",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-02T16:15:10.489438Z",
+   "age_seconds": 18,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "30",
+    "15"
+   ],
+   "received_at": "2026-12-02T16:15:09.964767Z",
+   "sequence": 55,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-02T16:15:27.739043Z",
+   "puntos": [
+    "30",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227748": {
   "id": 227748,
