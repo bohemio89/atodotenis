@@ -735,3 +735,13 @@ body{background:#0F1317}
 .cal-gs-f{font-family:var(--cond);font-weight:800;font-size:22px;color:#D9B25E}
 .cal-faq h3{font-size:16px;margin:12px 0 4px}.cal-faq h3:first-child{margin-top:0}.cal-faq p{margin:0;color:var(--texto-2,#B8C2CF)}
 .cal-faq{padding:16px 18px}
+.ig-bio{max-width:640px;margin-left:auto;margin-right:auto}
+.ig-intro{margin:2px 4px 14px;color:var(--texto-2,#B8C2CF)}
+.ig-lista{display:flex;flex-direction:column;gap:10px}
+.ig-fila{display:flex;gap:12px;align-items:stretch;background:var(--panel);border-radius:8px;overflow:hidden;text-decoration:none;color:inherit}
+.ig-fila:hover{outline:2px solid var(--lima,#C6F432)}
+.ig-img{position:relative;flex:0 0 112px;min-height:96px}
+.ig-txt{display:flex;flex-direction:column;gap:5px;padding:10px 12px 10px 0;min-width:0}
+.ig-txt strong{font:700 15px/1.3 Montserrat,sans-serif}
+.ig-accesos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.ig-accesos a{display:block;text-align:center;padding:14px 10px;border-radius:8px;background:var(--lima,#C6F432);color:#0B0E12;font-weight:800;text-decoration:none}

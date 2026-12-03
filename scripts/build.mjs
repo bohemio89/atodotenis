@@ -737,6 +737,15 @@ ${items || '<p>Todavía no hay videos nuevos.</p>'}</main>
 <script>document.querySelectorAll('[data-copiar]').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.getAttribute('data-copiar'));t.select();navigator.clipboard?navigator.clipboard.writeText(t.value):document.execCommand('copy');b.textContent='Copiado'})})</script></body></html>`);
 }
 
+// Página para el link de la bio de Instagram: las últimas notas en el mismo orden que los posteos, más accesos rápidos.
+// No se indexa (es una lista de enlaces); sus visitas en Analytics son los toques en el link de la bio.
+escribir('ig.html', pagina({ titulo: EN ? 'Latest from A Todo Tenis' : 'Lo último de A Todo Tenis', descripcion: EN ? 'The latest tennis stories, results, rankings and the 2027 calendar.' : 'Las últimas notas de tenis, resultados, ranking y el calendario 2027.', ruta: '/ig', extraHead: '<meta name="robots" content="noindex,follow">', cuerpo: `<section class="sec ig-bio">
+<div class="sec-tit"><h1>${EN ? 'Latest stories' : 'Lo último'}</h1></div>
+<p class="ig-intro">${EN ? 'The stories behind our Instagram posts, newest first.' : 'Las notas de los posteos de Instagram, de la más nueva a la más vieja.'}</p>
+<div class="ig-lista">${notas.slice(0, 12).map((n) => `<a class="ig-fila" href="/nota/${n.slug}"><div class="img ig-img">${imagenNota(n, false)}</div><div class="ig-txt"><span class="cat">${esc(n.categoria)}</span><strong>${esc(n.titulo)}</strong><span class="meta">${fechaCorta(n.fecha)}</span></div></a>`).join('')}</div>
+<div class="ig-accesos"><a href="/resultados">${EN ? 'Live scores and results' : 'Resultados en vivo'}</a><a href="/ranking">${EN ? 'ATP and WTA rankings' : 'Ranking ATP y WTA'}</a><a href="/calendario">${EN ? '2027 calendar' : 'Calendario 2027'}</a><a href="/noticias">${EN ? 'All the news' : 'Todas las noticias'}</a></div>
+</section>` }));
+
 escribir('acerca.html', pagina({ titulo: 'Acerca del sitio', ruta: '/acerca', cuerpo: `
 <article class="nota"><h1>Acerca de A Todo Tenis</h1><div class="cuerpo">${EN ? `
 <p>A Todo Tenis is a new site about world tennis. It follows the ATP, WTA and Challenger tours, the Davis Cup and the Billie Jean King Cup in real time.</p>
