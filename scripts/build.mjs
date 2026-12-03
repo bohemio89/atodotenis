@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   CONFIG, ROOT, leerJSON, tourBase, nombreRonda, nombreCategoria, sets, marcadorTexto, apellido, fechaArg, nombrePais, nombreTorneo, IOC_ISO2, NEUTRALES, LANG, LOCALE
-  , conGrafia } from './lib/util.mjs';
+  , conGrafia, nombreTorneoES } from './lib/util.mjs';
 import { generarTorneos } from './torneos-paginas.mjs';
 import { generarGrandSlams } from './grand-slams-paginas.mjs';
 import { traducirHTML } from './lib/i18n.mjs';
@@ -785,8 +785,19 @@ escribir('privacidad.html', pagina({ titulo: EN ? 'Privacy and cookies' : 'Priva
 <p>Si tenés alguna consulta, escribinos por Instagram: <a href="https://www.instagram.com/atodotenis_web/" rel="noopener">@atodotenis_web</a>.</p>`}
 </div></article>` }));
 
+// La página del torneo de cada nota (mismo nombre y fechas cercanas), para enlazarla al final
+const normT = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+function torneoDeNota(n, p) {
+  if (!n.torneo) return null;
+  const d = Date.parse(n.fechaPartido || n.fecha);
+  const cand = T.todos.filter((t) => normT(nombreTorneoES(t.nombre)) === normT(n.torneo) && Math.abs(d - t.ini) < 21 * 864e5);
+  const tb = p?.tour ? tourBase(p.tour) : null, muj = p?.genero === 'women' || /wta/.test(p?.tour || '');
+  return cand.sort((a, b) => ((tb && tourBase(a.tour) === tb && /women/.test(a.tour) === muj) ? 0 : 1) - ((tb && tourBase(b.tour) === tb && /women/.test(b.tour) === muj) ? 0 : 1))[0] || null;
+}
 for (const n of notas) {
   const p = partidos.find((x) => x.id === n.partidoId);
+  const tn = torneoDeNota(n, p);
+  const sigue = `<aside class="nota-sigue"><strong>${EN ? 'Keep reading' : 'Seguí en A Todo Tenis'}</strong><div>${tn ? `<a href="/torneo/${tn.slug}">${EN ? `${esc(n.torneo)} ${tn.anio}: draw and results →` : `${esc(n.torneo)} ${tn.anio}: cuadro y resultados →`}</a>` : ''}<a href="/calendario">${EN ? '2027 tennis calendar →' : 'Calendario de tenis 2027 →'}</a><a href="/ranking">${EN ? 'ATP and WTA rankings →' : 'Ranking ATP y WTA →'}</a></div></aside>`;
   const ficha = p && p.score ? `<div class="ficha"><div class="grupo-tit">${esc(n.torneo)}<span>${esc(nombreCategoria(p.tier, p.tour, p.torneo))}</span></div>${filaPartido(p)}</div>` : '';
   const relacionadas = notas.filter((x) => x.slug !== n.slug).slice(0, 3);
   const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: n.titulo, description: n.bajada, datePublished: n.fecha, author: { '@type': 'Organization', name: S.nombre }, publisher: { '@type': 'Organization', name: S.nombre } };
@@ -800,6 +811,7 @@ for (const n of notas) {
 ${gettySrc(n.getty) ? `<figure class="getty"><div><iframe src="${esc(gettySrc(n.getty))}" title="Foto de Getty Images" loading="lazy" scrolling="no" frameborder="0" allowfullscreen style="${(() => { const w = n.getty?.w || 594, h = n.getty?.h || 396; return `width:min(100%, ${w}px);aspect-ratio:${w}/${h + Math.round(w * 40 / 594)};display:block;margin:0 auto;border:0;background:transparent`; })()}"></iframe></div><figcaption>Crédito de la imagen: Getty Images</figcaption></figure>`
   : `<figure>${n.imagen?.urlNota ? `<img class="img-completa" src="${esc(n.imagen.urlNota)}" alt="${esc(EN ? n.titulo : n.imagen.alt || '')}" style="display:block;width:100%;max-width:${n.imagen.anchoNota || 9999}px;height:auto;margin:0 auto;border-radius:6px">` : `<div class="img">${imagenNota(n, false)}</div>`}${n.imagen?.credito ? `<figcaption>Crédito de la imagen: <a href="${esc(n.imagen.enlace)}" rel="noopener">${esc(n.imagen.credito)}</a>${n.imagen.fechaFoto ? ` · ${EN ? 'photo from' : 'foto del'} ${esc(fechaArg(n.imagen.fechaFoto, { day: 'numeric', month: 'long', year: 'numeric' }))}` : ''}${n.imagen.licenciaUrl ? ` · <a href="${esc(n.imagen.licenciaUrl)}" rel="noopener license">licencia</a>` : ''}</figcaption>` : ''}</figure>`}
 <div class="cuerpo">${n.cuerpo.map((x, i) => `<p>${esc(x)}</p>${i === 1 ? declaracionNota(n) : ''}${(n.bloques || []).filter((b) => b.despuesDe === i).map(bloqueNota).join('')}${n.video?.despuesDe === i ? videoNota(n) : ''}${(n.galeria || []).filter((g) => g.despuesDe === i).map((g) => `<figure style="margin:26px auto;max-width:560px"><img src="${esc(tx(g.url))}" alt="${esc(tx(g.alt) || '')}" loading="lazy" style="width:100%;height:auto;border-radius:8px">${g.epigrafe ? `<figcaption>${esc(g.epigrafe)}</figcaption>` : ''}</figure>`).join('')}`).join('')}</div>${n.video?.despuesDe == null ? videoNota(n) : ''}${ficha}
+${sigue}
 ${relacionadas.length ? `<div class="sec-tit sec"><h2>Más noticias</h2></div><div class="lista-notas">${relacionadas.map(cardNota).join('')}</div>` : ''}
 </article>`
   }));
