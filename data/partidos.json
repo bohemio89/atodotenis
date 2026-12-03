@@ -57345,7 +57345,7 @@
  },
  "226955": {
   "id": 226955,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Quito",
   "ronda": "Quito - 1/16-finals",
   "rondaCod": "R32",
@@ -57366,21 +57366,21 @@
    "ranking": 360
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-01T19:30:55.970Z",
-  "torneoClave": "challenger_women|Quito",
+  "visto": "2026-12-03T10:00:42.176Z",
+  "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "13547",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T19:30:34.002240Z",
-   "age_seconds": 21,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 8,
+   "accepted_at": "2026-12-01T19:48:35.419702Z",
+   "age_seconds": 137526,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -57395,34 +57395,47 @@
     [
      6,
      6,
-     3
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 137400,
    "origin": "observed",
    "points": [
-    "15",
+    "0",
     "0"
    ],
-   "received_at": "2026-12-01T19:30:33.743579Z",
-   "sequence": 190,
-   "server": 1,
+   "received_at": "2026-12-01T19:48:34.413281Z",
+   "sequence": 213,
+   "server": 2,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-01T19:30:51.538825Z",
+   "tiebreaks": [
+    null,
+    {
+     "p1": 7,
+     "p2": 3
+    },
+    null
+   ],
+   "tiebreaks_source": [
+    null,
+    "summary",
+    null
+   ],
+   "timestamp": "2026-12-01T19:50:41.346810Z",
    "puntos": [
-    "15",
+    "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "226956": {
   "id": 226956,
@@ -60013,7 +60026,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-01T19:30:55.970Z",
+  "visto": "2026-12-03T10:00:42.285Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -60021,11 +60034,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T18:30:36.173837Z",
-   "age_seconds": 8,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-01T19:00:49.395197Z",
+   "age_seconds": 140392,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 140392,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -60035,39 +60048,39 @@
     [
      2,
      6,
-     0
+     6
     ],
     [
      6,
      4,
-     1
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 140392,
    "origin": "observed",
    "points": [
-    "30",
+    "0",
     "0"
    ],
-   "received_at": "2026-12-01T18:30:34.922843Z",
-   "sequence": 131,
+   "received_at": "2026-12-01T19:00:48.262500Z",
+   "sequence": 174,
    "server": 1,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-01T18:30:36.173830Z",
+   "timestamp": "2026-12-01T19:00:49.395190Z",
    "puntos": [
-    "30",
+    "0",
     "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "227266": {
   "id": 227266,
@@ -61498,7 +61511,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T09:15:36.729Z",
+  "visto": "2026-12-03T10:00:41.911Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": "challenger_50",
   "importante": false,
@@ -61506,11 +61519,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T09:15:08.353158Z",
-   "age_seconds": 28,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-03T09:54:14.769526Z",
+   "age_seconds": 387,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 8,
+   "corroborated_age_seconds": 99,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -61518,34 +61531,36 @@
    },
    "games": [
     [
+     3,
      0
     ],
     [
-     2
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 99,
    "origin": "observed",
    "points": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-03T09:15:07.336139Z",
-   "sequence": 20,
-   "server": 1,
+   "received_at": "2026-12-03T09:54:14.438640Z",
+   "sequence": 67,
+   "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 3,
-   "stale": false,
-   "timestamp": "2026-12-03T09:15:34.899375Z",
+   "sources_count": 0,
+   "stale": true,
+   "timestamp": "2026-12-03T09:55:58.985327Z",
    "puntos": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -62516,7 +62531,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T09:15:36.729Z",
+  "visto": "2026-12-03T10:00:41.911Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": "challenger_50",
   "importante": false,
@@ -62524,11 +62539,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T09:15:06.043062Z",
-   "age_seconds": 30,
+   "accepted_at": "2026-12-03T09:59:20.917642Z",
+   "age_seconds": 80,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -62536,21 +62551,21 @@
    },
    "games": [
     [
-     0
+     4
     ],
     [
-     1
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "30",
-    "30"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-03T09:15:05.118785Z",
-   "sequence": 11,
+   "received_at": "2026-12-03T09:59:20.290433Z",
+   "sequence": 60,
    "server": 2,
    "sets": [
     0,
@@ -62558,10 +62573,10 @@
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-03T09:15:32.665811Z",
+   "timestamp": "2026-12-03T10:00:08.598643Z",
    "puntos": [
-    "30",
-    "30"
+    "0",
+    "0"
    ],
    "saca": 2
   },
@@ -62879,7 +62894,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T09:15:36.729Z",
+  "visto": "2026-12-03T10:00:41.911Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -62888,10 +62903,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-02T18:41:24.894983Z",
-   "age_seconds": 52451,
+   "age_seconds": 55156,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 25915,
+   "corroborated_age_seconds": 28620,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -62906,7 +62921,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
     "30",
@@ -62921,7 +62936,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-03T09:15:35.113058Z",
+   "timestamp": "2026-12-03T10:00:39.150972Z",
    "puntos": [
     "30",
     "0"
@@ -63319,7 +63334,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T09:15:36.729Z",
+  "visto": "2026-12-03T10:00:41.911Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
   "importante": false,
@@ -63327,11 +63342,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T09:15:26.748189Z",
-   "age_seconds": 9,
+   "accepted_at": "2026-12-03T10:00:19.276671Z",
+   "age_seconds": 22,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 9,
+   "corroborated_age_seconds": 2,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -63339,32 +63354,34 @@
    },
    "games": [
     [
-     3
+     4,
+     1
     ],
     [
-     4
+     6,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "15",
-    "40"
+    "30",
+    "15"
    ],
-   "received_at": "2026-12-03T09:15:26.394453Z",
-   "sequence": 48,
+   "received_at": "2026-12-03T10:00:18.824077Z",
+   "sequence": 97,
    "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-03T09:15:34.906856Z",
+   "timestamp": "2026-12-03T10:00:30.412548Z",
    "puntos": [
-    "15",
-    "40"
+    "30",
+    "15"
    ],
    "saca": 2
   },
@@ -63426,7 +63443,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T09:15:36.729Z",
+  "visto": "2026-12-03T10:00:41.911Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
   "importante": false,
@@ -63434,11 +63451,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T09:15:05.764603Z",
-   "age_seconds": 30,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-03T10:00:21.956353Z",
+   "age_seconds": 19,
+   "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 11,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -63446,32 +63463,34 @@
    },
    "games": [
     [
-     5
+     6,
+     4
     ],
     [
-     2
+     3,
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
     "0",
-    "0"
+    "40"
    ],
-   "received_at": "2026-12-03T09:15:05.238798Z",
-   "sequence": 55,
+   "received_at": "2026-12-03T10:00:21.414803Z",
+   "sequence": 117,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-03T09:15:32.356049Z",
+   "timestamp": "2026-12-03T10:00:21.956350Z",
    "puntos": [
     "0",
-    "0"
+    "40"
    ],
    "saca": 2
   },
@@ -64606,7 +64625,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T09:15:36.729Z",
+  "visto": "2026-12-03T10:00:41.911Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
   "importante": false,
@@ -64614,11 +64633,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T09:14:57.014661Z",
-   "age_seconds": 39,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-03T10:00:30.491430Z",
+   "age_seconds": 11,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -64626,32 +64645,34 @@
    },
    "games": [
     [
-     3
+     6,
+     2
     ],
     [
-     3
+     4,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "30",
-    "30"
+    "40",
+    "AD"
    ],
-   "received_at": "2026-12-03T09:14:56.329612Z",
-   "sequence": 47,
+   "received_at": "2026-12-03T10:00:27.931748Z",
+   "sequence": 99,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-03T09:15:32.280094Z",
+   "timestamp": "2026-12-03T10:00:30.491424Z",
    "puntos": [
-    "30",
-    "30"
+    "40",
+    "AD"
    ],
    "saca": 2
   },
@@ -64903,7 +64924,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T09:15:36.729Z",
+  "visto": "2026-12-03T10:00:41.911Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": "challenger_50",
   "importante": false,
@@ -64911,11 +64932,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T09:15:26.964777Z",
-   "age_seconds": 9,
+   "accepted_at": "2026-12-03T09:59:36.327411Z",
+   "age_seconds": 65,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 8,
+   "corroborated_age_seconds": 2,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -64923,32 +64944,34 @@
    },
    "games": [
     [
-     1
+     6,
+     3
     ],
     [
-     1
+     3,
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "15",
-    "30"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-03T09:15:26.394454Z",
-   "sequence": 16,
+   "received_at": "2026-12-03T09:59:35.516649Z",
+   "sequence": 86,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-03T09:15:35.137912Z",
+   "timestamp": "2026-12-03T10:00:38.405672Z",
    "puntos": [
-    "15",
-    "30"
+    "0",
+    "0"
    ],
    "saca": 1
   },
