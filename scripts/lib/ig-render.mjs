@@ -161,12 +161,14 @@ export async function dibujar(placas, salidas) {
 // Placa de cierre de los carruseles: lleva al link de la bio (atodotenis.vercel.app/ig).
 // titulo: qué hay en el sitio ("La nota completa"); extras: hasta 3 cosas que están en el sitio y no en el carrusel.
 export const placaCierre = (n, { titulo = 'La nota completa', extras = [] } = {}) => `<div class="s n">
-  <div style="position:absolute;left:0;right:0;top:300px;text-align:center">${etiqueta('Seguí en el sitio')}</div>
-  <div style="position:absolute;left:90px;right:90px;top:400px">${caja(titulo, { size: titulo.length <= 18 ? 120 : 96 })}</div>
-  <div class="ndor" style="position:absolute;left:0;right:0;top:${extras.length ? 640 : 680}px;text-align:center;font:900 italic 64px BC;text-transform:uppercase;letter-spacing:.02em">en el link de la bio ↑</div>
-  ${extras.length ? `<div style="position:absolute;left:110px;right:110px;top:760px;display:flex;flex-direction:column;gap:14px">${extras.slice(0, 3).map((x) => `<div style="font:800 italic 40px/1.1 BC;text-transform:uppercase;color:#F2F4F5"><span class="ndor">✓</span> ${esc(x)}</div>`).join('')}</div>` : ''}
-  <div class="ntarj" style="position:absolute;left:110px;right:110px;top:${extras.length ? 990 : 860}px;padding:22px 30px;text-align:center">
-    <div style="font:900 italic 46px BC;letter-spacing:.02em">ATODOTENIS.VERCEL.APP</div>
-    <div class="ngris" style="font:700 30px BC;letter-spacing:.06em;text-transform:uppercase;margin-top:6px">En español y en inglés · In Spanish and English</div>
+  <div style="position:absolute;left:90px;right:90px;top:${extras.length ? 250 : 330}px;display:flex;flex-direction:column;align-items:center">
+    <div>${etiqueta('Seguí en el sitio')}</div>
+    <div style="margin-top:36px;align-self:stretch">${caja(titulo, { size: titulo.length <= 14 ? 120 : titulo.length <= 20 ? 100 : 84 })}</div>
+    <div class="ndor" style="margin-top:44px;font:900 italic 64px BC;text-transform:uppercase;letter-spacing:.02em">en el link de la bio ↑</div>
+    ${extras.length ? `<div style="margin-top:34px;align-self:stretch;padding:0 20px;display:flex;flex-direction:column;gap:14px">${extras.slice(0, 3).map((x) => `<div style="font:800 italic 40px/1.1 BC;text-transform:uppercase;color:#F2F4F5"><span class="ndor">✓</span> ${esc(x)}</div>`).join('')}</div>` : ''}
+    <div class="ntarj" style="margin-top:40px;align-self:stretch;padding:22px 30px;text-align:center">
+      <div style="font:900 italic 46px BC;letter-spacing:.02em">ATODOTENIS.VERCEL.APP</div>
+      <div class="ngris" style="font:700 30px BC;letter-spacing:.06em;text-transform:uppercase;margin-top:6px">En español y en inglés · In Spanish and English</div>
+    </div>
   </div>
   ${marco(n, n, '', 'Link en el perfil')}</div>`;
