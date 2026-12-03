@@ -44527,7 +44527,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T08:00:41.085Z",
   "torneoClave": "challenger|Bogota 4",
@@ -44612,7 +44612,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T08:00:41.085Z",
   "torneoClave": "challenger|Bogota 4",
@@ -62762,7 +62762,7 @@
  },
  "227746": {
   "id": 227746,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Quito",
   "ronda": "Quito - 1/8-finals",
   "rondaCod": "R16",
@@ -62785,8 +62785,8 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T08:00:41.085Z",
-  "torneoClave": "challenger_women|Quito",
+  "visto": "2026-12-03T08:45:27.948Z",
+  "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "13547",
@@ -62794,10 +62794,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-02T18:41:24.894983Z",
-   "age_seconds": 47955,
+   "age_seconds": 50642,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 21419,
+   "corroborated_age_seconds": 24105,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -62812,7 +62812,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
     "30",
@@ -62827,7 +62827,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-03T08:00:37.837944Z",
+   "timestamp": "2026-12-03T08:45:23.778253Z",
    "puntos": [
     "30",
     "0"
@@ -63209,26 +63209,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-03T08:30:00Z",
+  "horario": "2026-12-03T08:35:00Z",
   "j1": {
+   "id": 315,
+   "nombre": "Lorenzo Rottoli",
+   "pais": "ita",
+   "ranking": 784
+  },
+  "j2": {
    "id": 586,
    "nombre": "Kilian Feldbausch",
    "pais": "sui",
    "ranking": 196
   },
-  "j2": {
-   "id": 315,
-   "nombre": "L. Rottoli",
-   "pais": "ita",
-   "ranking": null
-  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T08:00:41.085Z",
+  "visto": "2026-12-03T08:45:27.948Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14904",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-03T08:45:02.245246Z",
+   "age_seconds": 24,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-03T08:45:02.108773Z",
+   "sequence": 12,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-03T08:45:19.076591Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227758": {
   "id": 227758,
@@ -63269,26 +63316,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-03T08:30:00Z",
+  "horario": "2026-12-03T08:35:00Z",
   "j1": {
    "id": 927,
-   "nombre": "K. Wehnelt",
+   "nombre": "Kai Wehnelt",
    "pais": "ger",
-   "ranking": null
+   "ranking": 638
   },
   "j2": {
    "id": 1924,
    "nombre": "Daniel De Jonge",
    "pais": "ned",
-   "ranking": 543
+   "ranking": 547
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T08:00:41.085Z",
+  "visto": "2026-12-03T08:45:27.948Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14904",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-03T08:44:52.819414Z",
+   "age_seconds": 34,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-03T08:44:52.290147Z",
+   "sequence": 12,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-03T08:45:04.582908Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227760": {
   "id": 227760,
@@ -64402,26 +64496,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-03T08:30:00Z",
+  "horario": "2026-12-03T08:35:00Z",
   "j1": {
    "id": 857,
    "nombre": "Geoffrey Blancaneaux",
    "pais": "fra",
-   "ranking": 442
+   "ranking": 459
   },
   "j2": {
    "id": 1974,
    "nombre": "Filip Jeff Planinsek",
    "pais": "slo",
-   "ranking": 472
+   "ranking": 488
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T08:00:41.085Z",
+  "visto": "2026-12-03T08:45:27.948Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14904",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-03T08:45:01.342424Z",
+   "age_seconds": 25,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "30",
+    "0"
+   ],
+   "received_at": "2026-12-03T08:45:00.638169Z",
+   "sequence": 10,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 4,
+   "stale": false,
+   "timestamp": "2026-12-03T08:45:26.735792Z",
+   "puntos": [
+    "30",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228098": {
   "id": 228098,
