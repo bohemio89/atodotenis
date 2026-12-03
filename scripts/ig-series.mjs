@@ -9,7 +9,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { ROOT, log, conGrafia } from './lib/util.mjs';
 const esc = (t) => esc0(conGrafia(t));
-import { esc as esc0, fotoJugador, focoJugador, fotoElegida, dibujar, marco, caja, etiqueta, fondoFoto } from './lib/ig-render.mjs';
+import { esc as esc0, fotoJugador, focoJugador, fotoElegida, dibujar, marco, caja, etiqueta, fondoFoto, placaCierre } from './lib/ig-render.mjs';
 
 const SITIO = 'https://atodotenis.vercel.app';
 const CRED = `<div style="position:absolute;left:64px;right:64px;bottom:100px;font-size:20px;color:#6B7785">Fotos: Wikimedia Commons, licencias libres. Autores en atodotenis.vercel.app/creditos</div>`;
@@ -80,7 +80,7 @@ async function ranking() {
     'El ranking completo, en el link de la bio.',
     ['#tenis', '#tennis', '#ranking', tag(atp[0].nombre), tag(wta[0].nombre)].join(' '),
   ].filter(Boolean).join('\n\n');
-  return { id: `ranking-${semanaISO(ahora)}`, placas, texto, vence: masDias(2), prioridad: 1, claves: ["ranking"], estado: { rankingFirma: firma } };
+  return { id: `ranking-${semanaISO(ahora)}`, placas, texto, cierre: { titulo: 'El ranking completo', extras: ['Todo el ranking ATP y WTA', 'Movimientos de la semana', 'Se actualiza cada lunes'] }, vence: masDias(2), prioridad: 1, claves: ["ranking"], estado: { rankingFirma: firma } };
 }
 
 // ---------- Un día como hoy ----------
@@ -161,9 +161,10 @@ async function campeones() {
   const texto = [
     `Los campeones de la semana: ${filas.slice(0, 4).map((f) => `${f.campeon} (${f.torneo})`).join(', ')}${filas.length > 4 ? ' y más' : ''}.`,
     '¿Cuál de estos títulos te sorprendió?',
+    'Los cuadros completos, en el link de la bio.',
     ['#tenis', '#tennis', '#ATP', '#WTA', tag(primero.campeon)].join(' '),
   ].join('\n\n');
-  return { id: `campeones-${semanaISO(ahora)}`, placas, texto, vence: masDias(1), prioridad: 3, claves: ["campeon"] };
+  return { id: `campeones-${semanaISO(ahora)}`, placas, texto, cierre: { titulo: 'Todos los resultados', extras: ['Los cuadros completos', 'Resultados en vivo', 'El calendario 2027'] }, vence: masDias(1), prioridad: 3, claves: ["campeon"] };
 }
 
 // ---------- Los resultados del día ----------
@@ -206,7 +207,7 @@ async function resultados() {
     <div style="position:absolute;left:250px;right:60px;top:66px">${caja(String(n.torneo || n.categoria || 'Tenis'), { size: 72 })}</div>
     <div style="position:absolute;left:60px;right:60px;top:250px">${fila(n.resultado.ganador, true, n)}<div style="height:3px;background:linear-gradient(90deg,#D9B25E,rgba(217,178,94,0))"></div>${fila(n.resultado.perdedor, false, n)}
     <div class="ntarj" style="margin-top:46px;border-top:none;border-left:8px solid #D9B25E;padding:26px 34px"><p style="margin:0;font:400 40px/1.38 Inter;color:#E1E6EB;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden">${esc(n.bajada || '')}</p></div></div>
-    ${marco(k + 2, total, k === notas.length - 1 ? CREDT : '', k < notas.length - 1 ? 'Deslizá →' : 'Las notas, en el link de la bio')}</div>`)];
+    ${marco(k + 2, total, k === notas.length - 1 ? CREDT : '', 'Deslizá →')}</div>`)];
   const texto = [
     `Los resultados del día: ${notas.slice(0, 4).map((n) => `${n.resultado.ganador.nombre} le ganó a ${n.resultado.perdedor.nombre}`).join('; ')}${notas.length > 4 ? ' y más' : ''}.`,
     '¿Cuál fue el mejor partido de hoy?',
@@ -214,7 +215,7 @@ async function resultados() {
     ['#tenis', '#tennis', ...[...new Set(notas.slice(0, 3).map((n) => tag(n.resultado.ganador.nombre)))]].slice(0, 5).join(' '),
   ].join('\n\n');
   const manana = new Date(ahora.getTime() + 864e5).toISOString().slice(0, 10);
-  return { id: `resultados-${hoyISO}`, placas, texto, vence: `${manana}T02:00:00Z`, prioridad: 2, tanda: 'C',
+  return { id: `resultados-${hoyISO}`, placas, texto, cierre: { titulo: 'Las notas de cada partido', extras: ['La crónica de cada partido', 'Resultados en vivo', 'Los cuadros de cada torneo'] }, vence: `${manana}T02:00:00Z`, prioridad: 2, tanda: 'C',
     estado: { resultadosIncluidos: [...ya, ...notas.map((n) => n.slug)].slice(-300) } };
 }
 const apeNorm = (n) => ape(n).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -254,6 +255,12 @@ for (const trabajo of trabajos) {
   const pieza = await trabajo();
   if (!pieza) continue;
   if (!PRUEBA && cola.some((c) => c.id === pieza.id)) continue;
+  // Placa final que lleva al sitio: los contadores n/total pasan a contarla
+  if (pieza.cierre) {
+    const total = pieza.placas.length + 1;
+    pieza.placas = pieza.placas.map((h) => h.replace(/<div class="ncont">(\d+)\/\d+<\/div>/, `<div class="ncont">$1/${total}</div>`));
+    pieza.placas.push(placaCierre(total, pieza.cierre));
+  }
   const archivos = pieza.placas.map((_, i) => path.join(ROOT, PRUEBA ? 'static/ig/prueba' : 'static/ig/series', `${pieza.id}-${i + 1}.jpg`));
   if (!(await dibujar(pieza.placas, archivos))) { log('Serie descartada por imágenes:', pieza.id); continue; }
   if (PRUEBA) { log('Prueba dibujada:', pieza.id); continue; }
