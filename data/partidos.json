@@ -44315,7 +44315,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T18:30:47.088Z",
   "torneoClave": "challenger|Bogota 4",
@@ -44547,14 +44547,14 @@
  },
  "226031": {
   "id": 226031,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Bogota 4",
   "ronda": "Bogota 2 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-03T18:00:00Z",
+  "horario": "2026-12-03T18:35:00Z",
   "j1": {
    "id": 12382,
    "nombre": "Heredia / Miguel Tobon",
@@ -44576,9 +44576,9 @@
    ]
   },
   "dobles": true,
-  "estado": "por_confirmar",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T14:15:31.157Z",
+  "visto": "2026-12-03T19:00:55.355Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -44586,11 +44586,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T22:02:50.442826Z",
-   "age_seconds": 761,
-   "changing_sources_count": 0,
-   "corroborated": true,
-   "corroborated_age_seconds": 208,
+   "accepted_at": "2026-12-03T19:00:43.218586Z",
+   "age_seconds": 11,
+   "changing_sources_count": 3,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -44598,34 +44598,36 @@
    },
    "games": [
     [
-     4
+     6,
+     2
     ],
     [
+     3,
      2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 208,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "15",
+    "0",
     "30"
    ],
-   "received_at": "2026-12-02T22:02:50.094131Z",
-   "sequence": 35,
-   "server": 1,
+   "received_at": "2026-12-03T19:00:43.024320Z",
+   "sequence": 84,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 0,
-   "stale": true,
-   "timestamp": "2026-12-02T22:10:10.641162Z",
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-03T19:00:51.840113Z",
    "puntos": [
-    "15",
+    "0",
     "30"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -63239,7 +63241,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T18:30:47.089Z",
+  "visto": "2026-12-03T19:00:55.355Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -63247,11 +63249,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T18:27:47.121703Z",
-   "age_seconds": 179,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-03T18:34:47.208513Z",
+   "age_seconds": 1567,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 837,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -63260,7 +63262,7 @@
    "games": [
     [
      4,
-     0
+     1
     ],
     [
      6,
@@ -63274,21 +63276,21 @@
     "0",
     "0"
    ],
-   "received_at": "2026-12-03T18:27:46.729493Z",
-   "sequence": 59,
-   "server": 1,
+   "received_at": "2026-12-03T18:34:46.745716Z",
+   "sequence": 67,
+   "server": 2,
    "sets": [
     0,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-03T18:30:44.427318Z",
+   "timestamp": "2026-12-03T19:00:51.915433Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -64512,7 +64514,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T18:30:47.088Z",
+  "visto": "2026-12-03T19:00:55.355Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -64520,11 +64522,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T18:30:06.061734Z",
-   "age_seconds": 40,
+   "accepted_at": "2026-12-03T19:00:07.686541Z",
+   "age_seconds": 46,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 5,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -64534,34 +64536,34 @@
     [
      4,
      6,
-     0
+     5
     ],
     [
      6,
      1,
-     0
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
-    "30",
-    "15"
+    "AD",
+    "40"
    ],
-   "received_at": "2026-12-03T18:30:05.600186Z",
-   "sequence": 130,
+   "received_at": "2026-12-03T19:00:07.349563Z",
+   "sequence": 170,
    "server": 2,
    "sets": [
     1,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-03T18:30:41.918436Z",
+   "timestamp": "2026-12-03T19:00:33.587742Z",
    "puntos": [
-    "30",
-    "15"
+    "AD",
+    "40"
    ],
    "saca": 2
   },
@@ -66324,7 +66326,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T18:30:47.089Z",
+  "visto": "2026-12-03T19:00:55.355Z",
   "torneoClave": "challenger|Angers",
   "tier": "wta_125",
   "importante": false,
@@ -66332,11 +66334,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T18:30:41.073989Z",
-   "age_seconds": 5,
+   "accepted_at": "2026-12-03T19:00:30.844761Z",
+   "age_seconds": 23,
    "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -66344,34 +66346,34 @@
    },
    "games": [
     [
-     2
+     5
     ],
     [
-     4
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "15",
+    "30",
     "30"
    ],
-   "received_at": "2026-12-03T18:30:40.609884Z",
-   "sequence": 38,
-   "server": 2,
+   "received_at": "2026-12-03T19:00:30.531920Z",
+   "sequence": 86,
+   "server": 1,
    "sets": [
     0,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-03T18:30:41.073988Z",
+   "timestamp": "2026-12-03T19:00:47.270795Z",
    "puntos": [
-    "15",
+    "30",
     "30"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
