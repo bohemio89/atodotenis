@@ -51876,7 +51876,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-01T19:30:55.970Z",
+  "visto": "2026-12-03T05:30:40.631Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -51884,11 +51884,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T18:00:29.112247Z",
-   "age_seconds": 12,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 11,
+   "accepted_at": "2026-12-01T18:08:23.490869Z",
+   "age_seconds": 127337,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -51897,38 +51897,38 @@
    "games": [
     [
      2,
-     0
+     1
     ],
     [
      6,
-     5
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 127337,
    "origin": "observed",
    "points": [
-    "40",
-    "30"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-01T18:00:28.487501Z",
-   "sequence": 86,
+   "received_at": "2026-12-01T18:08:23.221572Z",
+   "sequence": 101,
    "server": 1,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-01T18:00:37.260509Z",
+   "timestamp": "2026-12-01T18:08:23.490864Z",
    "puntos": [
-    "40",
-    "30"
+    "0",
+    "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "226143": {
   "id": 226143,
@@ -62864,7 +62864,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T04:45:30.962Z",
+  "visto": "2026-12-03T05:30:40.510Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -62873,10 +62873,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-02T18:41:24.894983Z",
-   "age_seconds": 36245,
+   "age_seconds": 38955,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 9709,
+   "corroborated_age_seconds": 12419,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -62891,7 +62891,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "30",
@@ -62906,7 +62906,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-03T04:45:30.180081Z",
+   "timestamp": "2026-12-03T05:30:38.633535Z",
    "puntos": [
     "30",
     "0"
