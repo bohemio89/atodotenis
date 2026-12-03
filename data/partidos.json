@@ -44527,7 +44527,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T14:15:31.157Z",
   "torneoClave": "challenger|Bogota 4",
@@ -44612,7 +44612,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T14:15:31.157Z",
   "torneoClave": "challenger|Bogota 4",
@@ -63020,7 +63020,7 @@
  },
  "227746": {
   "id": 227746,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Quito",
   "ronda": "Quito - 1/8-finals",
   "rondaCod": "R16",
@@ -63043,8 +63043,8 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T14:15:31.157Z",
-  "torneoClave": "challenger_women|Quito",
+  "visto": "2026-12-03T14:45:35.881Z",
+  "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "13547",
@@ -63052,10 +63052,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-02T18:41:24.894983Z",
-   "age_seconds": 70445,
+   "age_seconds": 72249,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 43909,
+   "corroborated_age_seconds": 45713,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -63070,7 +63070,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 8,
    "origin": "observed",
    "points": [
     "30",
@@ -63085,7 +63085,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-03T14:15:27.081589Z",
+   "timestamp": "2026-12-03T14:45:25.937650Z",
    "puntos": [
     "30",
     "0"
@@ -64396,7 +64396,7 @@
    "ranking": 307
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T14:15:31.157Z",
   "torneoClave": "challenger_women|Angers",
@@ -65425,14 +65425,14 @@
  },
  "228117": {
   "id": 228117,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Trnava (Slovakia)",
   "ronda": "Trnava - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-03T14:15:00Z",
+  "horario": "2026-12-03T14:10:00Z",
   "j1": {
    "id": 3419,
    "nombre": "Jan Hrazdil / Tomas Lanik",
@@ -65456,7 +65456,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T14:15:31.157Z",
+  "visto": "2026-12-03T14:45:35.880Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": "challenger_50",
   "importante": false,
@@ -65464,11 +65464,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T14:15:22.350514Z",
-   "age_seconds": 8,
-   "changing_sources_count": 2,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "accepted_at": "2026-12-03T14:44:38.831097Z",
+   "age_seconds": 55,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -65476,32 +65476,34 @@
    },
    "games": [
     [
-     1
+     6,
+     0
     ],
     [
-     1
+     4,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 8,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "15",
+    "40"
    ],
-   "received_at": "2026-12-03T14:15:21.535285Z",
-   "sequence": 7,
+   "received_at": "2026-12-03T14:44:37.071913Z",
+   "sequence": 57,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-03T14:15:22.350513Z",
+   "timestamp": "2026-12-03T14:44:58.049115Z",
    "puntos": [
-    "0",
-    "0"
+    "15",
+    "40"
    ],
    "saca": 2
   },
@@ -66031,7 +66033,7 @@
  },
  "228161": {
   "id": 228161,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Trnava (Slovakia)",
   "ronda": "Trnava - Quarter-finals",
   "rondaCod": "QF",
@@ -66062,7 +66064,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T14:15:31.157Z",
+  "visto": "2026-12-03T14:45:35.880Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": "challenger_50",
   "importante": false,
@@ -66070,11 +66072,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T14:15:09.548349Z",
-   "age_seconds": 21,
+   "accepted_at": "2026-12-03T14:45:31.903925Z",
+   "age_seconds": 2,
    "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -66082,31 +66084,33 @@
    },
    "games": [
     [
-     2
+     7,
+     0
     ],
     [
-     3
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "40",
+    "30",
     "15"
    ],
-   "received_at": "2026-12-03T14:15:09.017644Z",
-   "sequence": 33,
+   "received_at": "2026-12-03T14:45:31.418142Z",
+   "sequence": 79,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 4,
    "stale": false,
-   "timestamp": "2026-12-03T14:15:09.548347Z",
+   "timestamp": "2026-12-03T14:45:31.903924Z",
    "puntos": [
-    "40",
+    "30",
     "15"
    ],
    "saca": 1
@@ -66273,7 +66277,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T14:15:31.157Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
