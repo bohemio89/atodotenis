@@ -44317,7 +44317,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T18:00:46.418Z",
+  "visto": "2026-12-03T18:30:47.088Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -44325,11 +44325,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T18:00:12.806482Z",
-   "age_seconds": 33,
+   "accepted_at": "2026-12-03T18:30:45.388216Z",
+   "age_seconds": 1,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -44337,34 +44337,36 @@
    },
    "games": [
     [
+     3,
      1
     ],
     [
-     5
+     6,
+     3
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "15",
+    "40",
     "15"
    ],
-   "received_at": "2026-12-03T18:00:12.404223Z",
-   "sequence": 35,
-   "server": 2,
+   "received_at": "2026-12-03T18:30:45.001627Z",
+   "sequence": 73,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-03T18:00:46.179463Z",
+   "timestamp": "2026-12-03T18:30:45.388210Z",
    "puntos": [
-    "15",
+    "40",
     "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -63221,7 +63223,7 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-03T18:00:00Z",
+  "horario": "2026-12-03T18:05:00Z",
   "j1": {
    "id": 274,
    "nombre": "Tatjana Maria",
@@ -63237,7 +63239,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T18:00:46.418Z",
+  "visto": "2026-12-03T18:30:47.089Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -63245,11 +63247,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T18:41:24.894983Z",
-   "age_seconds": 83961,
-   "changing_sources_count": 0,
+   "accepted_at": "2026-12-03T18:27:47.121703Z",
+   "age_seconds": 179,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 8766,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -63257,31 +63259,33 @@
    },
    "games": [
     [
-     1
+     4,
+     0
     ],
     [
-     3
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "30",
+    "0",
     "0"
    ],
-   "received_at": "2026-12-02T18:41:24.443527Z",
-   "sequence": 25,
+   "received_at": "2026-12-03T18:27:46.729493Z",
+   "sequence": 59,
    "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 1,
+   "sources_count": 2,
    "stale": true,
-   "timestamp": "2026-12-03T18:00:44.019911Z",
+   "timestamp": "2026-12-03T18:30:44.427318Z",
    "puntos": [
-    "30",
+    "0",
     "0"
    ],
    "saca": 1
@@ -64231,7 +64235,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T18:00:46.417Z",
   "torneoClave": "challenger|Quito",
@@ -64508,7 +64512,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T18:00:46.418Z",
+  "visto": "2026-12-03T18:30:47.088Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -64516,8 +64520,8 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T18:00:23.534021Z",
-   "age_seconds": 22,
+   "accepted_at": "2026-12-03T18:30:06.061734Z",
+   "age_seconds": 40,
    "changing_sources_count": 2,
    "corroborated": true,
    "corroborated_age_seconds": 3,
@@ -64529,10 +64533,12 @@
    "games": [
     [
      4,
-     2
+     6,
+     0
     ],
     [
      6,
+     1,
      0
     ]
    ],
@@ -64541,23 +64547,23 @@
    "origin": "observed",
    "points": [
     "30",
-    "40"
+    "15"
    ],
-   "received_at": "2026-12-03T18:00:22.965908Z",
-   "sequence": 85,
-   "server": 1,
+   "received_at": "2026-12-03T18:30:05.600186Z",
+   "sequence": 130,
+   "server": 2,
    "sets": [
-    0,
+    1,
     1
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-03T18:00:40.236816Z",
+   "timestamp": "2026-12-03T18:30:41.918436Z",
    "puntos": [
     "30",
-    "40"
+    "15"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -65381,7 +65387,7 @@
    "ranking": 1345
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T18:00:46.418Z",
   "torneoClave": "challenger|Bogota 4",
@@ -66295,19 +66301,19 @@
  },
  "228124": {
   "id": 228124,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Angers",
   "ronda": "Angers - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-03T18:00:00Z",
+  "horario": "2026-12-03T18:05:00Z",
   "j1": {
    "id": 259,
    "nombre": "Katarina Zavatska",
    "pais": "ukr",
-   "ranking": 251
+   "ranking": 250
   },
   "j2": {
    "id": 1111,
@@ -66316,12 +66322,59 @@
    "ranking": 152
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T14:15:31.157Z",
-  "torneoClave": "challenger_women|Angers",
+  "visto": "2026-12-03T18:30:47.089Z",
+  "torneoClave": "challenger|Angers",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "5089",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-03T18:30:41.073989Z",
+   "age_seconds": 5,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "15",
+    "30"
+   ],
+   "received_at": "2026-12-03T18:30:40.609884Z",
+   "sequence": 38,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-03T18:30:41.073988Z",
+   "puntos": [
+    "15",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228125": {
   "id": 228125,
@@ -67684,7 +67737,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T18:00:46.417Z",
   "torneoClave": "challenger|Bogota 4",
