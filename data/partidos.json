@@ -63032,7 +63032,7 @@
  },
  "227743": {
   "id": 227743,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Angers",
   "ronda": "Angers - 1/8-finals",
   "rondaCod": "R16",
@@ -63055,19 +63055,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T20:30:38.962Z",
-  "torneoClave": "challenger_women|Angers",
+  "visto": "2026-12-03T21:00:44.607Z",
+  "torneoClave": "challenger|Angers",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "5089",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T20:30:07.314671Z",
-   "age_seconds": 28,
+   "accepted_at": "2026-12-03T21:00:18.784877Z",
+   "age_seconds": 25,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 18,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -63075,34 +63075,36 @@
    },
    "games": [
     [
-     0
+     1,
+     1
     ],
     [
-     4
+     6,
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 7,
    "origin": "observed",
    "points": [
-    "0",
-    "15"
+    "40",
+    "30"
    ],
-   "received_at": "2026-12-03T20:30:06.935678Z",
-   "sequence": 29,
-   "server": 2,
+   "received_at": "2026-12-03T21:00:18.588932Z",
+   "sequence": 74,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-03T20:30:32.739482Z",
+   "timestamp": "2026-12-03T21:00:36.849028Z",
    "puntos": [
-    "0",
-    "15"
+    "40",
+    "30"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -63288,7 +63290,7 @@
    "ranking": 255
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T20:30:38.962Z",
   "torneoClave": "challenger_women|Quito",
@@ -67478,7 +67480,7 @@
  },
  "228275": {
   "id": 228275,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Bogota 4",
   "ronda": "Bogota 2 - Quarter-finals",
   "rondaCod": "QF",
@@ -67488,7 +67490,7 @@
   "horario": "2026-12-03T20:40:00Z",
   "j1": {
    "id": 47533,
-   "nombre": "Agamenone/ Hollender",
+   "nombre": "Agamenone / Hollender",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -67498,7 +67500,7 @@
   },
   "j2": {
    "id": 47536,
-   "nombre": "Claverie/ Perez",
+   "nombre": "Lorenzo Claverie / Perez",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -67507,12 +67509,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T20:30:38.962Z",
+  "visto": "2026-12-03T21:00:44.607Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "13511",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-03T21:00:37.285003Z",
+   "age_seconds": 7,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "30",
+    "15"
+   ],
+   "received_at": "2026-12-03T21:00:35.345464Z",
+   "sequence": 40,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-03T21:00:37.285002Z",
+   "puntos": [
+    "30",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228354": {
   "id": 228354,
@@ -68312,6 +68361,90 @@
   "visto": "2026-12-03T20:30:38.962Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": "challenger_50",
+  "importante": false
+ },
+ "228633": {
+  "id": 228633,
+  "tour": "challenger",
+  "tier": "challenger_75",
+  "torneo": "Bogota 4",
+  "torneoId": "13511",
+  "ronda": "Quarterfinals",
+  "rondaCod": "QF",
+  "superficie": "clay",
+  "cubierto": false,
+  "dobles": true,
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-03T20:45:00Z",
+  "j1": {
+   "id": 24687,
+   "nombre": "Barrientos / Miguel Angel Reyes-Varela",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "col",
+    "ecu"
+   ]
+  },
+  "j2": {
+   "id": 44891,
+   "nombre": "Alves / Lucas Andrade da Silva",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "bra",
+    "bra"
+   ]
+  },
+  "estado": "en_vivo",
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-03T21:00:41.296912Z",
+   "age_seconds": 3,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "15"
+   ],
+   "received_at": "2026-12-03T21:00:40.707498Z",
+   "sequence": 28,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-03T21:00:41.296907Z",
+   "puntos": [
+    "0",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null,
+  "visto": "2026-12-03T21:00:44.607Z",
+  "torneoClave": "challenger|Bogota 4",
   "importante": false
  },
  "null": {
