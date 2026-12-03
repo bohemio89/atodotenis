@@ -44576,7 +44576,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T19:00:55.355Z",
   "torneoClave": "challenger|Bogota 4",
@@ -44634,14 +44634,14 @@
  },
  "226032": {
   "id": 226032,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Bogota 4",
   "ronda": "Bogota 2 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-03T18:00:00Z",
+  "horario": "2026-12-03T19:10:00Z",
   "j1": {
    "id": 6740,
    "nombre": "Stefan Horia Haita / Turcanu",
@@ -44663,9 +44663,9 @@
    ]
   },
   "dobles": true,
-  "estado": "por_confirmar",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T14:15:31.157Z",
+  "visto": "2026-12-03T19:45:34.195Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -44673,11 +44673,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T22:02:36.239044Z",
-   "age_seconds": 776,
-   "changing_sources_count": 0,
-   "corroborated": true,
-   "corroborated_age_seconds": 208,
+   "accepted_at": "2026-12-03T19:45:28.766565Z",
+   "age_seconds": 4,
+   "changing_sources_count": 2,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -44685,32 +44685,34 @@
    },
    "games": [
     [
-     3
+     3,
+     4
     ],
     [
+     6,
      5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 208,
+   "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
-    "0",
-    "15"
+    "30",
+    "0"
    ],
-   "received_at": "2026-12-02T22:02:35.470015Z",
-   "sequence": 45,
+   "received_at": "2026-12-03T19:45:18.000488Z",
+   "sequence": 114,
    "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 0,
-   "stale": true,
-   "timestamp": "2026-12-02T22:10:18.346556Z",
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-03T19:45:28.766564Z",
    "puntos": [
-    "0",
-    "15"
+    "30",
+    "0"
    ],
    "saca": 1
   },
@@ -63241,7 +63243,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T19:00:55.355Z",
+  "visto": "2026-12-03T19:45:34.195Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -63250,10 +63252,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-03T18:34:47.208513Z",
-   "age_seconds": 1567,
+   "age_seconds": 4245,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 837,
+   "corroborated_age_seconds": 3516,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -63270,7 +63272,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
     "0",
@@ -63285,7 +63287,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-03T19:00:51.915433Z",
+   "timestamp": "2026-12-03T19:45:26.670715Z",
    "puntos": [
     "0",
     "0"
@@ -64512,7 +64514,7 @@
    "ranking": 1157
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-03T19:00:55.355Z",
   "torneoClave": "challenger|Temuco",
@@ -66326,7 +66328,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T19:00:55.355Z",
+  "visto": "2026-12-03T19:45:34.195Z",
   "torneoClave": "challenger|Angers",
   "tier": "wta_125",
   "importante": false,
@@ -66334,11 +66336,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-03T19:00:30.844761Z",
-   "age_seconds": 23,
+   "accepted_at": "2026-12-03T19:44:57.739111Z",
+   "age_seconds": 35,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 5,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -66346,32 +66348,34 @@
    },
    "games": [
     [
-     5
+     6,
+     0
     ],
     [
-     6
+     7,
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "30",
-    "30"
+    "15",
+    "0"
    ],
-   "received_at": "2026-12-03T19:00:30.531920Z",
-   "sequence": 86,
+   "received_at": "2026-12-03T19:44:57.417158Z",
+   "sequence": 145,
    "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-03T19:00:47.270795Z",
+   "timestamp": "2026-12-03T19:45:30.988365Z",
    "puntos": [
-    "30",
-    "30"
+    "15",
+    "0"
    ],
    "saca": 1
   },
