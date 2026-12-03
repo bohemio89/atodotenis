@@ -1,6 +1,25 @@
 // Sección de torneos: índice, página por torneo y cuadro interactivo.
 // Se llama desde build.mjs con las herramientas que ya usa el resto del sitio.
-import { nombreRonda, nombreCategoria, nombreTorneo, tourBase, slugify, SUPERFICIES, IOC_ISO2, LANG, LOCALE } from './lib/util.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+import { nombreRonda, nombreCategoria, nombreTorneo, nombreTorneoES, tourBase, slugify, SUPERFICIES, IOC_ISO2, LANG, LOCALE, ROOT } from './lib/util.mjs';
+
+// Archivo de torneos terminados: el cuadro de cada edición se guarda mientras el torneo se juega,
+// así la página sigue existiendo (con campeón, final y cuadro) cuando la fuente de datos ya borró los partidos.
+const DIR_ARCH = path.join(ROOT, 'data/torneos-archivo');
+let JUG = []; try { JUG = Object.values(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/jugadores.json'), 'utf8')).lista || {}); } catch {}
+const normJ = (n) => String(n || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+const leerArchivo = (slug) => {
+  try {
+    const fs0 = fs.readdirSync(DIR_ARCH).filter((f) => f.startsWith(`${slug}-`) && /^\d{4}\.json$/.test(f.slice(slug.length + 1))).sort();
+    return fs0.length ? JSON.parse(fs.readFileSync(path.join(DIR_ARCH, fs0.at(-1)), 'utf8')) : null;
+  } catch { return null; }
+};
+// Una misma edición puede venir partida en varias entradas de la fuente ("Colina", "Colina, Chile", "Metz (France) - Qualification").
+// Se agrupan por ciudad, circuito y fechas, y la página queda en una sola dirección; las demás redirigen ahí.
+const baseNombre = (n) => /finals/i.test(n) ? 'finals' : String(n).replace(/\s*\([^)]*\)/g, '').split(/,| - /)[0].trim().replace(/\s+(indoors?|open|\d+)$/i, '')
+  .normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const slugCon = (t, nombre) => /finals/i.test(t.nombre) ? slugify(nombre) : slugify(`${nombre} ${tourBase(t.tour) === 'challenger' ? (t.tour.includes('women') ? 'wta-125' : 'challenger') : t.tour}`);
 
 const ORDEN = ['R128', 'R64', 'R32', 'R16', 'QF', 'SF', 'F'];
 const NOMBRE_RONDA_CORTO = LANG === 'en' ? { R128: '1st round', R64: '2nd round', R32: 'Round of 32', R16: 'Round of 16', QF: 'QF', SF: 'SF', F: 'Final' } : { R128: '1ª ronda', R64: '2ª ronda', R32: 'Ronda de 32', R16: 'Octavos', QF: 'Cuartos', SF: 'Semis', F: 'Final' };
@@ -9,33 +28,86 @@ const regionES = new Intl.DisplayNames([LANG], { type: 'region' });
 
 export function generarTorneos({ torneos, partidos, esc, paisTag, filaPartido, hora, pagina, escribir, cancha, ARG }) {
   const ahora = Date.now();
-  const lista = Object.values(torneos)
-    .filter((t) => tourBase(t.tour))
-    .map((t) => {
-      const finals = /finals/i.test(t.nombre);
-      const ms = partidos.filter((p) => p.torneoClave === t.clave && !p.clasificacion)
-        .map((p) => (!p.rondaCod && finals ? { ...p, rondaCod: 'RR' } : p)); // en las Finales, los partidos sin ronda son de la fase de grupos
-      const singles = ms.filter((p) => !p.dobles), dobles = ms.filter((p) => p.dobles && tourBase(t.tour) !== 'challenger');
-      const cat = nombreCategoria(t.tier || (t.meta?.categoria === 'masters_1000' ? 'atp_1000' : t.meta?.categoria), t.tour, t.nombre) || 'Torneo';
-      const anio = String(new Date().getFullYear());
-      const camp = t.campeones?.[anio]?.singles || null;
-      const ultimoCamp = camp ? { anio, ...camp } : Object.entries(t.campeones || {}).sort((a, b) => b[0].localeCompare(a[0])).map(([a, c]) => c.singles && { anio: a, ...c.singles }).find(Boolean) || null;
-      // Un estado "en_vivo" solo es confiable si fue refrescado recientemente.
-      // Los partidos programados cuya hora ya pasó no deben mantener vivo un torneo.
-      const partidoVivo = (p) => p?.estado === 'en_vivo' && ahora - new Date(p.visto || 0).getTime() <= 90 * 60e3;
-      const partidoFuturo = (p) => p?.estado === 'programado' && Number.isFinite(Date.parse(p.horario)) && Date.parse(p.horario) > ahora;
-      const inicio = Date.parse(t.primeraVez || '');
-      const fin = Date.parse(t.ultimaVez || '');
-      const dentroDelCalendario = Number.isFinite(inicio) && Number.isFinite(fin) && inicio <= ahora && fin >= ahora;
-      const enJuego = !camp && Number.isFinite(inicio) && inicio <= ahora &&
-        (ms.some((p) => partidoVivo(p) || partidoFuturo(p)) || dentroDelCalendario);
-      const reciente = Number.isFinite(fin) && Number.isFinite(inicio) && inicio <= ahora && ahora - fin < 10 * 86400e3;
-      const rondaActual = [...ORDEN].reverse().find((r) => singles.some((p) => p.rondaCod === r)) || (singles.some((p) => p.rondaCod === 'RR') ? 'RR' : null);
-      return { ...t, ms, singles, dobles, cat, camp, ultimoCamp, enJuego, reciente, rondaActual,
-        slug: finals ? slugify(nombreTorneo(t.nombre)) : slugify(`${nombreTorneo(t.nombre)} ${tourBase(t.tour) === 'challenger' ? (t.tour.includes('women') ? 'wta-125' : 'challenger') : t.tour}`),
-        nivel: NIVEL[t.tier] ?? NIVEL[t.meta?.categoria] ?? (tourBase(t.tour) === 'challenger' ? 5 : 4) };
-    })
-    .filter((t) => t.singles.length && (t.enJuego || t.reciente))
+  const DIA = 864e5;
+  // 1) Agrupar las entradas de la fuente que son la misma edición
+  const entradas = Object.values(torneos).filter((t) => tourBase(t.tour) && Number.isFinite(Date.parse(t.primeraVez || '')))
+    .sort((a, b) => Date.parse(a.primeraVez) - Date.parse(b.primeraVez));
+  const grupos = [];
+  for (const t of entradas) {
+    const k = `${baseNombre(t.nombre)}|${t.tour.replace(/_doubles$/, '')}`;
+    const ini = Date.parse(t.primeraVez), fin = Date.parse(t.ultimaVez || t.primeraVez);
+    const g = grupos.find((x) => x.k === k && ini <= x.fin + 2 * DIA && fin >= x.ini - 2 * DIA);
+    if (g) { g.miembros.push(t); g.ini = Math.min(g.ini, ini); g.fin = Math.max(g.fin, fin); } else grupos.push({ k, ini, fin, miembros: [t] });
+  }
+  const partidosDe = (claves, finals) => {
+    const vistos = new Map();
+    for (const p0 of partidos) {
+      if (!claves.has(p0.torneoClave) || p0.clasificacion) continue;
+      const p = !p0.rondaCod && finals ? { ...p0, rondaCod: 'RR' } : p0; // en las Finales, los partidos sin ronda son de la fase de grupos
+      // El mismo partido puede venir repetido en dos entradas: se queda el más completo
+      const id = `${p.dobles ? 'd' : 's'}|${p.rondaCod}|${[p.j1?.id, p.j2?.id].sort().join('-')}`;
+      const otro = vistos.get(id);
+      if (!otro || (p.confirmado && !otro.confirmado) || (!!p.confirmado === !!otro.confirmado && String(p.visto || '') > String(otro.visto || ''))) vistos.set(id, p);
+    }
+    return [...vistos.values()];
+  };
+  const todos = grupos.map((g) => {
+    const finals = g.miembros.some((m) => /finals/i.test(m.nombre));
+    const claves = new Set(g.miembros.map((m) => m.clave));
+    const vivos = partidosDe(claves, finals);
+    const anio = String(new Date(g.ini).getUTCFullYear());
+    // Entrada principal: la que tiene el campeón del año, después la de más partidos, después el nombre más limpio
+    const cuenta = (m) => vivos.filter((p) => p.torneoClave === m.clave).length;
+    const t = [...g.miembros].sort((a, b) => (b.campeones?.[anio]?.singles ? 1 : 0) - (a.campeones?.[anio]?.singles ? 1 : 0) || cuenta(b) - cuenta(a)
+      || (/[,(]| - /.test(a.nombre) ? 1 : 0) - (/[,(]| - /.test(b.nombre) ? 1 : 0) || a.nombre.length - b.nombre.length)[0];
+    const slug = slugCon(t, nombreTorneoES(t.nombre));
+    const arch = vivos.some((p) => !p.dobles) ? null : leerArchivo(slug);
+    const ms = arch && String(arch.anio) === anio ? arch.partidos : vivos;
+    const singles = ms.filter((p) => !p.dobles), dobles = ms.filter((p) => p.dobles && tourBase(t.tour) !== 'challenger');
+    const cat = nombreCategoria(t.tier || (t.meta?.categoria === 'masters_1000' ? 'atp_1000' : t.meta?.categoria), t.tour, t.nombre) || 'Torneo';
+    const campeones = Object.assign({}, ...g.miembros.map((m) => m.campeones || {}), t.campeones || {});
+    // Control: la fuente a veces anota en el Challenger masculino a la campeona del WTA 125 de la misma ciudad (o al revés)
+    const circuitoJ = (n) => JUG.find((j) => normJ(j.nombre) === normJ(n))?.tour;
+    const deMujeres = /women/.test(t.tour) || tourBase(t.tour) === 'wta';
+    const c0 = campeones[anio]?.singles || null;
+    const camp = c0 && circuitoJ(c0.campeon) && circuitoJ(c0.campeon) !== (deMujeres ? 'wta' : 'atp') ? null : c0;
+    const ultimoCamp = camp ? { anio, ...camp } : null;
+    // Un estado "en_vivo" solo es confiable si fue refrescado recientemente.
+    // Los partidos programados cuya hora ya pasó no deben mantener vivo un torneo.
+    const partidoVivo = (p) => p?.estado === 'en_vivo' && ahora - new Date(p.visto || 0).getTime() <= 90 * 60e3;
+    const partidoFuturo = (p) => p?.estado === 'programado' && Number.isFinite(Date.parse(p.horario)) && Date.parse(p.horario) > ahora;
+    const dentroDelCalendario = g.ini <= ahora && g.fin >= ahora;
+    const enJuego = !camp && g.ini <= ahora && (ms.some((p) => partidoVivo(p) || partidoFuturo(p)) || dentroDelCalendario);
+    const reciente = g.ini <= ahora && ahora - g.fin < 10 * DIA;
+    const rondaActual = [...ORDEN].reverse().find((r) => singles.some((p) => p.rondaCod === r)) || (singles.some((p) => p.rondaCod === 'RR') ? 'RR' : null);
+    // Direcciones viejas o repetidas de esta edición (incluida la que usaba la versión en inglés)
+    const alias = [...new Set(g.miembros.flatMap((m) => [slugCon(m, nombreTorneoES(m.nombre)), slugCon(m, nombreTorneo(m.nombre))]))].filter((x) => x !== slug);
+    return { ...t, campDescartado: c0 && !camp ? c0 : null, deMujeres, campeones, anio, ms, singles, dobles, cat, camp, ultimoCamp, enJuego, reciente, rondaActual, slug, alias, fin: g.fin, ini: g.ini,
+      archivo: !!(arch && ms === arch.partidos),
+      nivel: NIVEL[t.tier] ?? NIVEL[t.meta?.categoria] ?? (tourBase(t.tour) === 'challenger' ? 5 : 4) };
+  }).filter((t) => t.ini <= ahora);
+  // La campeona (o el campeón) anotada en el torneo equivocado pasa al de su circuito en la misma ciudad y semana
+  for (const t of todos) {
+    if (!t.campDescartado) continue;
+    const otro = todos.find((o) => o !== t && !o.camp && o.deMujeres !== t.deMujeres && baseNombre(o.nombre) === baseNombre(t.nombre) && o.ini <= t.fin + 2 * DIA && o.fin >= t.ini - 2 * DIA);
+    if (otro) { otro.camp = t.campDescartado; otro.ultimoCamp = { anio: otro.anio, ...otro.camp }; otro.enJuego = false; }
+  }
+  // Si dos ediciones comparten dirección (el mismo torneo en otro año), queda la más nueva
+  const porSlug = new Map();
+  for (const t of todos.sort((a, b) => a.fin - b.fin)) porSlug.set(t.slug, t);
+  const paginas = [...porSlug.values()].filter((t) => t.singles.length || t.camp || t.alias.length || t.fin > ahora - 400 * DIA);
+  // Guardar el cuadro de las ediciones que se están jugando (solo en la pasada en español, una vez por actualización)
+  if (LANG === 'es') {
+    fs.mkdirSync(DIR_ARCH, { recursive: true });
+    for (const t of paginas) {
+      if (!(t.enJuego || t.reciente) || !t.singles.length || t.archivo) continue;
+      const f = path.join(DIR_ARCH, `${t.slug}-${t.anio}.json`);
+      const datos = JSON.stringify({ slug: t.slug, anio: t.anio, nombre: t.nombre, tour: t.tour, partidos: t.ms }, null, 0) + '\n';
+      let previo = ''; try { previo = fs.readFileSync(f, 'utf8'); } catch {}
+      if (previo !== datos) fs.writeFileSync(f, datos);
+    }
+  }
+  const lista = paginas.filter((t) => t.singles.length && (t.enJuego || t.reciente))
     .sort((a, b) => a.nivel - b.nivel || a.nombre.localeCompare(b.nombre));
 
   const banderaISO = (iso2) => iso2 ? `<img class="bandera" src="/banderas/${iso2.toLowerCase()}.svg" width="20" height="15" alt="${esc(regionES.of(iso2.toUpperCase()))}" loading="lazy">` : '';
@@ -134,7 +206,8 @@ export function generarTorneos({ torneos, partidos, esc, paisTag, filaPartido, h
 ${grupo('En juego', enJuego)}${grupo('Terminados recientemente', terminados)}
 ${!lista.length ? '<div class="panel sec"><div class="vacio" style="border:0">No hay torneos en juego en este momento.</div></div>' : ''}` }));
 
-  for (const t of lista) {
+  const EN = LANG === 'en';
+  for (const t of paginas) {
     const cp = ciudadPais(t);
     const nombre = nombreTorneo(t.nombre);
     const supTxt = SUPERFICIES[sup(t)] || sup(t);
@@ -151,7 +224,7 @@ ${!lista.length ? '<div class="panel sec"><div class="vacio" style="border:0">No
       else if (t.enJuego && t.rondaActual) desc += ` The current edition has reached the ${nombreRonda(t.rondaActual).toLowerCase()}.`;
     } else if (t.camp) desc += ` La edición ${t.ultimoCamp.anio} terminó con el título de ${t.camp.campeon}, que le ganó la final a ${t.camp.finalista} por ${t.camp.marcador}.`;
     else if (t.enJuego && t.rondaActual) desc += ` La edición en curso ya está en ${nombreRonda(t.rondaActual).toLowerCase()}.`;
-    const campeonHTML = t.ultimoCamp ? `<div class="campeon"><div class="campeon-lbl">${t.camp ? 'Campeón' : 'Último campeón registrado'} ${t.ultimoCamp.anio}</div>
+    const campeonHTML = t.ultimoCamp ? `<div class="campeon"><div class="campeon-lbl">${t.camp ? (t.deMujeres && !EN ? 'Campeona' : 'Campeón') : 'Último campeón registrado'} ${t.ultimoCamp.anio}</div>
 <div class="campeon-j">${paisTag({ pais: t.ultimoCamp.pais })}<strong>${esc(t.ultimoCamp.campeon)}</strong></div>
 <div class="campeon-f">Final: venció a ${esc(t.ultimoCamp.finalista)} · ${esc(t.ultimoCamp.marcador)}</div></div>`
       : t.enJuego
@@ -163,17 +236,26 @@ ${!lista.length ? '<div class="panel sec"><div class="vacio" style="border:0">No
     ).sort((a, b) => String(a.horario).localeCompare(String(b.horario)));
     const tabs = t.dobles.length ? `<div class="tabs cuadro-tabs" role="tablist"><button role="tab" id="t-s" aria-controls="cs" aria-selected="true">Singles</button><button role="tab" id="t-d" aria-controls="cd" aria-selected="false">Dobles</button></div>` : '';
     escribir(`torneo/${t.slug}.html`, pagina({
-      titulo: `${nombre} ${t.ultimoCamp?.anio || new Date().getFullYear()}: ${LANG === 'en' ? 'draw and results' : 'cuadro y resultados'}`, descripcion: desc, ruta: `/torneo/${t.slug}`, activo: 'torneos',
+      titulo: `${nombre} ${t.anio}: ${LANG === 'en' ? 'draw and results' : 'cuadro y resultados'}`, descripcion: desc, ruta: `/torneo/${t.slug}`, activo: 'torneos',
       cuerpo: `<section class="t-hero sup-${esc(sup(t))}">${cancha(sup(t))}<div class="t-hero-in">
 <span class="etiqueta">${esc(t.cat)}</span><h1>${esc(nombre)}</h1>
 ${t.meta ? `<div class="t-lugar">${cp.html}</div>` : ''}<div class="tc-chips">${chipSup(t)}<span class="chip">${esc(circuito(t))}</span>${t.enJuego ? '<span class="chip vivo"><span class="vivo-dot"></span>En juego</span>' : ''}</div></div>${campeonHTML}</section>
 <p class="t-desc">${esc(desc)}</p>
 ${t.singles.some((p) => p.rondaCod === 'RR') ? `<section class="sec"><div class="sec-tit"><h2>Fase de grupos</h2></div><div class="panel"><div class="grupo">${t.singles.filter((p) => p.rondaCod === 'RR').sort((a, b) => String(b.horario).localeCompare(String(a.horario))).map(filaPartido).join('')}</div></div></section>` : ''}
-<section class="sec"><div class="sec-tit"><h2>${t.singles.some((p) => p.rondaCod === 'RR') ? 'Etapa final' : 'Cuadro'}</h2></div>
+${!t.singles.length && !t.enJuego ? `<section class="sec"><div class="sec-tit"><h2>${EN ? 'Draw' : 'Cuadro'}</h2></div><div class="panel"><div class="vacio" style="border:0">${EN ? 'The draw for this edition is not available.' : 'El cuadro de esta edición no está disponible.'}</div></div></section>` : `<section class="sec"><div class="sec-tit"><h2>${t.singles.some((p) => p.rondaCod === 'RR') ? 'Etapa final' : 'Cuadro'}</h2></div>
 <div data-tabs>${tabs}<div id="cs" role="tabpanel"${t.dobles.length ? ' aria-labelledby="t-s"' : ''}>${htmlCuadro(t.singles, 'cs')}</div>
-${t.dobles.length ? `<div id="cd" role="tabpanel" aria-labelledby="t-d" class="oculto">${htmlCuadro(t.dobles, 'cd')}</div>` : ''}</div></section>
-${hoy.length ? `<section class="sec"><div class="sec-tit"><h2>Próximos partidos y en vivo</h2></div><div class="panel"><div class="grupo">${hoy.slice(0, 20).map(filaPartido).join('')}</div></div></section>` : ''}`
+${t.dobles.length ? `<div id="cd" role="tabpanel" aria-labelledby="t-d" class="oculto">${htmlCuadro(t.dobles, 'cd')}</div>` : ''}</div></section>`}
+${hoy.length ? `<section class="sec"><div class="sec-tit"><h2>Próximos partidos y en vivo</h2></div><div class="panel"><div class="grupo">${hoy.slice(0, 20).map(filaPartido).join('')}</div></div></section>` : ''}
+${t.enJuego ? '' : `<section class="sec"><div class="panel t-sigue"><strong>${EN ? 'The tour goes on' : 'El circuito sigue'}</strong><p>${EN ? `The ${t.anio} edition is over. See when every big tournament of the new season is played.` : `La edición ${t.anio} ya terminó. Mirá cuándo se juega cada torneo grande de la nueva temporada.`}</p><div class="t-sigue-links"><a href="/calendario">${EN ? '2027 calendar →' : 'Calendario 2027 →'}</a><a href="/torneos">${EN ? 'Tournaments being played →' : 'Torneos en juego →'}</a></div></div></section>`}`
     }));
   }
-  return { lista, cardTorneo, htmlCuadro };
+  // Direcciones viejas o repetidas: llevan a la página principal de la edición (Google lo toma como redirección)
+  const canon = new Set(paginas.map((t) => t.slug));
+  for (const t of paginas) for (const a of t.alias) {
+    if (canon.has(a) || !a) continue;
+    const destino = `${EN ? '/en' : ''}/torneo/${t.slug}`;
+    escribir(`torneo/${a}.html`, `<!doctype html><html lang="${EN ? 'en' : 'es'}"><head><meta charset="utf-8"><title>${esc(nombreTorneo(t.nombre))}</title><link rel="canonical" href="https://atodotenis.vercel.app${destino}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${destino}"></head><body><script>location.replace('${destino}')</script></body></html>`);
+    canon.add(a);
+  }
+  return { lista, todos: paginas, cardTorneo, htmlCuadro };
 }
