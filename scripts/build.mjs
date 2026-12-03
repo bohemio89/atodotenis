@@ -604,10 +604,29 @@ function calendario2027() {
     const prox = arr.find((x) => x.fecha >= hoy);
     return `<div class="cal-grid">${arr.map((x) => `<div class="cal-item sup-${esc(x.sup)}${x === prox ? ' prox' : ''}"><span class="cal-fecha">${wta || x.semana ? (EN ? 'Week of ' : 'Semana del ') : ''}${fechaC(x.fecha)}</span><span class="cal-nom">${esc(x.torneo)}</span><span class="cal-meta">${esc(x.sede)} · ${esc(x.categoria)}</span></div>`).join('')}</div>`;
   };
-  return `<section class="sec"><div class="sec-tit"><h1>Calendario 2027</h1></div>
+  // Grand Slam arriba: fecha de inicio del calendario ATP (cuadro principal) y cuánto falta
+  const MES_L = EN ? ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] : ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  const largo = (iso) => { const [, m, d] = iso.split('-').map(Number); return EN ? `${MES_L[m - 1]} ${d}` : `${d} de ${MES_L[m - 1]}`; };
+  const faltan = (iso) => Math.ceil((Date.parse(iso) - Date.parse(hoy)) / 864e5);
+  const gs = CAL2027.atp.filter((x) => x.categoria === 'Grand Slam');
+  const gsHtml = gs.map((x) => { const f = faltan(x.fecha); return `<div class="cal-gs sup-${esc(x.sup)}"><span class="cal-gs-nom">${esc(x.torneo)}</span><span class="cal-gs-f">${EN ? 'Starts' : 'Empieza el'} ${largo(x.fecha)}</span><span class="cal-meta">${esc(x.sede)}${f > 0 ? ` · ${EN ? `${f} days to go` : `faltan ${f} días`}` : ''}</span></div>`; }).join('');
+  const busca = (re) => CAL2027.atp.find((x) => re.test(x.torneo));
+  const preg = [
+    [EN ? 'When does the 2027 tennis season start?' : '¿Cuándo empieza la temporada de tenis 2027?', CAL2027.atp[0] && (EN ? `With the ${CAL2027.atp[0].torneo}, from ${largo(CAL2027.atp[0].fecha)} in ${CAL2027.atp[0].sede}.` : `Con la ${CAL2027.atp[0].torneo}, desde el ${largo(CAL2027.atp[0].fecha)} en ${CAL2027.atp[0].sede}.`)],
+    [EN ? 'When are the 2027 Grand Slams?' : '¿Cuándo son los Grand Slam 2027?', gs.length && (EN ? gs.map((x) => `${x.torneo}: ${largo(x.fecha)}`).join('; ') + '.' : gs.map((x) => `${x.torneo}: ${largo(x.fecha)}`).join('; ') + '.')],
+    [EN ? 'When is the 2027 Argentina Open?' : '¿Cuándo se juega el Argentina Open 2027?', busca(/Argentina Open/) && (EN ? `From ${largo(busca(/Argentina Open/).fecha)}, in Buenos Aires.` : `Desde el ${largo(busca(/Argentina Open/).fecha)}, en Buenos Aires.`)],
+    [EN ? 'When are the 2027 ATP Finals?' : '¿Cuándo son las ATP Finals 2027?', busca(/ATP Finals/) && (EN ? `From ${largo(busca(/ATP Finals/).fecha)}, in Italy.` : `Desde el ${largo(busca(/ATP Finals/).fecha)}, en Italia.`)],
+  ].filter((x) => x[1]);
+  return `<section class="sec"><div class="sec-tit"><h1>${EN ? '2027 tennis calendar' : 'Calendario de tenis 2027'}</h1></div>
+<p class="cal-intro">${EN ? 'All the key dates of the 2027 season: when each Grand Slam starts, plus the Masters 1000, WTA 1000, the Finals and the team events.' : 'Todas las fechas clave de la temporada 2027: cuándo empieza cada Grand Slam, los Masters 1000, los WTA 1000, las Finals y las competencias por equipos.'}</p>
+<h2 class="cal-h2">${EN ? '2027 Grand Slam dates' : 'Fechas de los Grand Slam 2027'}</h2>
+<div class="cal-gs-grid">${gsHtml}</div>
+<h2 class="cal-h2">${EN ? 'Full calendar' : 'Calendario completo'}</h2>
 <div class="panel" data-tabs><div class="tabs" role="tablist"><button role="tab" id="cal-ta" aria-controls="cal-a" aria-selected="true">ATP</button><button role="tab" id="cal-tw" aria-controls="cal-w" aria-selected="false">WTA</button></div>
 <div id="cal-a" role="tabpanel" aria-labelledby="cal-ta">${lista(CAL2027.atp, false)}</div><div id="cal-w" role="tabpanel" aria-labelledby="cal-tw" class="oculto">${lista(CAL2027.wta, true)}</div>
-<p class="meta" style="margin:10px 4px 2px">Grand Slam, Masters y WTA 1000, Finals y competencias por equipos. Fuente: calendarios oficiales de la ATP y la WTA. Sujeto a cambios.</p></div></section>`;
+<p class="meta" style="margin:10px 4px 2px">${EN ? 'ATP: start date of each event. WTA: week in which it is played. Source: official ATP and WTA calendars. Subject to change.' : 'ATP: fecha de inicio de cada torneo. WTA: semana en que se juega. Fuente: calendarios oficiales de la ATP y la WTA. Sujeto a cambios.'}</p></div>
+<h2 class="cal-h2">${EN ? 'Frequently asked questions' : 'Preguntas frecuentes'}</h2>
+<div class="panel cal-faq">${preg.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</div></section>`;
 }
 
 // Las 5 notas más importantes: primero la jornada más reciente, ordenadas por importancia; si faltan, la jornada anterior
@@ -694,7 +713,7 @@ escribir('resultados.html', pagina({ titulo: 'Resultados y partidos en vivo', de
 <div class="sec"><div class="sec-tit"><h1>Resultados</h1></div>${panelResultados('res', 999)}
 </div>` }));
 
-escribir('calendario.html', pagina({ titulo: 'Calendario 2027', descripcion: 'Calendario 2027 del circuito ATP y WTA: Grand Slam, Masters 1000, WTA 1000, Finals y Copa Davis.', ruta: '/calendario', activo: 'calendario', cuerpo: calendario2027() }));
+escribir('calendario.html', pagina({ titulo: EN ? '2027 tennis calendar: ATP and WTA dates' : 'Calendario de tenis 2027: fechas ATP y WTA', descripcion: EN ? 'The 2027 tennis calendar: when the Australian Open, Roland Garros, Wimbledon and the US Open start, plus Masters 1000, WTA 1000 and the Finals.' : 'Calendario de tenis 2027: cuándo empiezan el Abierto de Australia, Roland Garros, Wimbledon y el US Open, más Masters 1000, WTA 1000 y las Finals.', ruta: '/calendario', activo: 'calendario', cuerpo: calendario2027() }));
 escribir('ranking.html', pagina({ titulo: 'Ranking ATP y WTA', descripcion: 'Ranking ATP y WTA actualizado.', ruta: '/ranking', activo: 'ranking', cuerpo: `
 <div class="sec"><div class="sec-tit"><h1>Ranking</h1></div>${panelRanking('rkc', 200, false)}
 <p class="meta" style="margin-top:10px">Fotos de los jugadores: Wikimedia Commons, con licencia libre (<a href="/creditos" style="text-decoration:underline">ver créditos</a>).</p></div>` }));
