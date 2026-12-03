@@ -46756,7 +46756,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-02T19:45:35.058Z",
+  "visto": "2026-12-03T00:45:30.637Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
   "importante": false,
@@ -46764,11 +46764,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T10:00:03.910852Z",
-   "age_seconds": 40,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 39,
+   "accepted_at": "2026-12-02T10:15:58.232760Z",
+   "age_seconds": 52172,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -46777,38 +46777,38 @@
    "games": [
     [
      3,
-     2
+     3
     ],
     [
      6,
-     4
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 11,
+   "observed_age_seconds": 52054,
    "origin": "observed",
    "points": [
-    "40",
+    "0",
     "0"
    ],
-   "received_at": "2026-12-02T10:00:03.144542Z",
-   "sequence": 90,
-   "server": 1,
+   "received_at": "2026-12-02T10:15:50.077749Z",
+   "sequence": 104,
+   "server": 2,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-02T10:00:33.375392Z",
+   "timestamp": "2026-12-02T10:17:56.418326Z",
    "puntos": [
-    "40",
+    "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "226069": {
   "id": 226069,
@@ -61776,7 +61776,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-02T19:45:35.058Z",
+  "visto": "2026-12-03T00:45:30.469Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
   "importante": false,
@@ -61784,11 +61784,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-02T10:45:21.644738Z",
-   "age_seconds": 9,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 8,
+   "accepted_at": "2026-12-02T11:17:17.679499Z",
+   "age_seconds": 48492,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -61798,39 +61798,52 @@
     [
      6,
      6,
-     1
+     6
     ],
     [
      4,
      7,
-     0
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 8,
+   "observed_age_seconds": 48492,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-02T10:45:21.114410Z",
-   "sequence": 158,
+   "received_at": "2026-12-02T11:17:16.497228Z",
+   "sequence": 194,
    "server": 2,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-02T10:45:21.644735Z",
+   "tiebreaks": [
+    null,
+    {
+     "p1": 1,
+     "p2": 7
+    },
+    null
+   ],
+   "tiebreaks_source": [
+    null,
+    "summary",
+    null
+   ],
+   "timestamp": "2026-12-02T11:17:17.679491Z",
    "puntos": [
     "0",
     "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "227605": {
   "id": 227605,
@@ -62835,7 +62848,7 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-02T18:30:00Z",
+  "horario": "2026-12-03T16:30:00Z",
   "j1": {
    "id": 274,
    "nombre": "Tatjana Maria",
@@ -62851,7 +62864,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-03T00:00:44.996Z",
+  "visto": "2026-12-03T00:45:30.246Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -62860,10 +62873,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-02T18:41:24.894983Z",
-   "age_seconds": 19158,
+   "age_seconds": 21845,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 18148,
+   "corroborated_age_seconds": 20834,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -62878,7 +62891,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
     "30",
@@ -62893,7 +62906,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-03T00:00:37.396118Z",
+   "timestamp": "2026-12-03T00:45:25.900687Z",
    "puntos": [
     "30",
     "0"
