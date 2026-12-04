@@ -68683,26 +68683,73 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-04T21:00:00Z",
+  "horario": "2026-12-04T20:35:00Z",
   "j1": {
    "id": 210,
-   "nombre": "S. H. Haita",
+   "nombre": "Stefan Horia Haita",
    "pais": "rou",
-   "ranking": null
+   "ranking": 670
   },
   "j2": {
    "id": 436,
    "nombre": "Stefan Kozlov",
    "pais": "usa",
-   "ranking": 260
+   "ranking": 270
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T15:30:41.747Z",
+  "visto": "2026-12-04T20:45:29.536Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "13512",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-04T20:45:07.437877Z",
+   "age_seconds": 21,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "15",
+    "30"
+   ],
+   "received_at": "2026-12-04T20:45:07.394633Z",
+   "sequence": 10,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-04T20:45:17.210731Z",
+   "puntos": [
+    "15",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228355": {
   "id": 228355,
@@ -69476,33 +69523,80 @@
  },
  "228555": {
   "id": 228555,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Angers",
   "ronda": "Angers - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-04T19:00:00Z",
+  "horario": "2026-12-04T20:20:00Z",
   "j1": {
-   "id": 1076,
-   "nombre": "Weronika Falkowska",
-   "pais": "pol",
-   "ranking": 256
-  },
-  "j2": {
    "id": 147,
    "nombre": "Teodora Kostovic",
    "pais": "srb",
    "ranking": 150
   },
+  "j2": {
+   "id": 1076,
+   "nombre": "Weronika Falkowska",
+   "pais": "pol",
+   "ranking": 256
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T15:30:41.747Z",
-  "torneoClave": "challenger_women|Angers",
+  "visto": "2026-12-04T20:45:29.536Z",
+  "torneoClave": "challenger|Angers",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "5089",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-04T20:45:16.559639Z",
+   "age_seconds": 12,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     5
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "15",
+    "0"
+   ],
+   "received_at": "2026-12-04T20:45:16.224486Z",
+   "sequence": 41,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-04T20:45:24.744470Z",
+   "puntos": [
+    "15",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228556": {
   "id": 228556,
@@ -71088,7 +71182,7 @@
    "ranking": 53
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-04T20:00:41.633Z",
   "torneoClave": "challenger|Angers",
@@ -71375,7 +71469,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T20:00:41.633Z",
+  "visto": "2026-12-04T20:45:29.536Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -71383,11 +71477,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T20:00:20.273222Z",
-   "age_seconds": 21,
+   "accepted_at": "2026-12-04T20:45:22.394833Z",
+   "age_seconds": 6,
    "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -71395,34 +71489,36 @@
    },
    "games": [
     [
-     2
+     6,
+     4
     ],
     [
-     2
+     4,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "15",
-    "30"
+    "40",
+    "40"
    ],
-   "received_at": "2026-12-04T20:00:20.093749Z",
-   "sequence": 27,
-   "server": 1,
+   "received_at": "2026-12-04T20:45:22.115708Z",
+   "sequence": 96,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-04T20:00:36.872434Z",
+   "timestamp": "2026-12-04T20:45:22.394828Z",
    "puntos": [
-    "15",
-    "30"
+    "40",
+    "40"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -71539,7 +71635,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T20:00:41.633Z",
+  "visto": "2026-12-04T20:45:29.536Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -71547,11 +71643,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T20:00:18.778737Z",
-   "age_seconds": 22,
+   "accepted_at": "2026-12-04T20:45:20.751379Z",
+   "age_seconds": 8,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "corroborated_age_seconds": 7,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -71559,34 +71655,36 @@
    },
    "games": [
     [
-     0
+     6,
+     1
     ],
     [
+     2,
      1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 7,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "15",
+    "30"
    ],
-   "received_at": "2026-12-04T20:00:18.454787Z",
-   "sequence": 10,
-   "server": 1,
+   "received_at": "2026-12-04T20:45:20.101152Z",
+   "sequence": 72,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-04T20:00:29.314801Z",
+   "timestamp": "2026-12-04T20:45:20.751376Z",
    "puntos": [
-    "0",
-    "0"
+    "15",
+    "30"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -72311,7 +72409,7 @@
     null
    ]
   },
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-04T20:00:24.763809Z",
