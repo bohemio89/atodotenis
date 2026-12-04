@@ -59829,7 +59829,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-01T19:30:55.970Z",
+  "visto": "2026-12-04T05:00:42.846Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -59837,11 +59837,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-01T19:00:14.862938Z",
-   "age_seconds": 36,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "accepted_at": "2026-12-01T19:06:39.686619Z",
+   "age_seconds": 208443,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -59854,34 +59854,45 @@
     ],
     [
      7,
-     5
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 208317,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-01T19:00:14.218132Z",
-   "sequence": 176,
-   "server": 2,
+   "received_at": "2026-12-01T19:06:38.887815Z",
+   "sequence": 177,
+   "server": 1,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-01T19:00:32.602814Z",
-   "puntos": [
-    "30",
-    "40"
+   "tiebreaks": [
+    {
+     "p1": 3,
+     "p2": 7
+    },
+    null
    ],
-   "saca": 2
+   "tiebreaks_source": [
+    "summary",
+    null
+   ],
+   "timestamp": "2026-12-01T19:08:44.747160Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "227263": {
   "id": 227263,
