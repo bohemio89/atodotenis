@@ -68697,9 +68697,9 @@
    "ranking": 270
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-04T22:15:42.896Z",
+  "visto": "2026-12-04T23:00:42.811Z",
   "torneoClave": "challenger|Bogota (Los Lagartos), Colombia",
   "tier": "challenger_75",
   "importante": false,
@@ -68707,11 +68707,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T22:15:07.399372Z",
-   "age_seconds": 33,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "accepted_at": "2026-12-04T22:55:23.829469Z",
+   "age_seconds": 318,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -68720,38 +68720,52 @@
    "games": [
     [
      6,
-     3
+     6
     ],
     [
      7,
-     2
+     7
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 318,
    "origin": "observed",
    "points": [
     "0",
-    "15"
+    "0"
    ],
-   "received_at": "2026-12-04T22:15:07.165058Z",
-   "sequence": 130,
+   "received_at": "2026-12-04T22:55:14.693698Z",
+   "sequence": 184,
    "server": 2,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-04T22:15:27.897241Z",
+   "tiebreaks": [
+    {
+     "p1": 3,
+     "p2": 7
+    },
+    {
+     "p1": 4,
+     "p2": 7
+    }
+   ],
+   "tiebreaks_source": [
+    "summary",
+    "summary"
+   ],
+   "timestamp": "2026-12-04T22:55:23.829463Z",
    "puntos": [
     "0",
-    "15"
+    "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "228355": {
   "id": 228355,
@@ -69548,7 +69562,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T22:15:42.896Z",
+  "visto": "2026-12-04T23:00:42.615Z",
   "torneoClave": "challenger|Angers, France",
   "tier": "wta_125",
   "importante": false,
@@ -69556,11 +69570,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T22:15:09.578731Z",
-   "age_seconds": 31,
+   "accepted_at": "2026-12-04T23:00:33.789207Z",
+   "age_seconds": 8,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 7,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -69570,34 +69584,34 @@
     [
      3,
      7,
-     1
+     6
     ],
     [
      6,
      5,
-     2
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 7,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "40",
+    "15"
    ],
-   "received_at": "2026-12-04T22:15:09.364593Z",
-   "sequence": 146,
+   "received_at": "2026-12-04T23:00:33.396741Z",
+   "sequence": 204,
    "server": 2,
    "sets": [
     1,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-04T22:15:34.236347Z",
+   "timestamp": "2026-12-04T23:00:33.789202Z",
    "puntos": [
-    "0",
-    "0"
+    "40",
+    "15"
    ],
    "saca": 2
   },
@@ -70352,7 +70366,7 @@
  },
  "228636": {
   "id": 228636,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Quito",
   "ronda": "Quito - Quarter-finals",
   "rondaCod": "QF",
@@ -70375,19 +70389,19 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-04T21:45:31.143Z",
-  "torneoClave": "challenger_women|Quito",
+  "visto": "2026-12-04T23:00:42.940Z",
+  "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "13547",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T16:00:29.686608Z",
-   "age_seconds": 25,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "accepted_at": "2026-12-04T16:26:10.820773Z",
+   "age_seconds": 23672,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -70396,42 +70410,42 @@
    "games": [
     [
      6,
-     3
+     6
     ],
     [
      3,
-     1
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 23672,
    "origin": "observed",
    "points": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-04T16:00:29.480426Z",
-   "sequence": 78,
+   "received_at": "2026-12-04T16:26:10.232112Z",
+   "sequence": 118,
    "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-04T16:00:46.896803Z",
+   "timestamp": "2026-12-04T16:26:10.820770Z",
    "puntos": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "228637": {
   "id": 228637,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Quito",
   "ronda": "Quito - Quarter-finals",
   "rondaCod": "QF",
@@ -70454,17 +70468,17 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-04T21:45:31.143Z",
-  "torneoClave": "challenger_women|Quito",
+  "visto": "2026-12-04T23:00:43.047Z",
+  "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "13547",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T18:00:34.862570Z",
-   "age_seconds": 10,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-04T18:09:10.278156Z",
+   "age_seconds": 17492,
+   "changing_sources_count": 0,
    "corroborated": false,
    "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
@@ -70476,7 +70490,7 @@
     [
      4,
      7,
-     5
+     7
     ],
     [
      6,
@@ -70485,30 +70499,30 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 17492,
    "origin": "observed",
    "points": [
-    "30",
-    "30"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-04T18:00:34.424840Z",
-   "sequence": 235,
+   "received_at": "2026-12-04T18:08:47.607886Z",
+   "sequence": 242,
    "server": 1,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-04T18:00:43.418170Z",
+   "timestamp": "2026-12-04T18:09:10.278153Z",
    "puntos": [
-    "30",
-    "30"
+    "0",
+    "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "228638": {
   "id": 228638,
@@ -71338,7 +71352,7 @@
  },
  "228727": {
   "id": 228727,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Angers",
   "ronda": "Angers - Quarter-finals",
   "rondaCod": "QF",
@@ -71361,19 +71375,19 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-04T21:45:31.143Z",
-  "torneoClave": "challenger_women|Angers",
+  "visto": "2026-12-04T23:00:43.149Z",
+  "torneoClave": "challenger|Angers",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "5089",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T17:13:38.473135Z",
-   "age_seconds": 110,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-04T17:18:07.971538Z",
+   "age_seconds": 20555,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 20545,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -71388,34 +71402,34 @@
     [
      6,
      5,
-     5
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 20545,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-04T17:13:37.370845Z",
-   "sequence": 165,
-   "server": 2,
+   "received_at": "2026-12-04T17:17:54.063662Z",
+   "sequence": 169,
+   "server": 1,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-04T17:15:23.318952Z",
+   "timestamp": "2026-12-04T17:18:07.971533Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "228739": {
   "id": 228739,
@@ -72168,7 +72182,7 @@
   "tier": "challenger_50",
   "torneo": "Hersonissos 5",
   "torneoId": "13315",
-  "ronda": "Round of 16",
+  "ronda": "Hersonissos 5 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "cubierto": false,
@@ -72191,11 +72205,11 @@
   "estado": "finalizado",
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T16:00:06.711530Z",
-   "age_seconds": 48,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "accepted_at": "2026-12-04T16:36:42.526492Z",
+   "age_seconds": 23040,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -72205,40 +72219,40 @@
     [
      1,
      6,
-     0
+     6
     ],
     [
      6,
      0,
-     1
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 23040,
    "origin": "observed",
    "points": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-04T16:00:05.785371Z",
-   "sequence": 102,
+   "received_at": "2026-12-04T16:36:41.515217Z",
+   "sequence": 159,
    "server": 2,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-04T16:00:23.718885Z",
+   "timestamp": "2026-12-04T16:36:42.526484Z",
    "puntos": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null,
-  "visto": "2026-12-04T21:45:31.144Z",
+  "confirmado": true,
+  "ganador": 1,
+  "visto": "2026-12-04T23:00:43.376Z",
   "motivo": null,
   "torneoClave": "challenger|Hersonissos 5",
   "importante": false
@@ -72249,7 +72263,7 @@
   "tier": "challenger_50",
   "torneo": "Hersonissos 5",
   "torneoId": "13315",
-  "ronda": "Round of 16",
+  "ronda": "Hersonissos 5 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "cubierto": false,
@@ -72272,11 +72286,11 @@
   "estado": "finalizado",
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T17:13:57.260073Z",
-   "age_seconds": 91,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-04T17:29:10.045949Z",
+   "age_seconds": 19893,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 19845,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -72291,35 +72305,35 @@
     [
      6,
      5,
-     4
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 19845,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-04T17:13:56.096510Z",
-   "sequence": 182,
+   "received_at": "2026-12-04T17:29:09.393346Z",
+   "sequence": 201,
    "server": 1,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 1,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-04T17:14:22.689379Z",
+   "timestamp": "2026-12-04T17:29:10.045942Z",
    "puntos": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null,
-  "visto": "2026-12-04T21:45:31.143Z",
+  "confirmado": true,
+  "ganador": 2,
+  "visto": "2026-12-04T23:00:43.274Z",
   "torneoClave": "challenger|Hersonissos 5",
   "importante": false,
   "motivo": null
