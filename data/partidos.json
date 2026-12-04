@@ -62492,7 +62492,7 @@
    "ranking": 611
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-04T11:30:52.042Z",
   "torneoClave": "challenger|Hersonissos 5",
@@ -62573,7 +62573,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T11:30:52.043Z",
+  "visto": "2026-12-04T12:15:29.391Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": "challenger_50",
   "importante": false,
@@ -62581,11 +62581,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T11:30:15.159348Z",
-   "age_seconds": 36,
+   "accepted_at": "2026-12-04T12:15:22.605477Z",
+   "age_seconds": 6,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 5,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -62593,34 +62593,34 @@
    },
    "games": [
     [
-     3
+     5
     ],
     [
-     2
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "40",
+    "15"
    ],
-   "received_at": "2026-12-04T11:30:14.142564Z",
-   "sequence": 47,
-   "server": 2,
+   "received_at": "2026-12-04T12:15:22.513819Z",
+   "sequence": 87,
+   "server": 1,
    "sets": [
     0,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-04T11:30:40.622723Z",
+   "timestamp": "2026-12-04T12:15:22.605475Z",
    "puntos": [
-    "0",
-    "0"
+    "40",
+    "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -62822,26 +62822,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-04T10:40:00Z",
+  "horario": "2026-12-04T11:35:00Z",
   "j1": {
+   "id": 1023,
+   "nombre": "Jiri Cizek",
+   "pais": "cze",
+   "ranking": 1050
+  },
+  "j2": {
    "id": 1887,
    "nombre": "Lorenzo Angelini",
    "pais": "ita",
-   "ranking": 525
-  },
-  "j2": {
-   "id": 1023,
-   "nombre": "J. Cizek",
-   "pais": "cze",
-   "ranking": null
+   "ranking": 537
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T09:30:46.086Z",
+  "visto": "2026-12-04T12:15:29.391Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "13315",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-04T12:15:01.189246Z",
+   "age_seconds": 27,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     5
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 6,
+   "origin": "observed",
+   "points": [
+    "40",
+    "30"
+   ],
+   "received_at": "2026-12-04T12:15:00.850322Z",
+   "sequence": 35,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-04T12:15:21.906000Z",
+   "puntos": [
+    "40",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "227732": {
   "id": 227732,
@@ -64247,7 +64294,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T11:30:52.043Z",
+  "visto": "2026-12-04T12:15:29.391Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": "challenger_50",
   "importante": false,
@@ -64255,11 +64302,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T11:30:18.950850Z",
-   "age_seconds": 32,
+   "accepted_at": "2026-12-04T12:15:08.305792Z",
+   "age_seconds": 20,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -64267,34 +64314,36 @@
    },
    "games": [
     [
+     1,
      0
     ],
     [
-     2
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "40",
+    "40"
    ],
-   "received_at": "2026-12-04T11:30:18.666040Z",
-   "sequence": 15,
-   "server": 2,
+   "received_at": "2026-12-04T12:15:07.812527Z",
+   "sequence": 50,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-04T11:30:44.812321Z",
+   "timestamp": "2026-12-04T12:15:16.732766Z",
    "puntos": [
-    "0",
-    "0"
+    "40",
+    "40"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -66472,7 +66521,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T11:30:52.043Z",
+  "visto": "2026-12-04T12:15:29.391Z",
   "torneoClave": "challenger|Angers",
   "tier": "wta_125",
   "importante": false,
@@ -66480,11 +66529,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T11:30:33.118381Z",
-   "age_seconds": 18,
+   "accepted_at": "2026-12-04T12:15:07.451498Z",
+   "age_seconds": 21,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 15,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -66492,34 +66541,36 @@
    },
    "games": [
     [
-     4
+     7,
+     1
     ],
     [
-     2
+     6,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "15",
+    "40",
     "40"
    ],
-   "received_at": "2026-12-04T11:30:32.375846Z",
-   "sequence": 34,
-   "server": 2,
+   "received_at": "2026-12-04T12:15:06.816611Z",
+   "sequence": 94,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-04T11:30:49.723687Z",
+   "timestamp": "2026-12-04T12:15:24.238745Z",
    "puntos": [
-    "15",
+    "40",
     "40"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -67136,26 +67187,75 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-04T10:35:00Z",
+  "horario": "2026-12-04T11:45:00Z",
   "j1": {
+   "id": 10217,
+   "nombre": "Hazem Naw",
+   "pais": "syr",
+   "ranking": 897
+  },
+  "j2": {
    "id": 13409,
    "nombre": "Filip Misolic",
    "pais": "aut",
-   "ranking": 545
-  },
-  "j2": {
-   "id": 10217,
-   "nombre": "H. Naw",
-   "pais": "syr",
-   "ranking": null
+   "ranking": 554
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T09:30:46.086Z",
+  "visto": "2026-12-04T12:15:29.391Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "13480",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-04T12:14:19.030717Z",
+   "age_seconds": 69,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 60,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-04T12:14:18.944673Z",
+   "sequence": 47,
+   "server": 2,
+   "sets": [
+    0,
+    1
+   ],
+   "sources_count": 1,
+   "stale": false,
+   "timestamp": "2026-12-04T12:15:25.907961Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228147": {
   "id": 228147,
@@ -67166,26 +67266,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-04T11:35:00Z",
+  "horario": "2026-12-04T12:05:00Z",
   "j1": {
-   "id": 574,
-   "nombre": "Ivan Ivanov",
-   "pais": "bul",
-   "ranking": 452
-  },
-  "j2": {
    "id": 442,
    "nombre": "Max Wiskandt",
    "pais": "ger",
-   "ranking": 396
+   "ranking": 392
+  },
+  "j2": {
+   "id": 574,
+   "nombre": "Ivan Ivanov",
+   "pais": "bul",
+   "ranking": 458
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T09:30:46.086Z",
+  "visto": "2026-12-04T12:15:29.391Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14905",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-04T12:15:18.275879Z",
+   "age_seconds": 10,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "40",
+    "0"
+   ],
+   "received_at": "2026-12-04T12:15:17.730886Z",
+   "sequence": 23,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-04T12:15:18.275872Z",
+   "puntos": [
+    "40",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228157": {
   "id": 228157,
@@ -67736,7 +67883,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T11:30:52.043Z",
+  "visto": "2026-12-04T12:15:29.391Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
   "importante": false,
@@ -67744,11 +67891,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T11:30:27.369168Z",
-   "age_seconds": 24,
+   "accepted_at": "2026-12-04T12:15:14.891604Z",
+   "age_seconds": 13,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -67757,22 +67904,22 @@
    "games": [
     [
      6,
-     0
+     5
     ],
     [
      2,
-     0
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "15",
+    "40"
    ],
-   "received_at": "2026-12-04T11:30:26.441127Z",
-   "sequence": 78,
+   "received_at": "2026-12-04T12:15:14.394938Z",
+   "sequence": 126,
    "server": 2,
    "sets": [
     1,
@@ -67780,10 +67927,10 @@
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-04T11:30:44.724563Z",
+   "timestamp": "2026-12-04T12:15:25.124469Z",
    "puntos": [
-    "0",
-    "0"
+    "15",
+    "40"
    ],
    "saca": 2
   },
@@ -67892,7 +68039,7 @@
    "ranking": 621
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-04T11:30:52.042Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
@@ -68846,7 +68993,7 @@
    "ranking": 502
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-04T11:30:52.043Z",
   "torneoClave": "challenger|Soma Bay",
@@ -69080,7 +69227,7 @@
    "ranking": 459
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-04T11:30:52.042Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
@@ -69161,7 +69308,7 @@
    "ranking": 598
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-04T11:30:52.042Z",
   "torneoClave": "challenger|Soma Bay",
@@ -69272,7 +69419,7 @@
    "ranking": 394
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-04T11:30:52.042Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
@@ -69337,26 +69484,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-04T11:35:00Z",
+  "horario": "2026-12-04T11:55:00Z",
   "j1": {
-   "id": 8021,
-   "nombre": "Gavin Young",
-   "pais": "usa",
-   "ranking": 535
-  },
-  "j2": {
    "id": 1031,
    "nombre": "Daniel Siniakov",
    "pais": "cze",
-   "ranking": 491
+   "ranking": 497
+  },
+  "j2": {
+   "id": 8021,
+   "nombre": "Gavin Young",
+   "pais": "usa",
+   "ranking": 536
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T09:30:46.086Z",
+  "visto": "2026-12-04T12:15:29.391Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14905",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-04T12:15:27.367376Z",
+   "age_seconds": 1,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "40",
+    "40"
+   ],
+   "received_at": "2026-12-04T12:15:27.121207Z",
+   "sequence": 39,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-04T12:15:27.367371Z",
+   "puntos": [
+    "40",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228576": {
   "id": 228576,
@@ -69389,7 +69583,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-04T11:30:52.043Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
@@ -69447,45 +69641,92 @@
  },
  "228577": {
   "id": 228577,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Chisinau 2 (Moldova)",
   "ronda": "Chisinau 2 - Semi-finals",
   "rondaCod": "SF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-04T11:30:00Z",
+  "horario": "2026-12-04T12:10:00Z",
   "j1": {
    "id": 1468,
-   "nombre": "Bianchi/ Sheehy",
+   "nombre": "Joshua Sheehy / Juan Jose Bianchi",
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
-    "usa"
+    "usa",
+    null
    ]
   },
   "j2": {
    "id": 1716,
-   "nombre": "Albot/ Yevseyev",
+   "nombre": "Denis Yevseyev / Radu Albot",
    "pais": null,
    "ranking": null,
    "paises": [
-    "mda",
-    "kaz"
+    "kaz",
+    "mda"
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T09:30:46.086Z",
+  "visto": "2026-12-04T12:15:29.391Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14902",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-04T12:15:10.990894Z",
+   "age_seconds": 17,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "15",
+    "0"
+   ],
+   "received_at": "2026-12-04T12:15:10.309221Z",
+   "sequence": 9,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-04T12:15:25.153800Z",
+   "puntos": [
+    "15",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228578": {
   "id": 228578,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Soma Bay",
   "ronda": "Soma Bay - Semi-finals",
   "rondaCod": "SF",
@@ -69495,17 +69736,17 @@
   "horario": "2026-12-04T12:05:00Z",
   "j1": {
    "id": 37723,
-   "nombre": "Hamza Reguig/ Ouakaa",
+   "nombre": "Ouakaa / Samir Hamza Reguig",
    "pais": null,
    "ranking": null,
    "paises": [
-    "alg",
-    "tun"
+    "tun",
+    "alg"
    ]
   },
   "j2": {
    "id": 47508,
-   "nombre": "Bar Biryukov/ Gulin",
+   "nombre": "Gulin / Petr Bar Biryukov",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -69514,12 +69755,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-04T09:30:46.086Z",
+  "visto": "2026-12-04T12:15:29.391Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "13481",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-04T12:15:20.466723Z",
+   "age_seconds": 8,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 7,
+   "origin": "observed",
+   "points": [
+    "15",
+    "30"
+   ],
+   "received_at": "2026-12-04T12:15:20.392924Z",
+   "sequence": 22,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-04T12:15:20.466722Z",
+   "puntos": [
+    "15",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228633": {
   "id": 228633,
@@ -70385,6 +70673,82 @@
   "visto": "2026-12-04T09:30:46.086Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
+  "importante": false
+ },
+ "228825": {
+  "id": 228825,
+  "tour": "challenger",
+  "tier": "challenger_50",
+  "torneo": "Hersonissos 5",
+  "torneoId": "13315",
+  "ronda": "Round of 16",
+  "rondaCod": "R16",
+  "superficie": "hard",
+  "cubierto": false,
+  "dobles": false,
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-04T12:05:00Z",
+  "j1": {
+   "id": 385,
+   "nombre": "Leo Raquillet",
+   "pais": "fra",
+   "ranking": 671
+  },
+  "j2": {
+   "id": 949,
+   "nombre": "Michael Geerts",
+   "pais": "bel",
+   "ranking": 472
+  },
+  "estado": "en_vivo",
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-04T12:14:20.280823Z",
+   "age_seconds": 68,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 6,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-04T12:14:19.600980Z",
+   "sequence": 18,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-04T12:14:29.799378Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null,
+  "visto": "2026-12-04T12:15:29.391Z",
+  "torneoClave": "challenger|Hersonissos 5",
   "importante": false
  },
  "null": {
