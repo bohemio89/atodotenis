@@ -69173,7 +69173,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-04T14:00:45.252Z",
   "torneoClave": "challenger|Soma Bay",
@@ -69444,7 +69444,7 @@
    "ranking": 307
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-04T14:00:45.252Z",
   "torneoClave": "challenger|Angers",
@@ -70194,7 +70194,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-04T14:00:45.252Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
@@ -70858,7 +70858,7 @@
    "pais": "bel",
    "ranking": 472
   },
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-04T14:00:29.097660Z",
@@ -70939,11 +70939,11 @@
   "estado": "en_vivo",
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T14:00:42.939302Z",
-   "age_seconds": 2,
+   "accepted_at": "2026-12-04T14:45:40.566249Z",
+   "age_seconds": 7,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "corroborated_age_seconds": 5,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -70951,38 +70951,40 @@
    },
    "games": [
     [
-     1
+     6,
+     0
     ],
     [
-     0
+     2,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
-    "30",
+    "40",
     "0"
    ],
-   "received_at": "2026-12-04T14:00:42.683030Z",
-   "sequence": 7,
+   "received_at": "2026-12-04T14:45:40.328221Z",
+   "sequence": 66,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-04T14:00:42.939295Z",
+   "timestamp": "2026-12-04T14:45:40.566242Z",
    "puntos": [
-    "30",
+    "40",
     "0"
    ],
    "saca": 1
   },
   "confirmado": false,
   "ganador": null,
-  "visto": "2026-12-04T14:00:45.252Z",
+  "visto": "2026-12-04T14:45:47.716Z",
   "torneoClave": "challenger|Hersonissos 5",
   "importante": false
  },
@@ -71012,7 +71014,7 @@
    "pais": "fra",
    "ranking": 647
   },
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-04T14:00:39.738387Z",
@@ -71059,6 +71061,82 @@
   "confirmado": false,
   "ganador": null,
   "visto": "2026-12-04T14:00:45.252Z",
+  "torneoClave": "challenger|Hersonissos 5",
+  "importante": false
+ },
+ "228834": {
+  "id": 228834,
+  "tour": "challenger",
+  "tier": "challenger_50",
+  "torneo": "Hersonissos 5",
+  "torneoId": "13315",
+  "ronda": "Round of 16",
+  "rondaCod": "R16",
+  "superficie": "hard",
+  "cubierto": false,
+  "dobles": false,
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-04T14:00:00Z",
+  "j1": {
+   "id": 96,
+   "nombre": "Alejo Sanchez Quilez",
+   "pais": "esp",
+   "ranking": 308
+  },
+  "j2": {
+   "id": 1180,
+   "nombre": "Pierluigi Basile",
+   "pais": "ita",
+   "ranking": 514
+  },
+  "estado": "en_vivo",
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-04T14:45:46.487741Z",
+   "age_seconds": 1,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "40",
+    "40"
+   ],
+   "received_at": "2026-12-04T14:45:45.851545Z",
+   "sequence": 73,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 4,
+   "stale": false,
+   "timestamp": "2026-12-04T14:45:46.487736Z",
+   "puntos": [
+    "40",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null,
+  "visto": "2026-12-04T14:45:47.716Z",
   "torneoClave": "challenger|Hersonissos 5",
   "importante": false
  },
