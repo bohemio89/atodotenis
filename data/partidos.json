@@ -72508,7 +72508,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T09:45:28.986Z",
+  "visto": "2026-12-05T10:30:35.022Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
   "importante": false,
@@ -72516,11 +72516,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-05T09:45:13.740856Z",
-   "age_seconds": 14,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-05T10:29:58.992523Z",
+   "age_seconds": 34,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 8,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -72528,34 +72528,36 @@
    },
    "games": [
     [
+     4,
      4
     ],
     [
-     3
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 8,
    "origin": "observed",
    "points": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-05T09:45:13.003987Z",
-   "sequence": 46,
-   "server": 1,
+   "received_at": "2026-12-05T10:29:58.400247Z",
+   "sequence": 97,
+   "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-05T09:45:23.686040Z",
+   "timestamp": "2026-12-05T10:30:08.272090Z",
    "puntos": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -72569,26 +72571,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-05T09:35:00Z",
+  "horario": "2026-12-05T09:45:00Z",
   "j1": {
-   "id": 13416,
-   "nombre": "R. Peniston",
-   "pais": "gbr",
-   "ranking": null
-  },
-  "j2": {
    "id": 922,
    "nombre": "Oleksii Krutykh",
    "pais": "ukr",
-   "ranking": 431
+   "ranking": 409
+  },
+  "j2": {
+   "id": 13416,
+   "nombre": "Ryan Peniston",
+   "pais": "gbr",
+   "ranking": 1226
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T09:45:28.986Z",
+  "visto": "2026-12-05T10:30:35.022Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "13315",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T10:30:03.982513Z",
+   "age_seconds": 29,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "40",
+    "AD"
+   ],
+   "received_at": "2026-12-05T10:30:03.817543Z",
+   "sequence": 57,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-05T10:30:30.985960Z",
+   "puntos": [
+    "40",
+    "AD"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228854": {
   "id": 228854,
@@ -72613,9 +72662,9 @@
    "ranking": 598
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-05T09:45:28.986Z",
+  "visto": "2026-12-05T10:30:35.125Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": "challenger_50",
   "importante": false,
@@ -72623,11 +72672,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-05T09:43:56.329161Z",
-   "age_seconds": 92,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "accepted_at": "2026-12-05T10:19:03.340979Z",
+   "age_seconds": 691,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -72636,38 +72685,38 @@
    "games": [
     [
      6,
-     0
+     6
     ],
     [
      4,
-     0
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 691,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-05T09:43:56.124403Z",
-   "sequence": 56,
-   "server": 1,
+   "received_at": "2026-12-05T10:19:02.512011Z",
+   "sequence": 104,
+   "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-05T09:45:21.517305Z",
+   "timestamp": "2026-12-05T10:19:03.340971Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "228855": {
   "id": 228855,
@@ -72708,26 +72757,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-05T10:00:00Z",
+  "horario": "2026-12-05T10:10:00Z",
   "j1": {
+   "id": 430,
+   "nombre": "Robin Catry",
+   "pais": "fra",
+   "ranking": 621
+  },
+  "j2": {
    "id": 10924,
    "nombre": "Lui Maxted",
    "pais": "gbr",
-   "ranking": 340
-  },
-  "j2": {
-   "id": 430,
-   "nombre": "R. Catry",
-   "pais": "fra",
-   "ranking": null
+   "ranking": 394
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T09:45:28.986Z",
+  "visto": "2026-12-05T10:30:35.022Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14905",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T10:29:49.507821Z",
+   "age_seconds": 43,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "40",
+    "0"
+   ],
+   "received_at": "2026-12-05T10:29:49.165887Z",
+   "sequence": 29,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-05T10:30:08.811769Z",
+   "puntos": [
+    "40",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228864": {
   "id": 228864,
@@ -73099,21 +73195,68 @@
    "id": 1068,
    "nombre": "Ioannis Xilas",
    "pais": "gre",
-   "ranking": 514
+   "ranking": 533
   },
   "j2": {
    "id": 7607,
    "nombre": "Mees Rottgering",
    "pais": "ned",
-   "ranking": 300
+   "ranking": 299
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T09:45:28.986Z",
+  "visto": "2026-12-05T10:30:35.022Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "13315",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T10:30:17.639250Z",
+   "age_seconds": 15,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "15",
+    "0"
+   ],
+   "received_at": "2026-12-05T10:30:17.087805Z",
+   "sequence": 41,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-05T10:30:27.558021Z",
+   "puntos": [
+    "15",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228916": {
   "id": 228916,
@@ -73127,23 +73270,72 @@
   "horario": "2026-12-05T09:45:00Z",
   "j1": {
    "id": 385,
-   "nombre": "L. Raquillet",
+   "nombre": "Leo Raquillet",
    "pais": "fra",
-   "ranking": null
+   "ranking": 671
   },
   "j2": {
    "id": 672,
    "nombre": "Sergey Fomin",
    "pais": "uzb",
-   "ranking": 380
+   "ranking": 401
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T09:45:28.986Z",
+  "visto": "2026-12-05T10:30:35.022Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "13315",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T10:30:00.118153Z",
+   "age_seconds": 32,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3,
+     0
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 6,
+   "origin": "observed",
+   "points": [
+    "0",
+    "30"
+   ],
+   "received_at": "2026-12-05T10:29:59.663650Z",
+   "sequence": 65,
+   "server": 2,
+   "sets": [
+    0,
+    1
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-05T10:30:11.227907Z",
+   "puntos": [
+    "0",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228917": {
   "id": 228917,
@@ -73156,24 +73348,73 @@
   "genero": "men",
   "horario": "2026-12-05T09:45:00Z",
   "j1": {
-   "id": 919,
-   "nombre": "Philip Henning",
-   "pais": "rsa",
-   "ranking": 236
-  },
-  "j2": {
    "id": 96,
    "nombre": "Alejo Sanchez Quilez",
    "pais": "esp",
-   "ranking": 321
+   "ranking": 308
+  },
+  "j2": {
+   "id": 919,
+   "nombre": "Philip Henning",
+   "pais": "rsa",
+   "ranking": 240
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T09:45:28.986Z",
+  "visto": "2026-12-05T10:30:35.022Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "13315",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T10:30:21.082141Z",
+   "age_seconds": 11,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 9,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     6,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-05T10:30:20.851957Z",
+   "sequence": 63,
+   "server": 2,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-05T10:30:29.483918Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228920": {
   "id": 228920,
