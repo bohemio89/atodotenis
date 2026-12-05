@@ -73322,7 +73322,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T16:00:36.845Z",
+  "visto": "2026-12-05T16:45:27.510Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -73330,11 +73330,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-05T16:00:05.663422Z",
-   "age_seconds": 31,
+   "accepted_at": "2026-12-05T16:44:17.873228Z",
+   "age_seconds": 68,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73342,34 +73342,36 @@
    },
    "games": [
     [
-     3
+     6,
+     2
     ],
     [
-     0
+     3,
+     1
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-05T16:00:05.151381Z",
-   "sequence": 29,
-   "server": 2,
+   "received_at": "2026-12-05T16:44:17.553173Z",
+   "sequence": 80,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-05T16:00:30.981633Z",
+   "timestamp": "2026-12-05T16:45:24.478232Z",
    "puntos": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -73462,26 +73464,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-05T16:00:00Z",
+  "horario": "2026-12-05T16:10:00Z",
   "j1": {
    "id": 174,
    "nombre": "Federico Agustin Gomez",
    "pais": "arg",
-   "ranking": 228
+   "ranking": 349
   },
   "j2": {
    "id": 426,
    "nombre": "Gonzalo Villanueva",
    "pais": "arg",
-   "ranking": 329
+   "ranking": 333
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T15:30:37.028Z",
+  "visto": "2026-12-05T16:45:27.510Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "8312",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T16:45:25.721051Z",
+   "age_seconds": 0,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "30",
+    "15"
+   ],
+   "received_at": "2026-12-05T16:45:25.316558Z",
+   "sequence": 51,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-05T16:45:25.721044Z",
+   "puntos": [
+    "30",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228981": {
   "id": 228981,
@@ -73640,33 +73689,80 @@
  },
  "228994": {
   "id": 228994,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Angers",
   "ronda": "Angers - Semi-finals",
   "rondaCod": "SF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-05T17:10:00Z",
+  "horario": "2026-12-05T16:15:00Z",
   "j1": {
-   "id": 1111,
-   "nombre": "Clara Burel",
-   "pais": "fra",
-   "ranking": 152
-  },
-  "j2": {
    "id": 147,
    "nombre": "Teodora Kostovic",
    "pais": "srb",
    "ranking": 150
   },
+  "j2": {
+   "id": 1111,
+   "nombre": "Clara Burel",
+   "pais": "fra",
+   "ranking": 152
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T15:30:37.028Z",
-  "torneoClave": "challenger_women|Angers",
+  "visto": "2026-12-05T16:45:27.510Z",
+  "torneoClave": "challenger|Angers",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "5089",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T16:44:56.916249Z",
+   "age_seconds": 29,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "15",
+    "0"
+   ],
+   "received_at": "2026-12-05T16:44:56.590099Z",
+   "sequence": 30,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-05T16:45:22.238885Z",
+   "puntos": [
+    "15",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228995": {
   "id": 228995,
@@ -73768,17 +73864,17 @@
  },
  "229011": {
   "id": 229011,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Bogota 4",
   "ronda": "Bogota 2 - Final",
   "rondaCod": "F",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-05T16:00:00Z",
+  "horario": "2026-12-05T16:10:00Z",
   "j1": {
    "id": 24687,
-   "nombre": "Barrientos/ Reyes-Varela",
+   "nombre": "Barrientos / Miguel Angel Reyes-Varela",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -73788,7 +73884,7 @@
   },
   "j2": {
    "id": 48298,
-   "nombre": "Ganesan/ Magadan",
+   "nombre": "Ganesan / Magadan",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -73797,12 +73893,61 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T15:30:37.029Z",
+  "visto": "2026-12-05T16:45:27.510Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
-  "importante": false
+  "importante": false,
+  "torneoId": "13511",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T16:45:13.259100Z",
+   "age_seconds": 13,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     6,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "0",
+    "30"
+   ],
+   "received_at": "2026-12-05T16:45:13.125389Z",
+   "sequence": 57,
+   "server": 2,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-05T16:45:25.715837Z",
+   "puntos": [
+    "0",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229030": {
   "id": 229030,
@@ -74213,7 +74358,7 @@
    "pais": "gbr",
    "ranking": 1226
   },
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-05T16:00:26.345370Z",
