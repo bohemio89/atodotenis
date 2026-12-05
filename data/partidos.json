@@ -29071,106 +29071,6 @@
   "confirmado": true,
   "ganador": 2
  },
- "225311": {
-  "id": 225311,
-  "tour": "atp",
-  "tier": "davis_cup",
-  "torneo": "Davis Cup Double Matches",
-  "torneoId": "2725",
-  "ronda": null,
-  "rondaCod": null,
-  "superficie": "hard",
-  "cubierto": true,
-  "dobles": true,
-  "clasificacion": false,
-  "genero": "men",
-  "horario": "2026-11-25T20:45:00Z",
-  "j1": {
-   "id": 34196,
-   "nombre": "Berrettini / Vavassori",
-   "pais": "ita",
-   "ranking": null,
-   "paises": [
-    "ita",
-    "ita"
-   ]
-  },
-  "j2": {
-   "id": 34369,
-   "nombre": "Kwon / Yun Seong Chung",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "kor",
-    "kor"
-   ]
-  },
-  "estado": "finalizado",
-  "resultado": null,
-  "score": {
-   "accepted_at": "2026-11-25T22:41:42.524443Z",
-   "age_seconds": 225,
-   "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
-   "deciding_match_tiebreak_next": false,
-   "deciding_set": {
-    "basis": "inferred",
-    "rule": "match_tiebreak"
-   },
-   "games": [
-    [
-     7,
-     7
-    ],
-    [
-     6,
-     6
-    ]
-   ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 225,
-   "origin": "observed",
-   "points": [
-    "0",
-    "0"
-   ],
-   "received_at": "2026-11-25T22:41:36.620303Z",
-   "sequence": 168,
-   "server": 1,
-   "sets": [
-    2,
-    0
-   ],
-   "sources_count": 0,
-   "stale": false,
-   "tiebreaks": [
-    {
-     "p1": 7,
-     "p2": 2
-    },
-    {
-     "p1": 13,
-     "p2": 11
-    }
-   ],
-   "tiebreaks_source": [
-    "summary",
-    "summary"
-   ],
-   "timestamp": "2026-11-25T22:41:42.524436Z",
-   "puntos": [
-    "0",
-    "0"
-   ],
-   "saca": 1
-  },
-  "confirmado": true,
-  "ganador": 1,
-  "visto": "2026-11-25T22:45:27.924Z",
-  "torneoClave": "atp|Davis Cup Double Matches",
-  "importante": false
- },
  "225313": {
   "id": 225313,
   "tour": "atp",
@@ -73606,9 +73506,9 @@
    "ranking": 224
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-05T20:15:31.994Z",
+  "visto": "2026-12-05T21:00:38.229Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -73616,11 +73516,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-05T20:14:37.838307Z",
-   "age_seconds": 53,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "accepted_at": "2026-12-05T20:46:24.531861Z",
+   "age_seconds": 853,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73630,39 +73530,52 @@
     [
      7,
      2,
-     2
+     7
     ],
     [
      5,
      6,
-     4
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 853,
    "origin": "observed",
    "points": [
     "0",
-    "15"
+    "0"
    ],
-   "received_at": "2026-12-05T20:14:37.670324Z",
-   "sequence": 163,
-   "server": 1,
+   "received_at": "2026-12-05T20:46:10.305752Z",
+   "sequence": 202,
+   "server": 2,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-05T20:15:21.181194Z",
+   "tiebreaks": [
+    null,
+    null,
+    {
+     "p1": 7,
+     "p2": 3
+    }
+   ],
+   "tiebreaks_source": [
+    null,
+    null,
+    "summary"
+   ],
+   "timestamp": "2026-12-05T20:46:24.531860Z",
    "puntos": [
     "0",
-    "15"
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "228982": {
   "id": 228982,
@@ -73784,7 +73697,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T20:15:31.994Z",
+  "visto": "2026-12-05T21:00:38.035Z",
   "torneoClave": "challenger|Quito",
   "tier": "wta_125",
   "importante": false,
@@ -73792,11 +73705,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-05T20:14:07.114359Z",
-   "age_seconds": 84,
+   "accepted_at": "2026-12-05T21:00:19.423240Z",
+   "age_seconds": 18,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 14,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -73804,32 +73717,34 @@
    },
    "games": [
     [
-     3
+     6,
+     2
     ],
     [
-     2
+     4,
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "15",
+    "40"
    ],
-   "received_at": "2026-12-05T20:14:06.766659Z",
-   "sequence": 32,
+   "received_at": "2026-12-05T21:00:19.022767Z",
+   "sequence": 98,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-05T20:15:29.334549Z",
+   "timestamp": "2026-12-05T21:00:37.072880Z",
    "puntos": [
-    "0",
-    "0"
+    "15",
+    "40"
    ],
    "saca": 2
   },
@@ -73972,7 +73887,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T20:15:31.994Z",
+  "visto": "2026-12-05T21:00:38.035Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -73981,10 +73896,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-05T18:29:58.372049Z",
-   "age_seconds": 6333,
+   "age_seconds": 9039,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 1727,
+   "corroborated_age_seconds": 1587,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73999,7 +73914,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
     "0",
@@ -74014,7 +73929,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-05T20:15:23.970376Z",
+   "timestamp": "2026-12-05T21:00:35.080744Z",
    "puntos": [
     "0",
     "0"
