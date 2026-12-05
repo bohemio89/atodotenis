@@ -72497,7 +72497,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T13:00:39.331Z",
+  "visto": "2026-12-05T13:41:21.974Z",
   "torneoClave": "challenger|Angers",
   "tier": "wta_125",
   "importante": false,
@@ -72505,11 +72505,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-05T13:00:10.556028Z",
-   "age_seconds": 28,
+   "accepted_at": "2026-12-05T13:40:32.818458Z",
+   "age_seconds": 47,
    "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -72517,10 +72517,12 @@
    },
    "games": [
     [
+     2,
      1
     ],
     [
-     2
+     6,
+     3
     ]
    ],
    "is_tiebreak": false,
@@ -72530,21 +72532,21 @@
     "0",
     "0"
    ],
-   "received_at": "2026-12-05T13:00:10.145205Z",
-   "sequence": 19,
-   "server": 1,
+   "received_at": "2026-12-05T13:40:32.691556Z",
+   "sequence": 75,
+   "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 2,
+   "sources_count": 1,
    "stale": false,
-   "timestamp": "2026-12-05T13:00:33.038464Z",
+   "timestamp": "2026-12-05T13:41:14.239116Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -72572,7 +72574,7 @@
    "ranking": 459
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-05T13:00:39.331Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
@@ -73048,7 +73050,7 @@
    "ranking": 536
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-05T13:00:39.331Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
@@ -73173,7 +73175,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-05T13:00:39.331Z",
   "torneoClave": "challenger|Soma Bay",
@@ -73231,27 +73233,17 @@
  },
  "228883": {
   "id": 228883,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Trnava (Slovakia)",
   "ronda": "Trnava - Final",
   "rondaCod": "F",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-05T13:00:00Z",
+  "horario": "2026-12-05T13:45:00Z",
   "j1": {
-   "id": 23409,
-   "nombre": "Karol/ Vrbensky",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "svk",
-    "cze"
-   ]
-  },
-  "j2": {
    "id": 3322,
-   "nombre": "Recek/ Siniakov",
+   "nombre": "Daniel Siniakov / Dominik Recek",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -73259,13 +73251,70 @@
     "cze"
    ]
   },
+  "j2": {
+   "id": 23409,
+   "nombre": "Karol / Vrbensky",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "svk",
+    "cze"
+   ]
+  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T09:45:28.986Z",
+  "visto": "2026-12-05T13:41:21.974Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14903",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T13:41:15.440386Z",
+   "age_seconds": 4,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-05T13:41:15.152004Z",
+   "sequence": 6,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-05T13:41:15.440384Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228898": {
   "id": 228898,
@@ -73472,7 +73521,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-05T13:00:39.331Z",
   "torneoClave": "challenger|Hersonissos 5",
@@ -73948,7 +73997,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-05T13:00:39.331Z",
   "torneoClave": "challenger|Hersonissos 5",
