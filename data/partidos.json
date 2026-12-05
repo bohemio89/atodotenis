@@ -73608,7 +73608,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T19:45:26.994Z",
+  "visto": "2026-12-05T20:15:31.994Z",
   "torneoClave": "challenger|Bogota 4",
   "tier": "challenger_75",
   "importante": false,
@@ -73616,11 +73616,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-05T19:45:24.302097Z",
-   "age_seconds": 0,
+   "accepted_at": "2026-12-05T20:14:37.838307Z",
+   "age_seconds": 53,
    "changing_sources_count": 2,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73629,35 +73629,37 @@
    "games": [
     [
      7,
+     2,
      2
     ],
     [
      5,
-     5
+     6,
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
     "0",
-    "40"
+    "15"
    ],
-   "received_at": "2026-12-05T19:45:23.968254Z",
-   "sequence": 130,
-   "server": 2,
+   "received_at": "2026-12-05T20:14:37.670324Z",
+   "sequence": 163,
+   "server": 1,
    "sets": [
     1,
-    0
+    1
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-05T19:45:24.302091Z",
+   "timestamp": "2026-12-05T20:15:21.181194Z",
    "puntos": [
     "0",
-    "40"
+    "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -73751,17 +73753,17 @@
  },
  "228989": {
   "id": 228989,
-  "tour": "challenger_women_doubles",
+  "tour": "challenger",
   "torneo": "Quito",
   "ronda": "Quito - Final",
   "rondaCod": "F",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-05T18:30:00Z",
+  "horario": "2026-12-05T19:55:00Z",
   "j1": {
    "id": 9308,
-   "nombre": "Kulambayeva/ Strakhova",
+   "nombre": "Kulambayeva / Strakhova",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -73771,7 +73773,7 @@
   },
   "j2": {
    "id": 48254,
-   "nombre": "Pigossi/ Semenistaja",
+   "nombre": "Pigossi / Semenistaja",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -73780,12 +73782,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T15:30:37.029Z",
-  "torneoClave": "challenger_women|Quito",
+  "visto": "2026-12-05T20:15:31.994Z",
+  "torneoClave": "challenger|Quito",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "13556",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T20:14:07.114359Z",
+   "age_seconds": 84,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-05T20:14:06.766659Z",
+   "sequence": 32,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-05T20:15:29.334549Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228994": {
   "id": 228994,
@@ -73923,7 +73972,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T19:45:26.994Z",
+  "visto": "2026-12-05T20:15:31.994Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -73932,10 +73981,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-05T18:29:58.372049Z",
-   "age_seconds": 4526,
+   "age_seconds": 6333,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 1042,
+   "corroborated_age_seconds": 1727,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73950,7 +73999,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 7,
    "origin": "observed",
    "points": [
     "0",
@@ -73965,7 +74014,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-05T19:45:22.352831Z",
+   "timestamp": "2026-12-05T20:15:23.970376Z",
    "puntos": [
     "0",
     "0"
@@ -74006,7 +74055,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-05T19:45:26.994Z",
   "torneoClave": "challenger|Temuco",
