@@ -4542,95 +4542,6 @@
   "confirmado": false,
   "ganador": null
  },
- "223540": {
-  "id": 223540,
-  "tour": "challenger_doubles",
-  "torneo": "Hersonissos 4, Greece, Doubles",
-  "ronda": "Round of 16",
-  "rondaCod": "R16",
-  "superficie": "hard",
-  "clasificacion": false,
-  "genero": "men",
-  "horario": "2026-11-25T13:45:00Z",
-  "j1": {
-   "id": 34573,
-   "nombre": "Cadenasso / Vasami",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "ita",
-    "ita"
-   ]
-  },
-  "j2": {
-   "id": 46886,
-   "nombre": "Efstathiou / Xilas",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "cyp",
-    "gre"
-   ]
-  },
-  "dobles": true,
-  "estado": "finalizado",
-  "motivo": null,
-  "visto": "2026-11-25T16:30:41.365Z",
-  "torneoClave": "challenger|Hersonissos 4, Greece, Doubles",
-  "tier": "challenger_50",
-  "importante": false,
-  "torneoId": "12909",
-  "cubierto": false,
-  "resultado": null,
-  "score": {
-   "accepted_at": "2026-11-25T15:00:37.284187Z",
-   "age_seconds": 11,
-   "changing_sources_count": 2,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
-   "deciding_match_tiebreak_next": true,
-   "deciding_set": {
-    "basis": "confirmed",
-    "rule": "match_tiebreak"
-   },
-   "games": [
-    [
-     3,
-     6,
-     1
-    ],
-    [
-     6,
-     2,
-     2
-    ]
-   ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 11,
-   "origin": "observed",
-   "points": [
-    "1",
-    "2"
-   ],
-   "received_at": "2026-11-25T15:00:35.543996Z",
-   "sequence": 100,
-   "server": 1,
-   "sets": [
-    1,
-    1
-   ],
-   "sources_count": 2,
-   "stale": false,
-   "timestamp": "2026-11-25T15:00:37.284182Z",
-   "puntos": [
-    "1",
-    "2"
-   ],
-   "saca": 1
-  },
-  "confirmado": false,
-  "ganador": null
- },
  "223544": {
   "id": 223544,
   "tour": "challenger",
@@ -17603,93 +17514,6 @@
     "0"
    ],
    "saca": 1
-  },
-  "confirmado": false,
-  "ganador": null
- },
- "224195": {
-  "id": 224195,
-  "tour": "challenger_doubles",
-  "torneo": "Florianopolis, Brazil, Doubles",
-  "ronda": "Round of 16",
-  "rondaCod": "R16",
-  "superficie": "clay",
-  "clasificacion": false,
-  "genero": "men",
-  "horario": "2026-11-25T13:45:00Z",
-  "j1": {
-   "id": 8948,
-   "nombre": "Bruno Oliveira / Natan Rodrigues",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "bra",
-    "bra"
-   ]
-  },
-  "j2": {
-   "id": 46985,
-   "nombre": "Barrientos / Ribeiro",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "col",
-    "bra"
-   ]
-  },
-  "dobles": true,
-  "estado": "finalizado",
-  "motivo": null,
-  "visto": "2026-11-25T16:30:41.364Z",
-  "torneoClave": "challenger|Florianopolis, Brazil, Doubles",
-  "tier": "challenger_75",
-  "importante": false,
-  "torneoId": "5090",
-  "cubierto": false,
-  "resultado": null,
-  "score": {
-   "accepted_at": "2026-11-25T15:00:30.905070Z",
-   "age_seconds": 17,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 2,
-   "deciding_match_tiebreak_next": false,
-   "deciding_set": {
-    "basis": "inferred",
-    "rule": "match_tiebreak"
-   },
-   "games": [
-    [
-     3,
-     2
-    ],
-    [
-     6,
-     5
-    ]
-   ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 1,
-   "origin": "observed",
-   "points": [
-    "0",
-    "30"
-   ],
-   "received_at": "2026-11-25T15:00:29.793225Z",
-   "sequence": 92,
-   "server": 2,
-   "sets": [
-    0,
-    1
-   ],
-   "sources_count": 3,
-   "stale": false,
-   "timestamp": "2026-11-25T15:00:47.336230Z",
-   "puntos": [
-    "0",
-    "30"
-   ],
-   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -72495,7 +72319,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-05T13:41:21.974Z",
   "torneoClave": "challenger|Angers",
@@ -73108,17 +72932,27 @@
  },
  "228881": {
   "id": 228881,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Chisinau 2 (Moldova)",
   "ronda": "Chisinau 2 - Final",
   "rondaCod": "F",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-05T12:00:00Z",
+  "horario": "2026-12-05T13:45:00Z",
   "j1": {
+   "id": 1468,
+   "nombre": "Joshua Sheehy / Juan Jose Bianchi",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "usa",
+    null
+   ]
+  },
+  "j2": {
    "id": 8752,
-   "nombre": "De Jonge/ Opitz",
+   "nombre": "Daniel De Jonge / Jannik Opitz",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -73126,23 +72960,60 @@
     "ger"
    ]
   },
-  "j2": {
-   "id": 1468,
-   "nombre": "Bianchi/ Sheehy",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    null,
-    "usa"
-   ]
-  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T09:45:28.986Z",
+  "visto": "2026-12-05T14:15:27.855Z",
   "torneoClave": "challenger|Chisinau 2 (Moldova)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14902",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T14:14:56.718076Z",
+   "age_seconds": 31,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     5
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "40",
+    "30"
+   ],
+   "received_at": "2026-12-05T14:14:56.530845Z",
+   "sequence": 48,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-05T14:15:27.795100Z",
+   "puntos": [
+    "40",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "228882": {
   "id": 228882,
@@ -73240,7 +73111,7 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-05T13:45:00Z",
+  "horario": "2026-12-05T13:40:00Z",
   "j1": {
    "id": 3322,
    "nombre": "Daniel Siniakov / Dominik Recek",
@@ -73264,7 +73135,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T13:41:21.974Z",
+  "visto": "2026-12-05T14:15:27.855Z",
   "torneoClave": "challenger|Trnava (Slovakia)",
   "tier": "challenger_50",
   "importante": false,
@@ -73272,11 +73143,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-05T13:41:15.440386Z",
-   "age_seconds": 4,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-05T14:15:14.299951Z",
+   "age_seconds": 13,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 5,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -73284,32 +73155,34 @@
    },
    "games": [
     [
+     4,
      0
     ],
     [
+     6,
      1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "30",
+    "15"
    ],
-   "received_at": "2026-12-05T13:41:15.152004Z",
-   "sequence": 6,
+   "received_at": "2026-12-05T14:15:13.175661Z",
+   "sequence": 61,
    "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-05T13:41:15.440384Z",
+   "timestamp": "2026-12-05T14:15:14.299949Z",
    "puntos": [
-    "0",
-    "0"
+    "30",
+    "15"
    ],
    "saca": 1
   },
@@ -74559,6 +74432,82 @@
   "visto": "2026-12-05T09:45:28.986Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": null,
+  "importante": false
+ },
+ "229067": {
+  "id": 229067,
+  "tour": "challenger",
+  "tier": "challenger_50",
+  "torneo": "Hersonissos 5",
+  "torneoId": "13315",
+  "ronda": "Semifinals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "cubierto": false,
+  "dobles": false,
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-05T13:50:00Z",
+  "j1": {
+   "id": 672,
+   "nombre": "Sergey Fomin",
+   "pais": "uzb",
+   "ranking": 401
+  },
+  "j2": {
+   "id": 7607,
+   "nombre": "Mees Rottgering",
+   "pais": "ned",
+   "ranking": 299
+  },
+  "estado": "en_vivo",
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-05T14:14:53.108075Z",
+   "age_seconds": 34,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "30",
+    "40"
+   ],
+   "received_at": "2026-12-05T14:14:52.967870Z",
+   "sequence": 37,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-05T14:15:14.321206Z",
+   "puntos": [
+    "30",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null,
+  "visto": "2026-12-05T14:15:27.856Z",
+  "torneoClave": "challenger|Hersonissos 5",
   "importante": false
  },
  "null": {
