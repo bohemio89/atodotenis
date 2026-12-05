@@ -69735,7 +69735,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-04T21:45:31.143Z",
+  "visto": "2026-12-05T08:30:40.489Z",
   "torneoClave": "challenger|Soma Bay",
   "tier": "challenger_50",
   "importante": false,
@@ -69743,11 +69743,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-04T11:29:03.662661Z",
-   "age_seconds": 108,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 11,
+   "accepted_at": "2026-12-04T11:35:46.933634Z",
+   "age_seconds": 75293,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -69762,34 +69762,47 @@
     [
      7,
      1,
-     6
+     7
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 11,
+   "observed_age_seconds": 75168,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-04T11:29:02.959031Z",
-   "sequence": 190,
-   "server": 1,
+   "received_at": "2026-12-04T11:35:46.446676Z",
+   "sequence": 191,
+   "server": 2,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 1,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-04T11:29:12.371553Z",
-   "puntos": [
-    "30",
-    "40"
+   "tiebreaks": [
+    {
+     "p1": 3,
+     "p2": 7
+    },
+    null,
+    null
    ],
-   "saca": 1
+   "tiebreaks_source": [
+    "summary",
+    null,
+    null
+   ],
+   "timestamp": "2026-12-04T11:37:51.582144Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "228573": {
   "id": 228573,
