@@ -73113,7 +73113,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-05T21:30:38.917Z",
+  "visto": "2026-12-05T23:15:36.187Z",
   "torneoClave": "challenger|Hersonissos 5",
   "tier": "challenger_50",
   "importante": false,
@@ -73121,11 +73121,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-05T12:30:03.762911Z",
-   "age_seconds": 31,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "accepted_at": "2026-12-05T12:47:25.384240Z",
+   "age_seconds": 37690,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73135,39 +73135,52 @@
     [
      6,
      4,
-     5
+     6
     ],
     [
      3,
      6,
-     5
+     7
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 37690,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-05T12:30:03.665392Z",
-   "sequence": 206,
+   "received_at": "2026-12-05T12:47:25.033820Z",
+   "sequence": 228,
    "server": 2,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-05T12:30:26.098363Z",
+   "tiebreaks": [
+    null,
+    null,
+    {
+     "p1": 5,
+     "p2": 7
+    }
+   ],
+   "tiebreaks_source": [
+    null,
+    null,
+    "summary"
+   ],
+   "timestamp": "2026-12-05T12:47:25.384238Z",
    "puntos": [
     "0",
     "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "228920": {
   "id": 228920,
@@ -73962,7 +73975,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T22:45:28.893Z",
+  "visto": "2026-12-05T23:15:35.864Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -73970,11 +73983,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-05T18:29:58.372049Z",
-   "age_seconds": 15326,
+   "accepted_at": "2026-12-05T23:02:04.324161Z",
+   "age_seconds": 809,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 1673,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73982,21 +73995,21 @@
    },
    "games": [
     [
-     3
+     4
     ],
     [
-     2
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
     "0",
-    "0"
+    "40"
    ],
-   "received_at": "2026-12-05T18:29:58.176857Z",
-   "sequence": 35,
+   "received_at": "2026-12-05T23:02:04.214412Z",
+   "sequence": 53,
    "server": 2,
    "sets": [
     0,
@@ -74004,10 +74017,10 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-05T22:45:19.990635Z",
+   "timestamp": "2026-12-05T23:13:09.077408Z",
    "puntos": [
     "0",
-    "0"
+    "40"
    ],
    "saca": 2
   },
@@ -74016,7 +74029,7 @@
  },
  "228998": {
   "id": 228998,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Temuco",
   "ronda": "Temuco - Final",
   "rondaCod": "F",
@@ -74045,9 +74058,9 @@
    ]
   },
   "dobles": true,
-  "estado": "por_confirmar",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T21:30:38.917Z",
+  "visto": "2026-12-05T23:15:35.865Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -74056,10 +74069,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-05T18:38:08.675165Z",
-   "age_seconds": 4036,
+   "age_seconds": 16645,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 3440,
+   "corroborated_age_seconds": 9618,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -74074,7 +74087,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1049,
+   "observed_age_seconds": 1390,
    "origin": "observed",
    "points": [
     "0",
@@ -74089,7 +74102,7 @@
    ],
    "sources_count": 0,
    "stale": true,
-   "timestamp": "2026-12-05T19:27:55.925374Z",
+   "timestamp": "2026-12-05T22:52:23.592641Z",
    "puntos": [
     "0",
     "0"
