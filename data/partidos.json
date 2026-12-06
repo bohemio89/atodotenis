@@ -31500,92 +31500,6 @@
   "tier": "wta_125",
   "importante": false
  },
- "225511": {
-  "id": 225511,
-  "tour": "challenger",
-  "tier": null,
-  "torneo": "Playford, Australia, Doubles",
-  "torneoId": null,
-  "ronda": "Quarterfinals",
-  "rondaCod": "QF",
-  "superficie": null,
-  "cubierto": false,
-  "dobles": true,
-  "clasificacion": false,
-  "genero": "men",
-  "horario": "2026-11-26T02:10:00Z",
-  "j1": {
-   "id": 35313,
-   "nombre": "Jake Delaney / Jesse Delaney",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "aus",
-    "aus"
-   ]
-  },
-  "j2": {
-   "id": 47484,
-   "nombre": "Falck / Suarez",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "nzl",
-    null
-   ]
-  },
-  "estado": "por_confirmar",
-  "resultado": null,
-  "score": {
-   "accepted_at": "2026-11-26T03:14:44.756049Z",
-   "age_seconds": 40,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 8,
-   "deciding_match_tiebreak_next": false,
-   "deciding_set": {
-    "basis": "inferred",
-    "rule": "match_tiebreak"
-   },
-   "games": [
-    [
-     2,
-     4
-    ],
-    [
-     6,
-     5
-    ]
-   ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 8,
-   "origin": "observed",
-   "points": [
-    "15",
-    "40"
-   ],
-   "received_at": "2026-11-26T03:14:44.457823Z",
-   "sequence": 80,
-   "server": 2,
-   "sets": [
-    0,
-    1
-   ],
-   "sources_count": 3,
-   "stale": false,
-   "timestamp": "2026-11-26T03:15:09.772214Z",
-   "puntos": [
-    "15",
-    "40"
-   ],
-   "saca": 2
-  },
-  "confirmado": false,
-  "ganador": null,
-  "visto": "2026-11-26T03:15:26.326Z",
-  "torneoClave": "challenger|Playford, Australia, Doubles",
-  "importante": false
- },
  "225515": {
   "id": 225515,
   "tour": "challenger",
@@ -73953,8 +73867,8 @@
  "228996": {
   "id": 228996,
   "tour": "challenger",
-  "torneo": "Temuco, Chile",
-  "ronda": "Semifinals",
+  "torneo": "Temuco",
+  "ronda": "Temuco - Semi-finals",
   "rondaCod": "SF",
   "superficie": "hard",
   "clasificacion": false,
@@ -73973,21 +73887,21 @@
    "ranking": 364
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-06T01:45:31.218Z",
-  "torneoClave": "challenger|Temuco, Chile",
+  "visto": "2026-12-06T02:30:31.927Z",
+  "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
   "torneoId": "8312",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-06T01:45:24.373891Z",
-   "age_seconds": 6,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "accepted_at": "2026-12-06T02:13:17.707123Z",
+   "age_seconds": 1034,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73996,38 +73910,49 @@
    "games": [
     [
      6,
-     1
+     4
     ],
     [
      7,
-     4
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 1034,
    "origin": "observed",
    "points": [
-    "30",
-    "30"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-06T01:45:24.167230Z",
-   "sequence": 114,
-   "server": 1,
+   "received_at": "2026-12-06T02:13:17.531395Z",
+   "sequence": 146,
+   "server": 2,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-06T01:45:24.373890Z",
-   "puntos": [
-    "30",
-    "30"
+   "tiebreaks": [
+    {
+     "p1": 3,
+     "p2": 7
+    },
+    null
    ],
-   "saca": 1
+   "tiebreaks_source": [
+    "summary",
+    null
+   ],
+   "timestamp": "2026-12-06T02:13:17.707112Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "228998": {
   "id": 228998,
@@ -74060,9 +73985,9 @@
    ]
   },
   "dobles": true,
-  "estado": "por_confirmar",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-05T23:15:35.865Z",
+  "visto": "2026-12-06T02:30:31.786Z",
   "torneoClave": "challenger|Temuco",
   "tier": "challenger_75",
   "importante": false,
@@ -74071,10 +73996,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-05T18:38:08.675165Z",
-   "age_seconds": 16645,
+   "age_seconds": 28343,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 9618,
+   "corroborated_age_seconds": 21316,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -74089,7 +74014,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1390,
+   "observed_age_seconds": 905,
    "origin": "observed",
    "points": [
     "0",
@@ -74104,7 +74029,7 @@
    ],
    "sources_count": 0,
    "stale": true,
-   "timestamp": "2026-12-05T22:52:23.592641Z",
+   "timestamp": "2026-12-06T02:15:25.825170Z",
    "puntos": [
     "0",
     "0"
