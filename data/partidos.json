@@ -73871,7 +73871,7 @@
    "ranking": null,
    "paises": [
     null,
-    null
+    "ind"
    ]
   },
   "dobles": true,
@@ -75339,26 +75339,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-07T06:00:00Z",
+  "horario": "2026-12-07T06:15:00Z",
   "j1": {
-   "id": 10956,
-   "nombre": "Ognjen Milić",
-   "pais": "srb",
-   "ranking": 371
-  },
-  "j2": {
    "id": 956,
    "nombre": "Robert Strombachs",
    "pais": "lat",
-   "ranking": 355
+   "ranking": 351
+  },
+  "j2": {
+   "id": 10956,
+   "nombre": "Ognjen Milić",
+   "pais": "srb",
+   "ranking": 377
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-07T03:30:35.751Z",
+  "visto": "2026-12-07T06:45:39.304Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7778",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-07T06:42:43.312935Z",
+   "age_seconds": 175,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 7,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-07T06:42:43.165736Z",
+   "sequence": 37,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 1,
+   "stale": true,
+   "timestamp": "2026-12-07T06:43:53.416118Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229104": {
   "id": 229104,
@@ -75429,26 +75476,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-07T06:00:00Z",
+  "horario": "2026-12-07T06:30:00Z",
   "j1": {
-   "id": 946,
-   "nombre": "Karan Singh",
-   "pais": "ind",
-   "ranking": 363
-  },
-  "j2": {
    "id": 673,
    "nombre": "Moerani Bouzige",
    "pais": "aus",
-   "ranking": 461
+   "ranking": 433
+  },
+  "j2": {
+   "id": 946,
+   "nombre": "Karan Singh",
+   "pais": "ind",
+   "ranking": 375
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-07T03:30:35.751Z",
+  "visto": "2026-12-07T06:45:39.304Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7778",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-07T06:45:25.716097Z",
+   "age_seconds": 13,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "15",
+    "40"
+   ],
+   "received_at": "2026-12-07T06:45:25.572290Z",
+   "sequence": 28,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-07T06:45:35.923754Z",
+   "puntos": [
+    "15",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229125": {
   "id": 229125,
@@ -83647,7 +83741,7 @@
    "ranking": 618
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-07T06:00:39.648Z",
   "tier": "challenger_50",
@@ -83725,7 +83819,7 @@
    "ranking": 1726
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-07T06:00:39.648Z",
   "tier": "challenger_50",
