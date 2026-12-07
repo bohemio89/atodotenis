@@ -75159,26 +75159,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-07T07:30:00Z",
+  "horario": "2026-12-07T08:20:00Z",
   "j1": {
-   "id": 2191,
-   "nombre": "Thijs Boogaard",
-   "pais": "ned",
-   "ranking": 453
-  },
-  "j2": {
    "id": 474,
    "nombre": "Maximus Jones",
    "pais": "tha",
-   "ranking": 474
+   "ranking": 478
+  },
+  "j2": {
+   "id": 2191,
+   "nombre": "Thijs Boogaard",
+   "pais": "ned",
+   "ranking": 461
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-07T03:30:35.751Z",
+  "visto": "2026-12-07T08:45:28.263Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7778",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-07T08:45:03.709397Z",
+   "age_seconds": 24,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 7,
+   "origin": "observed",
+   "points": [
+    "15",
+    "40"
+   ],
+   "received_at": "2026-12-07T08:45:03.209202Z",
+   "sequence": 38,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-07T08:45:15.480047Z",
+   "puntos": [
+    "15",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229098": {
   "id": 229098,
@@ -75325,7 +75372,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-07T08:00:48.184Z",
+  "visto": "2026-12-07T08:45:28.263Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -75333,11 +75380,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-07T08:00:36.034597Z",
-   "age_seconds": 12,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-07T08:44:31.689294Z",
+   "age_seconds": 56,
+   "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 54,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -75346,33 +75393,35 @@
    "games": [
     [
      1,
-     4
+     7,
+     0
     ],
     [
      6,
-     3
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 22,
    "origin": "observed",
    "points": [
-    "0",
-    "15"
+    "30",
+    "0"
    ],
-   "received_at": "2026-12-07T08:00:35.830660Z",
-   "sequence": 107,
+   "received_at": "2026-12-07T08:44:31.267602Z",
+   "sequence": 159,
    "server": 2,
    "sets": [
-    0,
+    1,
     1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-07T08:00:46.188387Z",
+   "timestamp": "2026-12-07T08:45:05.877480Z",
    "puntos": [
-    "0",
-    "15"
+    "30",
+    "0"
    ],
    "saca": 2
   },
@@ -75402,7 +75451,7 @@
    "ranking": 377
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-07T08:00:48.184Z",
   "torneoClave": "challenger|Nonthaburi 3",
@@ -75541,7 +75590,7 @@
    "ranking": 375
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-07T08:00:48.184Z",
   "torneoClave": "challenger|Nonthaburi 3",
