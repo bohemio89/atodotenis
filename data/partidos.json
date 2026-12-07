@@ -82571,9 +82571,9 @@
    "ranking": null
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-07T00:00:58.955Z",
+  "visto": "2026-12-07T02:00:38.015Z",
   "torneoClave": "challenger|Rio De Janeiro (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -82581,11 +82581,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-06T23:57:17.268257Z",
-   "age_seconds": 221,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "accepted_at": "2026-12-07T00:34:27.649084Z",
+   "age_seconds": 5170,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -82595,39 +82595,52 @@
     [
      6,
      6,
-     0
+     6
     ],
     [
      2,
      7,
-     0
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 5170,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-06T23:57:17.215888Z",
-   "sequence": 157,
-   "server": 2,
+   "received_at": "2026-12-07T00:34:27.316382Z",
+   "sequence": 204,
+   "server": 1,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 2,
-   "stale": true,
-   "timestamp": "2026-12-07T00:00:54.238712Z",
+   "sources_count": 0,
+   "stale": false,
+   "tiebreaks": [
+    null,
+    {
+     "p1": 6,
+     "p2": 8
+    },
+    null
+   ],
+   "tiebreaks_source": [
+    null,
+    "summary",
+    null
+   ],
+   "timestamp": "2026-12-07T00:34:27.649076Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "229327": {
   "id": 229327,
