@@ -83569,7 +83569,7 @@
    "ranking": 1671
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-07T05:30:36.614Z",
   "tier": "challenger_50",
@@ -83649,18 +83649,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-07T05:30:36.614Z",
+  "visto": "2026-12-07T06:00:39.648Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "7778",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-07T05:30:26.428954Z",
-   "age_seconds": 8,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-07T06:00:01.131589Z",
+   "age_seconds": 38,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -83668,32 +83668,34 @@
    },
    "games": [
     [
-     1
+     4,
+     0
     ],
     [
-     3
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
     "40",
-    "0"
+    "40"
    ],
-   "received_at": "2026-12-07T05:30:25.819206Z",
-   "sequence": 33,
+   "received_at": "2026-12-07T06:00:00.562745Z",
+   "sequence": 75,
    "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-07T05:30:26.428948Z",
+   "timestamp": "2026-12-07T06:00:24.751541Z",
    "puntos": [
     "40",
-    "0"
+    "40"
    ],
    "saca": 1
   },
@@ -83709,25 +83711,74 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-12-07T04:30:00Z",
+  "horario": "2026-12-07T05:35:00Z",
   "j1": {
    "id": 677,
-   "nombre": "F. Peliwo",
+   "nombre": "Filip Peliwo",
    "pais": "pol",
-   "ranking": null
+   "ranking": 610
   },
   "j2": {
    "id": 5660,
-   "nombre": "B. Zheng",
+   "nombre": "Baoluo Zheng",
    "pais": "chn",
-   "ranking": null
+   "ranking": 1726
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-07T03:30:35.751Z",
+  "visto": "2026-12-07T06:00:39.648Z",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7778",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-07T06:00:23.648326Z",
+   "age_seconds": 15,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 6,
+   "origin": "observed",
+   "points": [
+    "15",
+    "15"
+   ],
+   "received_at": "2026-12-07T06:00:23.226389Z",
+   "sequence": 48,
+   "server": 2,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-07T06:00:33.409714Z",
+   "puntos": [
+    "15",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229365": {
   "id": 229365,
