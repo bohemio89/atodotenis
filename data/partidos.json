@@ -76346,7 +76346,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-07T18:45:29.425Z",
   "torneoClave": "challenger|Monastir 3 (Tunisia)",
@@ -79825,7 +79825,7 @@
   "motivo": null,
   "visto": "2026-12-07T15:00:44.993Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "229228": {
@@ -79863,7 +79863,7 @@
   "motivo": null,
   "visto": "2026-12-07T15:00:44.993Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "229229": {
@@ -79901,7 +79901,7 @@
   "motivo": null,
   "visto": "2026-12-07T15:00:44.993Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "229230": {
@@ -79939,7 +79939,7 @@
   "motivo": null,
   "visto": "2026-12-07T15:00:44.992Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "229231": {
@@ -79977,7 +79977,7 @@
   "motivo": null,
   "visto": "2026-12-07T15:00:44.993Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "229232": {
@@ -80015,7 +80015,7 @@
   "motivo": null,
   "visto": "2026-12-07T15:00:44.993Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "229233": {
@@ -80053,7 +80053,7 @@
   "motivo": null,
   "visto": "2026-12-07T15:00:44.993Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "229234": {
@@ -80091,7 +80091,7 @@
   "motivo": null,
   "visto": "2026-12-07T15:00:44.993Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "229235": {
@@ -80544,7 +80544,7 @@
    "ranking": 1677
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-07T18:45:29.425Z",
   "torneoClave": "challenger|Copenhagen (Denmark)",
@@ -80725,32 +80725,79 @@
  "229251": {
   "id": 229251,
   "tour": "challenger",
-  "torneo": "Copenhagen (Denmark) - Qualification",
+  "torneo": "Copenhagen (Denmark)",
   "ronda": "Copenhagen - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-07T17:30:00Z",
+  "horario": "2026-12-07T19:15:00Z",
   "j1": {
-   "id": 1947,
-   "nombre": "Anton Shepp",
-   "pais": "nzl",
-   "ranking": 466
-  },
-  "j2": {
    "id": 465,
    "nombre": "Carl Emil Overbeck",
    "pais": "den",
-   "ranking": 337
+   "ranking": 345
+  },
+  "j2": {
+   "id": 1947,
+   "nombre": "Anton Shepp",
+   "pais": "nzl",
+   "ranking": 450
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-07T15:00:44.992Z",
-  "torneoClave": "challenger|Copenhagen (Denmark) - Qualification",
+  "visto": "2026-12-07T19:34:12.703Z",
+  "torneoClave": "challenger|Copenhagen (Denmark)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14925",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-07T19:34:00.133804Z",
+   "age_seconds": 12,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 11,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "40",
+    "30"
+   ],
+   "received_at": "2026-12-07T19:33:59.540358Z",
+   "sequence": 37,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 4,
+   "stale": false,
+   "timestamp": "2026-12-07T19:34:08.791956Z",
+   "puntos": [
+    "40",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229252": {
   "id": 229252,
@@ -82407,32 +82454,79 @@
  "229311": {
   "id": 229311,
   "tour": "challenger",
-  "torneo": "La Paz (Bolivia) - Qualification",
+  "torneo": "La Paz (Bolivia)",
   "ronda": "La Paz - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-07T18:00:00Z",
+  "horario": "2026-12-07T19:30:00Z",
   "j1": {
+   "id": 209,
+   "nombre": "Radu David Turcanu",
+   "pais": "rou",
+   "ranking": 630
+  },
+  "j2": {
    "id": 11093,
    "nombre": "Luis Carlos Alvarez Valdes",
    "pais": "mex",
-   "ranking": 562
-  },
-  "j2": {
-   "id": 209,
-   "nombre": "R. D. Turcanu",
-   "pais": "rou",
-   "ranking": null
+   "ranking": 359
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-07T15:00:44.993Z",
-  "torneoClave": "challenger|La Paz (Bolivia) - Qualification",
+  "visto": "2026-12-07T19:34:12.703Z",
+  "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14931",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-07T19:34:00.154939Z",
+   "age_seconds": 12,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 10,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "15",
+    "15"
+   ],
+   "received_at": "2026-12-07T19:33:59.540355Z",
+   "sequence": 4,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-07T19:34:08.185725Z",
+   "puntos": [
+    "15",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229312": {
   "id": 229312,
@@ -86340,7 +86434,7 @@
    "ranking": 1620
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-07T18:45:29.425Z",
   "tier": "challenger_50",
@@ -86398,9 +86492,9 @@
  "229748": {
   "id": 229748,
   "tour": "challenger",
-  "torneo": "La Paz, Bolivia, Qualifying",
-  "ronda": "Qualification Final",
-  "rondaCod": "Q",
+  "torneo": "La Paz (Bolivia) - Qualification",
+  "ronda": "La Paz - Final",
+  "rondaCod": "F",
   "superficie": "clay",
   "clasificacion": true,
   "genero": "men",
@@ -86420,18 +86514,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-07T18:45:29.425Z",
+  "visto": "2026-12-07T19:34:12.703Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14932",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-07T18:45:04.763025Z",
-   "age_seconds": 22,
+   "accepted_at": "2026-12-07T19:33:32.804831Z",
+   "age_seconds": 39,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -86439,32 +86533,34 @@
    },
    "games": [
     [
-     6
+     7,
+     5
     ],
     [
-     6
+     6,
+     4
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 5,
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
-    "3",
-    "1"
+    "40",
+    "40"
    ],
-   "received_at": "2026-12-07T18:45:04.479377Z",
-   "sequence": 76,
+   "received_at": "2026-12-07T19:33:32.706251Z",
+   "sequence": 151,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-07T18:45:14.614735Z",
+   "timestamp": "2026-12-07T19:34:08.200773Z",
    "puntos": [
-    "3",
-    "1"
+    "40",
+    "40"
    ],
    "saca": 1
   },
@@ -87139,10 +87235,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-07T17:47:08.034090Z",
-   "age_seconds": 3499,
+   "age_seconds": 6424,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 2,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -87159,7 +87255,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
     "0",
@@ -87174,7 +87270,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-07T18:28:56.830009Z",
+   "timestamp": "2026-12-07T19:23:27.639754Z",
    "puntos": [
     "0",
     "0"
@@ -87183,7 +87279,7 @@
   },
   "confirmado": false,
   "ganador": null,
-  "visto": "2026-12-07T18:45:29.425Z",
+  "visto": "2026-12-07T19:34:12.703Z",
   "importante": false
  },
  "null": {
