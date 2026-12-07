@@ -8,6 +8,8 @@ import { nombreRonda, nombreCategoria, nombreTorneo, nombreTorneoES, tourBase, s
 // así la página sigue existiendo (con campeón, final y cuadro) cuando la fuente de datos ya borró los partidos.
 const DIR_ARCH = path.join(ROOT, 'data/torneos-archivo');
 let JUG = []; try { JUG = Object.values(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/jugadores.json'), 'utf8')).lista || {}); } catch {}
+// Campeones cargados a mano (verificados con fuentes oficiales) para ediciones que la fuente no registró
+let MANUAL = {}; try { MANUAL = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/campeones-manual.json'), 'utf8')); } catch {}
 const normJ = (n) => String(n || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 const leerArchivo = (slug) => {
   try {
@@ -65,7 +67,7 @@ export function generarTorneos({ torneos, partidos, esc, paisTag, filaPartido, h
     const ms = arch && String(arch.anio) === anio ? arch.partidos : vivos;
     const singles = ms.filter((p) => !p.dobles), dobles = ms.filter((p) => p.dobles && tourBase(t.tour) !== 'challenger');
     const cat = nombreCategoria(t.tier || (t.meta?.categoria === 'masters_1000' ? 'atp_1000' : t.meta?.categoria), t.tour, t.nombre) || 'Torneo';
-    const campeones = Object.assign({}, ...g.miembros.map((m) => m.campeones || {}), t.campeones || {});
+    const campeones = Object.assign({}, ...g.miembros.map((m) => m.campeones || {}), t.campeones || {}, ...g.miembros.map((m) => MANUAL[m.clave] || {}));
     // Control: la fuente a veces anota en el Challenger masculino a la campeona del WTA 125 de la misma ciudad (o al revés)
     const circuitoJ = (n) => JUG.find((j) => normJ(j.nombre) === normJ(n))?.tour;
     const deMujeres = /women/.test(t.tour) || tourBase(t.tour) === 'wta';
@@ -95,7 +97,17 @@ export function generarTorneos({ torneos, partidos, esc, paisTag, filaPartido, h
   // Si dos ediciones comparten dirección (el mismo torneo en otro año), queda la más nueva
   const porSlug = new Map();
   for (const t of todos.sort((a, b) => a.fin - b.fin)) porSlug.set(t.slug, t);
-  const paginas = [...porSlug.values()].filter((t) => t.singles.length || t.camp || t.alias.length || t.fin > ahora - 400 * DIA);
+  let paginas = [...porSlug.values()].filter((t) => t.singles.length || t.camp || t.alias.length || t.fin > ahora - 400 * DIA);
+  // Ediciones terminadas sin cuadro ni campeón: si en la misma ciudad y semana hubo un torneo del otro circuito con contenido
+  // (la fuente a veces anota un WTA 125 como Challenger masculino), la página vacía redirige ahí; si no, queda fuera de Google.
+  const vacia = (t) => !t.singles.length && !t.camp && !t.enJuego;
+  for (const t of paginas) {
+    if (!vacia(t)) continue;
+    const otro = paginas.find((o) => o !== t && !vacia(o) && o.deMujeres !== t.deMujeres && baseNombre(o.nombre) === baseNombre(t.nombre) && o.ini <= t.fin + 2 * DIA && o.fin >= t.ini - 2 * DIA);
+    if (otro) { otro.alias = [...new Set([...otro.alias, t.slug, ...t.alias])].filter((x) => x !== otro.slug); t.redirige = true; }
+    else t.vacia = true;
+  }
+  paginas = paginas.filter((t) => !t.redirige);
   // Guardar el cuadro de las ediciones que se están jugando (solo en la pasada en español, una vez por actualización)
   if (LANG === 'es') {
     fs.mkdirSync(DIR_ARCH, { recursive: true });
@@ -236,7 +248,7 @@ ${!lista.length ? '<div class="panel sec"><div class="vacio" style="border:0">No
     ).sort((a, b) => String(a.horario).localeCompare(String(b.horario)));
     const tabs = t.dobles.length ? `<div class="tabs cuadro-tabs" role="tablist"><button role="tab" id="t-s" aria-controls="cs" aria-selected="true">Singles</button><button role="tab" id="t-d" aria-controls="cd" aria-selected="false">Dobles</button></div>` : '';
     escribir(`torneo/${t.slug}.html`, pagina({
-      titulo: `${nombre} ${t.anio}: ${LANG === 'en' ? 'draw and results' : 'cuadro y resultados'}`, descripcion: desc, ruta: `/torneo/${t.slug}`, activo: 'torneos',
+      titulo: `${nombre} ${t.anio}: ${LANG === 'en' ? 'draw and results' : 'cuadro y resultados'}`, descripcion: desc, ruta: `/torneo/${t.slug}`, activo: 'torneos', extraHead: t.vacia ? '<meta name="robots" content="noindex,follow">' : '',
       cuerpo: `<section class="t-hero sup-${esc(sup(t))}">${cancha(sup(t))}<div class="t-hero-in">
 <span class="etiqueta">${esc(t.cat)}</span><h1>${esc(nombre)}</h1>
 ${t.meta ? `<div class="t-lugar">${cp.html}</div>` : ''}<div class="tc-chips">${chipSup(t)}<span class="chip">${esc(circuito(t))}</span>${t.enJuego ? '<span class="chip vivo"><span class="vivo-dot"></span>En juego</span>' : ''}</div></div>${campeonHTML}</section>
