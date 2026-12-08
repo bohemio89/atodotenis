@@ -53766,85 +53766,6 @@
   "confirmado": false,
   "ganador": null
  },
- "226605": {
-  "id": 226605,
-  "tour": "challenger",
-  "torneo": "Hersonissos 5, Greece, Qualifying",
-  "ronda": "Qualification Final",
-  "rondaCod": "F",
-  "superficie": "hard",
-  "clasificacion": true,
-  "genero": "men",
-  "horario": "2026-12-01T10:05:00Z",
-  "j1": {
-   "id": 2011,
-   "nombre": "Tomas Curras Abasolo",
-   "pais": "esp",
-   "ranking": 1240
-  },
-  "j2": {
-   "id": 2238,
-   "nombre": "Benjamin Pietri",
-   "pais": "fra",
-   "ranking": 647
-  },
-  "dobles": false,
-  "estado": "finalizado",
-  "motivo": null,
-  "visto": "2026-12-01T19:30:55.970Z",
-  "torneoClave": "challenger|Hersonissos 5",
-  "tier": "challenger_50",
-  "importante": false,
-  "torneoId": "13315",
-  "cubierto": false,
-  "resultado": null,
-  "score": {
-   "accepted_at": "2026-12-01T11:45:28.115841Z",
-   "age_seconds": 9,
-   "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
-   "deciding_match_tiebreak_next": false,
-   "deciding_set": {
-    "basis": "default",
-    "rule": "full_set"
-   },
-   "games": [
-    [
-     6,
-     5
-    ],
-    [
-     4,
-     5
-    ]
-   ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 9,
-   "origin": "observed",
-   "points": [
-    "30",
-    "30"
-   ],
-   "received_at": "2026-12-01T11:45:26.927790Z",
-   "sequence": 133,
-   "server": 2,
-   "sets": [
-    1,
-    0
-   ],
-   "sources_count": 2,
-   "stale": false,
-   "timestamp": "2026-12-01T11:45:28.115834Z",
-   "puntos": [
-    "30",
-    "30"
-   ],
-   "saca": 2
-  },
-  "confirmado": false,
-  "ganador": null
- },
  "226606": {
   "id": 226606,
   "tour": "challenger",
@@ -75156,8 +75077,8 @@
  "229100": {
   "id": 229100,
   "tour": "challenger",
-  "torneo": "Nonthaburi 3",
-  "ronda": "Nonthaburi 3 - 1/16-finals",
+  "torneo": "Nonthaburi 3, Thailand",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
@@ -75167,21 +75088,68 @@
    "id": 70,
    "nombre": "Naoya Honda",
    "pais": "jpn",
-   "ranking": 567
+   "ranking": 492
   },
   "j2": {
    "id": 463,
    "nombre": "Koki Matsuda",
    "pais": "jpn",
-   "ranking": 464
+   "ranking": 473
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T09:45:26.465Z",
-  "torneoClave": "challenger|Nonthaburi 3",
+  "visto": "2026-12-08T10:15:26.858Z",
+  "torneoClave": "challenger|Nonthaburi 3, Thailand",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7778",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-08T10:15:03.478709Z",
+   "age_seconds": 23,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "15",
+    "30"
+   ],
+   "received_at": "2026-12-08T10:15:03.399045Z",
+   "sequence": 41,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-08T10:15:13.457850Z",
+   "puntos": [
+    "15",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229101": {
   "id": 229101,
@@ -75517,8 +75485,8 @@
  "229105": {
   "id": 229105,
   "tour": "challenger",
-  "torneo": "Nonthaburi 3",
-  "ronda": "Nonthaburi 3 - 1/16-finals",
+  "torneo": "Nonthaburi 3, Thailand",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
@@ -75539,19 +75507,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T09:45:26.466Z",
-  "torneoClave": "challenger|Nonthaburi 3",
+  "visto": "2026-12-08T10:15:26.858Z",
+  "torneoClave": "challenger|Nonthaburi 3, Thailand",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "7778",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T09:45:04.671686Z",
-   "age_seconds": 21,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-08T10:15:03.472800Z",
+   "age_seconds": 23,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "corroborated_age_seconds": 5,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -75559,34 +75527,34 @@
    },
    "games": [
     [
-     4
+     6
     ],
     [
-     3
+     6
     ]
    ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "is_tiebreak": true,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
-    "15",
-    "40"
+    "5",
+    "6"
    ],
-   "received_at": "2026-12-08T09:45:04.039413Z",
-   "sequence": 47,
-   "server": 2,
+   "received_at": "2026-12-08T10:15:03.280113Z",
+   "sequence": 84,
+   "server": 1,
    "sets": [
     0,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-08T09:45:25.346457Z",
+   "timestamp": "2026-12-08T10:15:14.015558Z",
    "puntos": [
-    "15",
-    "40"
+    "5",
+    "6"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -80601,7 +80569,7 @@
    "ranking": 459
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-08T09:45:26.466Z",
   "torneoClave": "challenger|Copenhagen (Denmark)",
@@ -81730,32 +81698,79 @@
  "229264": {
   "id": 229264,
   "tour": "challenger",
-  "torneo": "Trnava 2 (Slovakia) - Qualification",
-  "ronda": "Trnava 2 - 1/16-finals",
+  "torneo": "Trnava 2, Slovakia",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-08T10:00:00Z",
+  "horario": "2026-12-08T10:10:00Z",
   "j1": {
-   "id": 1888,
-   "nombre": "T. Lanik",
-   "pais": "svk",
-   "ranking": null
-  },
-  "j2": {
    "id": 1690,
    "nombre": "Peter Makk",
    "pais": "hun",
-   "ranking": 512
+   "ranking": 470
+  },
+  "j2": {
+   "id": 1888,
+   "nombre": "Tomas Lanik",
+   "pais": "svk",
+   "ranking": 1287
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T09:45:26.466Z",
-  "torneoClave": "challenger|Trnava 2 (Slovakia) - Qualification",
+  "visto": "2026-12-08T10:15:26.858Z",
+  "torneoClave": "challenger|Trnava 2, Slovakia",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14927",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-08T10:15:17.950101Z",
+   "age_seconds": 8,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 7,
+   "origin": "observed",
+   "points": [
+    "30",
+    "15"
+   ],
+   "received_at": "2026-12-08T10:15:17.508135Z",
+   "sequence": 16,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-08T10:15:17.950098Z",
+   "puntos": [
+    "30",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229265": {
   "id": 229265,
@@ -87750,8 +87765,8 @@
  "230048": {
   "id": 230048,
   "tour": "challenger",
-  "torneo": "Nonthaburi 3",
-  "ronda": "Nonthaburi 3 - 1/16-finals",
+  "torneo": "Nonthaburi 3, Thailand",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
@@ -87772,16 +87787,16 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T09:45:26.466Z",
-  "torneoClave": "challenger|Nonthaburi 3",
+  "visto": "2026-12-08T10:15:26.858Z",
+  "torneoClave": "challenger|Nonthaburi 3, Thailand",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "7778",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T09:45:07.486091Z",
-   "age_seconds": 18,
+   "accepted_at": "2026-12-08T10:15:21.986808Z",
+   "age_seconds": 4,
    "changing_sources_count": 2,
    "corroborated": true,
    "corroborated_age_seconds": 0,
@@ -87793,35 +87808,37 @@
    "games": [
     [
      1,
-     1
+     6,
+     0
     ],
     [
      6,
-     1
+     3,
+     0
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "30",
+    "0",
     "0"
    ],
-   "received_at": "2026-12-08T09:45:06.926316Z",
-   "sequence": 58,
-   "server": 1,
+   "received_at": "2026-12-08T10:15:21.684708Z",
+   "sequence": 100,
+   "server": 2,
    "sets": [
-    0,
+    1,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-08T09:45:07.486085Z",
+   "timestamp": "2026-12-08T10:15:21.986805Z",
    "puntos": [
-    "30",
+    "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -88540,8 +88557,8 @@
  "230194": {
   "id": 230194,
   "tour": "challenger",
-  "torneo": "Copenhagen (Denmark)",
-  "ronda": "Copenhagen - 1/16-finals",
+  "torneo": "Copenhagen, Denmark",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
@@ -88562,19 +88579,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T09:45:26.466Z",
-  "torneoClave": "challenger|Copenhagen (Denmark)",
+  "visto": "2026-12-08T10:15:26.858Z",
+  "torneoClave": "challenger|Copenhagen, Denmark",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14925",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T09:45:24.047798Z",
-   "age_seconds": 2,
+   "accepted_at": "2026-12-08T10:15:00.181762Z",
+   "age_seconds": 26,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -88582,34 +88599,36 @@
    },
    "games": [
     [
-     5
+     6,
+     0
     ],
     [
-     5
+     7,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
     "15",
-    "30"
+    "0"
    ],
-   "received_at": "2026-12-08T09:45:23.725861Z",
-   "sequence": 57,
-   "server": 2,
+   "received_at": "2026-12-08T10:14:59.616702Z",
+   "sequence": 95,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-08T09:45:24.047797Z",
+   "timestamp": "2026-12-08T10:15:20.891343Z",
    "puntos": [
     "15",
-    "30"
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -88857,62 +88876,156 @@
  "230203": {
   "id": 230203,
   "tour": "challenger",
-  "torneo": "Trnava 2 (Slovakia) - Qualification",
-  "ronda": "Trnava 2 - 1/16-finals",
+  "torneo": "Trnava 2, Slovakia",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-08T10:00:00Z",
+  "horario": "2026-12-08T10:10:00Z",
   "j1": {
+   "id": 939,
+   "nombre": "Jelle Sels",
+   "pais": "ned",
+   "ranking": 733
+  },
+  "j2": {
    "id": 993,
    "nombre": "Antoine Ghibaudo",
    "pais": "fra",
-   "ranking": 505
-  },
-  "j2": {
-   "id": 939,
-   "nombre": "J. Sels",
-   "pais": "ned",
-   "ranking": null
+   "ranking": 511
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T09:45:26.466Z",
-  "torneoClave": "challenger|Trnava 2 (Slovakia) - Qualification",
+  "visto": "2026-12-08T10:15:26.858Z",
+  "torneoClave": "challenger|Trnava 2, Slovakia",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14927",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-08T10:15:19.575649Z",
+   "age_seconds": 6,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-08T10:15:18.698612Z",
+   "sequence": 15,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-08T10:15:19.575642Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230204": {
   "id": 230204,
   "tour": "challenger",
-  "torneo": "Trnava 2 (Slovakia) - Qualification",
-  "ronda": "Trnava 2 - 1/16-finals",
+  "torneo": "Trnava 2, Slovakia",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-08T10:00:00Z",
+  "horario": "2026-12-08T10:10:00Z",
   "j1": {
    "id": 574,
    "nombre": "Ivan Ivanov",
    "pais": "bul",
-   "ranking": 458
+   "ranking": 427
   },
   "j2": {
    "id": 1210,
-   "nombre": "I. Vasa",
+   "nombre": "Iiro Vasa",
    "pais": "fin",
-   "ranking": null
+   "ranking": 934
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T09:45:26.466Z",
-  "torneoClave": "challenger|Trnava 2 (Slovakia) - Qualification",
+  "visto": "2026-12-08T10:15:26.858Z",
+  "torneoClave": "challenger|Trnava 2, Slovakia",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14927",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-08T10:15:19.191561Z",
+   "age_seconds": 7,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 6,
+   "origin": "observed",
+   "points": [
+    "40",
+    "15"
+   ],
+   "received_at": "2026-12-08T10:15:19.002497Z",
+   "sequence": 10,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-08T10:15:19.191559Z",
+   "puntos": [
+    "40",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230205": {
   "id": 230205,
