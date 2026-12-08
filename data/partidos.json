@@ -75208,7 +75208,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T05:45:25.859Z",
+  "visto": "2026-12-08T06:15:28.816Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -75216,11 +75216,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T05:39:15.763347Z",
-   "age_seconds": 370,
-   "changing_sources_count": 0,
+   "accepted_at": "2026-12-08T06:15:17.915833Z",
+   "age_seconds": 10,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 5,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -75228,31 +75228,33 @@
    },
    "games": [
     [
-     4
+     7,
+     0
     ],
     [
-     4
+     6,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
-    "0",
+    "30",
     "0"
    ],
-   "received_at": "2026-12-08T05:39:15.534495Z",
-   "sequence": 55,
+   "received_at": "2026-12-08T06:15:17.704767Z",
+   "sequence": 82,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 2,
-   "stale": true,
-   "timestamp": "2026-12-08T05:45:20.813782Z",
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-08T06:15:17.915826Z",
    "puntos": [
-    "0",
+    "30",
     "0"
    ],
    "saca": 1
@@ -75445,7 +75447,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T05:45:25.859Z",
+  "visto": "2026-12-08T06:15:28.816Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -75453,11 +75455,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T05:39:12.130921Z",
-   "age_seconds": 373,
+   "accepted_at": "2026-12-08T05:54:33.718677Z",
+   "age_seconds": 1255,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -75476,22 +75478,22 @@
     ]
    ],
    "is_tiebreak": true,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
     "0",
     "3"
    ],
-   "received_at": "2026-12-08T05:39:11.245000Z",
-   "sequence": 178,
+   "received_at": "2026-12-08T05:54:33.461384Z",
+   "sequence": 180,
    "server": 1,
    "sets": [
     1,
     1
    ],
-   "sources_count": 1,
+   "sources_count": 2,
    "stale": true,
-   "timestamp": "2026-12-08T05:39:49.671101Z",
+   "timestamp": "2026-12-08T06:15:22.958725Z",
    "puntos": [
     "0",
     "3"
@@ -87311,7 +87313,7 @@
    "ranking": 790
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-08T05:45:25.859Z",
   "torneoClave": "challenger|Nonthaburi 3",
@@ -87378,26 +87380,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-08T04:30:00Z",
+  "horario": "2026-12-08T05:55:00Z",
   "j1": {
    "id": 322,
    "nombre": "Yaroslav Demin",
    "pais": "rus",
-   "ranking": 363
+   "ranking": 367
   },
   "j2": {
    "id": 1258,
-   "nombre": "J. Simundza",
+   "nombre": "Josip Simundza",
    "pais": "cro",
-   "ranking": null
+   "ranking": 705
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T03:45:36.039Z",
+  "visto": "2026-12-08T06:15:28.816Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7778",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-08T06:14:47.616199Z",
+   "age_seconds": 41,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 7,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-08T06:14:47.241441Z",
+   "sequence": 32,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-08T06:15:09.941058Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230045": {
   "id": 230045,
@@ -87408,26 +87457,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-08T04:30:00Z",
+  "horario": "2026-12-08T06:00:00Z",
   "j1": {
-   "id": 9149,
-   "nombre": "M. Purcell",
-   "pais": "aus",
-   "ranking": null
-  },
-  "j2": {
    "id": 479,
    "nombre": "James Kent Trotter",
    "pais": "jpn",
-   "ranking": 462
+   "ranking": 466
+  },
+  "j2": {
+   "id": 9149,
+   "nombre": "Max Purcell",
+   "pais": "aus",
+   "ranking": 626
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T03:45:36.039Z",
+  "visto": "2026-12-08T06:15:28.816Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7778",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-08T06:15:23.365566Z",
+   "age_seconds": 5,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "15",
+    "30"
+   ],
+   "received_at": "2026-12-08T06:15:22.447139Z",
+   "sequence": 27,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-08T06:15:23.365559Z",
+   "puntos": [
+    "15",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230046": {
   "id": 230046,
