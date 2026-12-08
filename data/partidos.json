@@ -75192,26 +75192,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-08T04:30:00Z",
+  "horario": "2026-12-08T05:05:00Z",
   "j1": {
-   "id": 4899,
-   "nombre": "Spencer Johnson",
-   "pais": "usa",
-   "ranking": 406
-  },
-  "j2": {
    "id": 826,
    "nombre": "Marat Sharipov",
    "pais": "rus",
    "ranking": 229
   },
+  "j2": {
+   "id": 4899,
+   "nombre": "Spencer Johnson",
+   "pais": "usa",
+   "ranking": 411
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T03:45:36.039Z",
+  "visto": "2026-12-08T05:45:25.859Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7778",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-08T05:39:15.763347Z",
+   "age_seconds": 370,
+   "changing_sources_count": 0,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-08T05:39:15.534495Z",
+   "sequence": 55,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": true,
+   "timestamp": "2026-12-08T05:45:20.813782Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229102": {
   "id": 229102,
@@ -75398,7 +75445,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T05:00:41.792Z",
+  "visto": "2026-12-08T05:45:25.859Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -75406,11 +75453,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T05:00:18.089542Z",
-   "age_seconds": 23,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-08T05:39:12.130921Z",
+   "age_seconds": 373,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -75420,36 +75467,36 @@
     [
      3,
      7,
-     2
+     6
     ],
     [
      6,
      5,
-     1
+     6
     ]
    ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "is_tiebreak": true,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
     "0",
-    "40"
+    "3"
    ],
-   "received_at": "2026-12-08T05:00:17.618759Z",
-   "sequence": 128,
-   "server": 2,
+   "received_at": "2026-12-08T05:39:11.245000Z",
+   "sequence": 178,
+   "server": 1,
    "sets": [
     1,
     1
    ],
-   "sources_count": 2,
-   "stale": false,
-   "timestamp": "2026-12-08T05:00:38.747769Z",
+   "sources_count": 1,
+   "stale": true,
+   "timestamp": "2026-12-08T05:39:49.671101Z",
    "puntos": [
     "0",
-    "40"
+    "3"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -87266,7 +87313,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T05:00:41.792Z",
+  "visto": "2026-12-08T05:45:25.859Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -87274,11 +87321,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T04:58:53.034480Z",
-   "age_seconds": 108,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-08T05:39:24.531896Z",
+   "age_seconds": 361,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -87288,34 +87335,34 @@
     [
      4,
      6,
-     0
+     1
     ],
     [
      6,
      4,
-     0
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "30",
+    "40"
    ],
-   "received_at": "2026-12-08T04:58:52.886205Z",
-   "sequence": 143,
+   "received_at": "2026-12-08T05:39:24.249097Z",
+   "sequence": 189,
    "server": 2,
    "sets": [
     1,
     1
    ],
-   "sources_count": 2,
-   "stale": false,
-   "timestamp": "2026-12-08T05:00:37.028535Z",
+   "sources_count": 1,
+   "stale": true,
+   "timestamp": "2026-12-08T05:39:45.254631Z",
    "puntos": [
-    "0",
-    "0"
+    "30",
+    "40"
    ],
    "saca": 2
   },
