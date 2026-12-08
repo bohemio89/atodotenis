@@ -87405,7 +87405,7 @@
    "ranking": 705
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-08T08:15:29.306Z",
   "torneoClave": "challenger|Nonthaburi 3",
@@ -87567,7 +87567,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T08:15:29.306Z",
+  "visto": "2026-12-08T09:00:40.713Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -87575,11 +87575,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T08:14:57.585613Z",
-   "age_seconds": 31,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-08T09:00:38.159587Z",
+   "age_seconds": 2,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -87587,34 +87587,36 @@
    },
    "games": [
     [
-     5
+     6,
+     3
     ],
     [
-     1
+     2,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "0",
+    "30",
     "30"
    ],
-   "received_at": "2026-12-08T08:14:57.297405Z",
-   "sequence": 34,
-   "server": 2,
+   "received_at": "2026-12-08T09:00:37.719319Z",
+   "sequence": 87,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-08T08:15:17.240033Z",
+   "timestamp": "2026-12-08T09:00:38.159582Z",
    "puntos": [
-    "0",
+    "30",
     "30"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -87732,9 +87734,9 @@
    "ranking": 723
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-08T08:15:29.306Z",
+  "visto": "2026-12-08T09:00:40.871Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -87742,11 +87744,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T08:13:02.990804Z",
-   "age_seconds": 146,
+   "accepted_at": "2026-12-08T08:59:22.178756Z",
+   "age_seconds": 78,
    "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -87755,38 +87757,38 @@
    "games": [
     [
      6,
-     2
+     6
     ],
     [
      4,
-     1
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 78,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-08T08:13:02.553811Z",
-   "sequence": 85,
-   "server": 2,
+   "received_at": "2026-12-08T08:59:10.585188Z",
+   "sequence": 135,
+   "server": 1,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 1,
-   "stale": true,
-   "timestamp": "2026-12-08T08:13:02.990803Z",
+   "sources_count": 0,
+   "stale": false,
+   "timestamp": "2026-12-08T08:59:22.178750Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "230129": {
   "id": 230129,
