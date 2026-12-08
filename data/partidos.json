@@ -35645,103 +35645,6 @@
   "confirmado": false,
   "ganador": null
  },
- "225860": {
-  "id": 225860,
-  "tour": "challenger",
-  "torneo": "San Salvador, El Salvador",
-  "ronda": "Semifinals",
-  "rondaCod": "SF",
-  "superficie": "hard",
-  "clasificacion": false,
-  "genero": "men",
-  "horario": "2026-11-28T20:10:00Z",
-  "j1": {
-   "id": 10112,
-   "nombre": "Lucas Andrade da Silva",
-   "pais": "bra",
-   "ranking": 574
-  },
-  "j2": {
-   "id": 11093,
-   "nombre": "Luis Carlos Alvarez Valdes",
-   "pais": "mex",
-   "ranking": 562
-  },
-  "dobles": false,
-  "estado": "finalizado",
-  "motivo": null,
-  "visto": "2026-11-28T23:30:41.128Z",
-  "torneoClave": "challenger|San Salvador, El Salvador",
-  "tier": "challenger_50",
-  "importante": false,
-  "torneoId": "14883",
-  "cubierto": false,
-  "resultado": null,
-  "score": {
-   "accepted_at": "2026-11-28T23:21:29.325804Z",
-   "age_seconds": 551,
-   "changing_sources_count": 0,
-   "corroborated": true,
-   "corroborated_age_seconds": 149,
-   "deciding_match_tiebreak_next": false,
-   "deciding_set": {
-    "basis": "default",
-    "rule": "full_set"
-   },
-   "games": [
-    [
-     6,
-     7,
-     4
-    ],
-    [
-     7,
-     6,
-     6
-    ]
-   ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 149,
-   "origin": "observed",
-   "points": [
-    "0",
-    "0"
-   ],
-   "received_at": "2026-11-28T23:21:29.266541Z",
-   "sequence": 214,
-   "server": 2,
-   "sets": [
-    1,
-    2
-   ],
-   "sources_count": 0,
-   "stale": false,
-   "tiebreaks": [
-    {
-     "p1": 5,
-     "p2": 7
-    },
-    {
-     "p1": 7,
-     "p2": 3
-    },
-    null
-   ],
-   "tiebreaks_source": [
-    "summary",
-    "summary",
-    null
-   ],
-   "timestamp": "2026-11-28T23:21:29.325800Z",
-   "puntos": [
-    "0",
-    "0"
-   ],
-   "saca": 2
-  },
-  "confirmado": true,
-  "ganador": 2
- },
  "225862": {
   "id": 225862,
   "tour": "challenger",
@@ -80160,7 +80063,7 @@
    "ranking": 514
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-08T20:00:43.209Z",
   "torneoClave": "challenger|Copenhagen, Denmark",
@@ -81146,7 +81049,7 @@
    "ranking": 515
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-08T20:00:43.209Z",
   "torneoClave": "challenger|Monastir 3, Tunisia",
@@ -82451,7 +82354,7 @@
    "ranking": 200
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-08T20:00:43.209Z",
   "torneoClave": "challenger|La Paz, Bolivia",
@@ -82670,32 +82573,79 @@
  "229313": {
   "id": 229313,
   "tour": "challenger",
-  "torneo": "La Paz (Bolivia) - Qualification",
+  "torneo": "La Paz (Bolivia)",
   "ronda": "La Paz - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-08T20:00:00Z",
+  "horario": "2026-12-08T20:30:00Z",
   "j1": {
-   "id": 1649,
-   "nombre": "K. Chopra",
-   "pais": "usa",
-   "ranking": null
+   "id": 867,
+   "nombre": "Boris Arias",
+   "pais": "bol",
+   "ranking": 1220
   },
   "j2": {
-   "id": 867,
-   "nombre": "B. Arias",
-   "pais": "bol",
-   "ranking": null
+   "id": 1649,
+   "nombre": "Keshav Chopra",
+   "pais": "usa",
+   "ranking": 664
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T15:30:36.308Z",
-  "torneoClave": "challenger|La Paz (Bolivia) - Qualification",
+  "visto": "2026-12-08T20:30:45.422Z",
+  "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14931",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-08T20:30:03.940417Z",
+   "age_seconds": 40,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "30",
+    "0"
+   ],
+   "received_at": "2026-12-08T20:30:03.756716Z",
+   "sequence": 4,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-08T20:30:38.569172Z",
+   "puntos": [
+    "30",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229314": {
   "id": 229314,
@@ -82950,8 +82900,8 @@
  "229317": {
   "id": 229317,
   "tour": "challenger",
-  "torneo": "La Paz, Bolivia",
-  "ronda": "Round of 32",
+  "torneo": "La Paz (Bolivia)",
+  "ronda": "La Paz - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
@@ -82972,19 +82922,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T20:00:43.209Z",
-  "torneoClave": "challenger|La Paz, Bolivia",
+  "visto": "2026-12-08T20:30:45.422Z",
+  "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14931",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T20:00:29.363413Z",
-   "age_seconds": 13,
+   "accepted_at": "2026-12-08T20:30:25.054749Z",
+   "age_seconds": 19,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 12,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -82992,34 +82942,36 @@
    },
    "games": [
     [
-     5
+     6,
+     1
     ],
     [
-     3
+     4,
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-08T20:00:27.230436Z",
-   "sequence": 57,
-   "server": 2,
+   "received_at": "2026-12-08T20:30:23.804559Z",
+   "sequence": 93,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-08T20:00:38.252931Z",
+   "timestamp": "2026-12-08T20:30:25.054748Z",
    "puntos": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -84214,8 +84166,8 @@
  "229334": {
   "id": 229334,
   "tour": "challenger",
-  "torneo": "Rio de Janeiro, Brazil",
-  "ronda": "Round of 32",
+  "torneo": "Rio De Janeiro (Brazil) - Qualification",
+  "ronda": "Rio de Janeiro - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
@@ -84236,19 +84188,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T20:00:43.209Z",
-  "torneoClave": "challenger|Rio de Janeiro, Brazil",
+  "visto": "2026-12-08T20:30:45.422Z",
+  "torneoClave": "challenger|Rio De Janeiro (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14933",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T19:59:38.068827Z",
-   "age_seconds": 65,
+   "accepted_at": "2026-12-08T20:30:39.795252Z",
+   "age_seconds": 4,
    "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -84257,35 +84209,35 @@
    "games": [
     [
      1,
-     0
+     2
     ],
     [
      6,
-     2
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "40",
+    "AD"
    ],
-   "received_at": "2026-12-08T19:59:37.638810Z",
-   "sequence": 59,
-   "server": 2,
+   "received_at": "2026-12-08T20:30:38.974298Z",
+   "sequence": 101,
+   "server": 1,
    "sets": [
     0,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-08T20:00:41.009331Z",
+   "timestamp": "2026-12-08T20:30:39.795246Z",
    "puntos": [
-    "0",
-    "0"
+    "40",
+    "AD"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -84541,8 +84493,8 @@
  "229340": {
   "id": 229340,
   "tour": "challenger",
-  "torneo": "Rio de Janeiro, Brazil",
-  "ronda": "Round of 32",
+  "torneo": "Rio De Janeiro (Brazil) - Qualification",
+  "ronda": "Rio de Janeiro - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
@@ -84563,19 +84515,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T20:00:43.209Z",
-  "torneoClave": "challenger|Rio de Janeiro, Brazil",
+  "visto": "2026-12-08T20:30:45.422Z",
+  "torneoClave": "challenger|Rio De Janeiro (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14933",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T20:00:22.035724Z",
-   "age_seconds": 21,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-08T20:24:46.189163Z",
+   "age_seconds": 357,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -84584,33 +84536,35 @@
    "games": [
     [
      6,
-     4
+     5,
+     0
     ],
     [
      4,
-     4
+     7,
+     0
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-08T20:00:21.313551Z",
-   "sequence": 125,
+   "received_at": "2026-12-08T20:24:45.969016Z",
+   "sequence": 149,
    "server": 2,
    "sets": [
     1,
-    0
+    1
    ],
    "sources_count": 2,
-   "stale": false,
-   "timestamp": "2026-12-08T20:00:31.995111Z",
+   "stale": true,
+   "timestamp": "2026-12-08T20:30:42.023345Z",
    "puntos": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
    "saca": 2
   },
@@ -89222,8 +89176,8 @@
  "230199": {
   "id": 230199,
   "tour": "challenger",
-  "torneo": "Monastir 3, Tunisia",
-  "ronda": "Round of 32",
+  "torneo": "Monastir 3 (Tunisia)",
+  "ronda": "Monastir 3 - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
@@ -89244,19 +89198,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T20:00:43.209Z",
-  "torneoClave": "challenger|Monastir 3, Tunisia",
+  "visto": "2026-12-08T20:30:45.422Z",
+  "torneoClave": "challenger|Monastir 3 (Tunisia)",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14926",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T20:00:11.196428Z",
-   "age_seconds": 31,
+   "accepted_at": "2026-12-08T20:30:43.149323Z",
+   "age_seconds": 1,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 11,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -89265,33 +89219,33 @@
    "games": [
     [
      5,
-     2
+     6
     ],
     [
      7,
-     3
+     6
     ]
    ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "is_tiebreak": true,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "40",
-    "40"
+    "5",
+    "4"
    ],
-   "received_at": "2026-12-08T20:00:10.589757Z",
-   "sequence": 104,
+   "received_at": "2026-12-08T20:30:42.777546Z",
+   "sequence": 156,
    "server": 1,
    "sets": [
     0,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-08T20:00:38.294363Z",
+   "timestamp": "2026-12-08T20:30:43.149318Z",
    "puntos": [
-    "40",
-    "40"
+    "5",
+    "4"
    ],
    "saca": 1
   },
@@ -90322,32 +90276,79 @@
  "230314": {
   "id": 230314,
   "tour": "challenger",
-  "torneo": "La Paz (Bolivia) - Qualification",
+  "torneo": "La Paz (Bolivia)",
   "ronda": "La Paz - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-08T19:30:00Z",
+  "horario": "2026-12-08T20:30:00Z",
   "j1": {
    "id": 372,
-   "nombre": "P. Brown",
+   "nombre": "Preston Brown",
    "pais": "usa",
-   "ranking": null
+   "ranking": 1026
   },
   "j2": {
    "id": 1166,
-   "nombre": "B. Fernandez",
+   "nombre": "Bruno Fernandez",
    "pais": "bra",
-   "ranking": null
+   "ranking": 667
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T15:30:36.308Z",
-  "torneoClave": "challenger|La Paz (Bolivia) - Qualification",
+  "visto": "2026-12-08T20:30:45.422Z",
+  "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14931",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-08T20:30:31.542498Z",
+   "age_seconds": 12,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "15",
+    "15"
+   ],
+   "received_at": "2026-12-08T20:30:31.324805Z",
+   "sequence": 4,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-08T20:30:39.717675Z",
+   "puntos": [
+    "15",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230315": {
   "id": 230315,
@@ -90372,7 +90373,7 @@
    "ranking": 1471
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-08T20:00:43.209Z",
   "torneoClave": "challenger|La Paz, Bolivia",
@@ -90890,8 +90891,8 @@
  "230518": {
   "id": 230518,
   "tour": "challenger",
-  "torneo": "Rio de Janeiro, Brazil",
-  "ronda": "Round of 32",
+  "torneo": "Rio De Janeiro (Brazil) - Qualification",
+  "ronda": "Rio de Janeiro - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
@@ -90912,19 +90913,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-08T20:00:43.209Z",
-  "torneoClave": "challenger|Rio de Janeiro, Brazil",
+  "visto": "2026-12-08T20:30:45.422Z",
+  "torneoClave": "challenger|Rio De Janeiro (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14933",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T20:00:07.277029Z",
-   "age_seconds": 35,
+   "accepted_at": "2026-12-08T20:29:49.630797Z",
+   "age_seconds": 54,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "corroborated_age_seconds": 2,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -90932,34 +90933,34 @@
    },
    "games": [
     [
-     1
+     4
     ],
     [
-     1
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "30",
+    "40",
     "40"
    ],
-   "received_at": "2026-12-08T20:00:06.971208Z",
-   "sequence": 27,
-   "server": 2,
+   "received_at": "2026-12-08T20:29:49.146678Z",
+   "sequence": 68,
+   "server": 1,
    "sets": [
     0,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-08T20:00:38.291757Z",
+   "timestamp": "2026-12-08T20:30:24.956585Z",
    "puntos": [
-    "30",
+    "40",
     "40"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
