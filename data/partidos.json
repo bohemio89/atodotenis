@@ -44624,7 +44624,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-09T23:15:28.796Z",
   "torneoClave": "challenger|La Paz, Bolivia, Doubles",
@@ -44683,8 +44683,8 @@
  "229234": {
   "id": 229234,
   "tour": "challenger",
-  "torneo": "La Paz, Bolivia, Doubles",
-  "ronda": "Round of 16",
+  "torneo": "La Paz (Bolivia)",
+  "ronda": "La Paz - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
@@ -44713,19 +44713,19 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T23:15:28.796Z",
-  "torneoClave": "challenger|La Paz, Bolivia, Doubles",
+  "visto": "2026-12-09T23:45:29.275Z",
+  "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "14931",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T23:15:14.225926Z",
-   "age_seconds": 14,
+   "accepted_at": "2026-12-09T23:45:08.783030Z",
+   "age_seconds": 20,
    "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "corroborated": true,
+   "corroborated_age_seconds": 8,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -44733,34 +44733,36 @@
    },
    "games": [
     [
-     6
+     6,
+     5
     ],
     [
-     6
+     7,
+     1
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 14,
+   "is_tiebreak": false,
+   "observed_age_seconds": 8,
    "origin": "observed",
    "points": [
-    "0",
-    "3"
+    "40",
+    "15"
    ],
-   "received_at": "2026-12-09T23:15:13.609888Z",
-   "sequence": 67,
-   "server": 2,
+   "received_at": "2026-12-09T23:45:08.709511Z",
+   "sequence": 106,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-09T23:15:14.225920Z",
+   "timestamp": "2026-12-09T23:45:08.783024Z",
    "puntos": [
-    "0",
-    "3"
+    "40",
+    "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
