@@ -73588,9 +73588,9 @@
    "ranking": 984
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T03:45:33.717Z",
+  "visto": "2026-12-09T05:00:42.641Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -73599,10 +73599,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-08T21:56:33.513406Z",
-   "age_seconds": 18247,
+   "age_seconds": 25449,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 3463,
+   "corroborated_age_seconds": 10664,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73617,7 +73617,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2218,
+   "observed_age_seconds": 9420,
    "origin": "observed",
    "points": [
     "30",
@@ -81889,7 +81889,7 @@
    "ranking": 578
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-09T04:15:41.340Z",
   "torneoClave": "challenger|Nonthaburi 3",
@@ -81970,7 +81970,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T04:15:41.340Z",
+  "visto": "2026-12-09T05:00:42.465Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -81978,9 +81978,9 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T04:14:38.962816Z",
-   "age_seconds": 60,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-09T04:59:50.354158Z",
+   "age_seconds": 52,
+   "changing_sources_count": 1,
    "corroborated": true,
    "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
@@ -81990,9 +81990,11 @@
    },
    "games": [
     [
+     3,
      3
     ],
     [
+     6,
      4
     ]
    ],
@@ -82000,24 +82002,24 @@
    "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "30",
+    "40"
    ],
-   "received_at": "2026-12-09T04:14:38.539919Z",
-   "sequence": 49,
-   "server": 2,
+   "received_at": "2026-12-09T04:59:49.917644Z",
+   "sequence": 102,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-09T04:14:48.284673Z",
+   "timestamp": "2026-12-09T05:00:16.817642Z",
    "puntos": [
-    "0",
-    "0"
+    "30",
+    "40"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -82047,7 +82049,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T04:15:41.340Z",
+  "visto": "2026-12-09T05:00:42.465Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -82055,11 +82057,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T04:15:21.324025Z",
-   "age_seconds": 18,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-09T05:00:40.824776Z",
+   "age_seconds": 1,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -82067,34 +82069,36 @@
    },
    "games": [
     [
-     5
+     6,
+     4
     ],
     [
+     4,
      3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
     "40",
-    "40"
+    "15"
    ],
-   "received_at": "2026-12-09T04:15:20.597607Z",
-   "sequence": 52,
-   "server": 2,
+   "received_at": "2026-12-09T05:00:40.380423Z",
+   "sequence": 105,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-09T04:15:30.833931Z",
+   "timestamp": "2026-12-09T05:00:40.824770Z",
    "puntos": [
     "40",
-    "40"
+    "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -82756,24 +82760,71 @@
   "genero": "men",
   "horario": "2026-12-09T13:00:00Z",
   "j1": {
-   "id": 11761,
-   "nombre": "F. Aguilar Cardozo",
-   "pais": "uru",
-   "ranking": null
-  },
-  "j2": {
    "id": 107,
    "nombre": "Santiago Rodriguez Taverna",
    "pais": "arg",
-   "ranking": 457
+   "ranking": 462
+  },
+  "j2": {
+   "id": 11761,
+   "nombre": "Federico Aguilar Cardozo",
+   "pais": "uru",
+   "ranking": 958
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T03:45:33.717Z",
+  "visto": "2026-12-09T05:00:42.465Z",
   "torneoClave": "challenger|Rio De Janeiro (Brazil) - Qualification",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14933",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-09T04:36:47.724865Z",
+   "age_seconds": 1434,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "40",
+    "15"
+   ],
+   "received_at": "2026-12-09T04:36:47.403201Z",
+   "sequence": 1,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 1,
+   "stale": true,
+   "timestamp": "2026-12-09T05:00:41.529482Z",
+   "puntos": [
+    "40",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230706": {
   "id": 230706,
