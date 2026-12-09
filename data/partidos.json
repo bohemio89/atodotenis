@@ -40916,7 +40916,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-09T18:45:37.645Z",
   "torneoClave": "challenger|Copenhagen (Denmark)",
@@ -41476,7 +41476,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T18:45:37.646Z",
+  "visto": "2026-12-09T19:24:47.973Z",
   "torneoClave": "challenger|Copenhagen (Denmark)",
   "tier": "challenger_50",
   "importante": false,
@@ -41484,8 +41484,8 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T18:45:05.544834Z",
-   "age_seconds": 31,
+   "accepted_at": "2026-12-09T19:24:24.272146Z",
+   "age_seconds": 23,
    "changing_sources_count": 2,
    "corroborated": true,
    "corroborated_age_seconds": 4,
@@ -41496,32 +41496,34 @@
    },
    "games": [
     [
-     2
+     7,
+     1
     ],
     [
-     3
+     5,
+     2
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "40",
+    "40"
    ],
-   "received_at": "2026-12-09T18:45:04.863407Z",
-   "sequence": 26,
+   "received_at": "2026-12-09T19:24:23.420281Z",
+   "sequence": 88,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-09T18:45:14.654860Z",
+   "timestamp": "2026-12-09T19:24:33.993645Z",
    "puntos": [
-    "0",
-    "0"
+    "40",
+    "40"
    ],
    "saca": 1
   },
@@ -45725,7 +45727,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T18:45:37.646Z",
+  "visto": "2026-12-09T19:24:47.973Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -45733,11 +45735,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T18:45:26.309051Z",
-   "age_seconds": 11,
+   "accepted_at": "2026-12-09T19:24:34.963530Z",
+   "age_seconds": 12,
    "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -45745,34 +45747,36 @@
    },
    "games": [
     [
-     4
+     7,
+     1
     ],
     [
-     3
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 12,
    "origin": "observed",
    "points": [
     "0",
-    "0"
+    "30"
    ],
-   "received_at": "2026-12-09T18:45:23.810082Z",
-   "sequence": 30,
-   "server": 2,
+   "received_at": "2026-12-09T19:24:34.187779Z",
+   "sequence": 77,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-09T18:45:36.462383Z",
+   "timestamp": "2026-12-09T19:24:34.963527Z",
    "puntos": [
     "0",
-    "0"
+    "30"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -46288,7 +46292,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T18:45:37.646Z",
+  "visto": "2026-12-09T19:24:47.973Z",
   "torneoClave": "challenger|Rio de Janeiro",
   "tier": "challenger_50",
   "importante": false,
@@ -46296,44 +46300,48 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T18:45:11.591445Z",
-   "age_seconds": 25,
+   "accepted_at": "2026-12-09T19:23:11.809832Z",
+   "age_seconds": 96,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
-   "deciding_match_tiebreak_next": false,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": true,
    "deciding_set": {
     "basis": "inferred",
     "rule": "match_tiebreak"
    },
    "games": [
     [
-     5
+     6,
+     3,
+     0
     ],
     [
-     1
+     1,
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "30",
-    "30"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-09T18:45:10.926601Z",
-   "sequence": 41,
+   "received_at": "2026-12-09T19:23:11.298910Z",
+   "sequence": 90,
    "server": 1,
    "sets": [
-    0,
-    0
+    1,
+    1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-09T18:45:35.223525Z",
+   "timestamp": "2026-12-09T19:24:44.895321Z",
    "puntos": [
-    "30",
-    "30"
+    "0",
+    "0"
    ],
    "saca": 1
   },
@@ -50078,7 +50086,7 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-09T18:50:00Z",
+  "horario": "2026-12-09T18:45:00Z",
   "j1": {
    "id": 437,
    "nombre": "Alan Magadan",
@@ -50094,7 +50102,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T18:45:37.646Z",
+  "visto": "2026-12-09T19:24:47.973Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -50102,11 +50110,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T18:45:23.230126Z",
-   "age_seconds": 14,
+   "accepted_at": "2026-12-09T19:24:36.747471Z",
+   "age_seconds": 11,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 2,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -50114,34 +50122,36 @@
    },
    "games": [
     [
-     2
+     4,
+     1
     ],
     [
-     2
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "40",
+    "AD"
    ],
-   "received_at": "2026-12-09T18:45:21.134770Z",
-   "sequence": 29,
-   "server": 2,
+   "received_at": "2026-12-09T19:24:36.179014Z",
+   "sequence": 84,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-09T18:45:36.484589Z",
+   "timestamp": "2026-12-09T19:24:36.747466Z",
    "puntos": [
-    "30",
-    "40"
+    "40",
+    "AD"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -55775,7 +55785,7 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-09T18:35:00Z",
+  "horario": "2026-12-09T18:40:00Z",
   "j1": {
    "id": 173,
    "nombre": "Darwin Blanch",
@@ -55791,7 +55801,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T18:45:37.646Z",
+  "visto": "2026-12-09T19:24:47.973Z",
   "torneoClave": "atp|Next Gen Finals - Reggio Calabria",
   "tier": "next_gen_finals",
   "importante": true,
@@ -55799,11 +55809,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T18:45:07.830411Z",
-   "age_seconds": 29,
+   "accepted_at": "2026-12-09T19:23:32.619202Z",
+   "age_seconds": 75,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -55811,34 +55821,38 @@
    },
    "games": [
     [
+     2,
+     4,
      0
     ],
     [
-     1
+     4,
+     2,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-09T18:45:07.212537Z",
-   "sequence": 11,
-   "server": 1,
+   "received_at": "2026-12-09T19:23:32.163657Z",
+   "sequence": 76,
+   "server": 2,
    "sets": [
-    0,
-    0
+    1,
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-09T18:45:25.917521Z",
+   "timestamp": "2026-12-09T19:24:40.072920Z",
    "puntos": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -61122,7 +61136,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T18:45:37.646Z",
+  "visto": "2026-12-09T19:24:47.973Z",
   "torneoClave": "challenger|Rio De Janeiro (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -61130,8 +61144,8 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T18:45:22.870700Z",
-   "age_seconds": 14,
+   "accepted_at": "2026-12-09T19:24:25.645673Z",
+   "age_seconds": 22,
    "changing_sources_count": 2,
    "corroborated": true,
    "corroborated_age_seconds": 4,
@@ -61142,34 +61156,36 @@
    },
    "games": [
     [
-     3
+     4,
+     2
     ],
     [
-     4
+     6,
+     2
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
-    "40",
-    "40"
+    "15",
+    "15"
    ],
-   "received_at": "2026-12-09T18:45:22.566951Z",
-   "sequence": 55,
-   "server": 2,
+   "received_at": "2026-12-09T19:24:25.137978Z",
+   "sequence": 105,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-09T18:45:31.477298Z",
+   "timestamp": "2026-12-09T19:24:34.965933Z",
    "puntos": [
-    "40",
-    "40"
+    "15",
+    "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
