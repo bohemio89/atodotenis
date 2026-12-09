@@ -62663,7 +62663,7 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-09T06:50:00Z",
+  "horario": "2026-12-09T06:55:00Z",
   "j1": {
    "id": 1671,
    "nombre": "Luca Castelnuovo / Yu-Hsiou Hsu",
@@ -62687,7 +62687,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T07:00:46.407Z",
+  "visto": "2026-12-09T07:45:27.120Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -62695,9 +62695,9 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T07:00:30.044384Z",
-   "age_seconds": 16,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-09T07:45:24.735685Z",
+   "age_seconds": 2,
+   "changing_sources_count": 2,
    "corroborated": false,
    "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
@@ -62707,34 +62707,36 @@
    },
    "games": [
     [
-     0
+     6,
+     2
     ],
     [
-     1
+     4,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-09T07:00:29.774228Z",
-   "sequence": 3,
-   "server": 1,
+   "received_at": "2026-12-09T07:45:12.537776Z",
+   "sequence": 88,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 1,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-09T07:00:40.694448Z",
+   "timestamp": "2026-12-09T07:45:24.735681Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -62935,7 +62937,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T07:00:46.407Z",
+  "visto": "2026-12-09T07:45:27.120Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -62943,44 +62945,48 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T07:00:44.673614Z",
-   "age_seconds": 1,
+   "accepted_at": "2026-12-09T07:44:47.800830Z",
+   "age_seconds": 39,
    "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
-   "deciding_match_tiebreak_next": false,
+   "corroborated": true,
+   "corroborated_age_seconds": 10,
+   "deciding_match_tiebreak_next": true,
    "deciding_set": {
     "basis": "inferred",
     "rule": "match_tiebreak"
    },
    "games": [
     [
-     2
+     6,
+     3,
+     0
     ],
     [
+     1,
+     6,
      0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-09T07:00:44.302374Z",
-   "sequence": 19,
+   "received_at": "2026-12-09T07:44:47.449948Z",
+   "sequence": 90,
    "server": 1,
    "sets": [
-    0,
-    0
+    1,
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-09T07:00:44.673608Z",
+   "timestamp": "2026-12-09T07:45:23.691395Z",
    "puntos": [
-    "40",
-    "40"
+    "0",
+    "0"
    ],
    "saca": 1
   },
@@ -63056,7 +63062,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-09T07:00:46.406Z",
   "torneoClave": "challenger|Nonthaburi 3",
@@ -73778,7 +73784,7 @@
    "ranking": 984
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-09T07:00:46.649Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
