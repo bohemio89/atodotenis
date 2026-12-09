@@ -62656,27 +62656,27 @@
  },
  "229030": {
   "id": 229030,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Nonthaburi 3",
   "ronda": "Nonthaburi 3 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-09T06:30:00Z",
+  "horario": "2026-12-09T06:50:00Z",
   "j1": {
    "id": 1671,
-   "nombre": "Castelnuovo/ Hsu",
+   "nombre": "Luca Castelnuovo / Yu-Hsiou Hsu",
    "pais": null,
    "ranking": null,
    "paises": [
     "sui",
-    null
+    "tai"
    ]
   },
   "j2": {
    "id": 48464,
-   "nombre": "Delage/ Simundza",
+   "nombre": "Delage / Simundza",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -62685,12 +62685,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T03:45:33.716Z",
+  "visto": "2026-12-09T07:00:46.407Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7780",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-09T07:00:30.044384Z",
+   "age_seconds": 16,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-09T07:00:29.774228Z",
+   "sequence": 3,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 1,
+   "stale": false,
+   "timestamp": "2026-12-09T07:00:40.694448Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229031": {
   "id": 229031,
@@ -62761,7 +62808,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-09T06:15:26.866Z",
   "torneoClave": "challenger|Nonthaburi 3, Thailand, Doubles",
@@ -62857,41 +62904,88 @@
  },
  "229034": {
   "id": 229034,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Nonthaburi 3",
   "ronda": "Nonthaburi 3 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-09T06:30:00Z",
+  "horario": "2026-12-09T06:55:00Z",
   "j1": {
    "id": 16252,
-   "nombre": "Lock/ Santillan",
+   "nombre": "Akira Santillan / Lock",
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
-    "jpn"
+    "jpn",
+    null
    ]
   },
   "j2": {
    "id": 28267,
-   "nombre": "Masabayashi/ Matsuda",
+   "nombre": "Matsuda / Tomohiro Masabayashi",
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
-    "jpn"
+    "jpn",
+    null
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T03:45:33.716Z",
+  "visto": "2026-12-09T07:00:46.407Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7780",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-09T07:00:44.673614Z",
+   "age_seconds": 1,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "40",
+    "40"
+   ],
+   "received_at": "2026-12-09T07:00:44.302374Z",
+   "sequence": 19,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-09T07:00:44.673608Z",
+   "puntos": [
+    "40",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229035": {
   "id": 229035,
@@ -62933,17 +63027,17 @@
  },
  "229036": {
   "id": 229036,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Nonthaburi 3",
   "ronda": "Nonthaburi 3 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-09T05:00:00Z",
+  "horario": "2026-12-09T06:35:00Z",
   "j1": {
    "id": 48472,
-   "nombre": "Congcar/ Srisen",
+   "nombre": "Congcar / Tri Srisen",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -62953,7 +63047,7 @@
   },
   "j2": {
    "id": 48473,
-   "nombre": "Demin/ Lomakin",
+   "nombre": "Demin / Lomakin",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -62962,12 +63056,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T03:45:33.716Z",
+  "visto": "2026-12-09T07:00:46.406Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7780",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-09T07:00:39.131497Z",
+   "age_seconds": 7,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "0",
+    "15"
+   ],
+   "received_at": "2026-12-09T07:00:38.823447Z",
+   "sequence": 46,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-09T07:00:39.131495Z",
+   "puntos": [
+    "0",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "229037": {
   "id": 229037,
@@ -73637,9 +73778,9 @@
    "ranking": 984
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-09T05:00:42.641Z",
+  "visto": "2026-12-09T07:00:46.649Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -73648,10 +73789,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-08T21:56:33.513406Z",
-   "age_seconds": 25449,
+   "age_seconds": 32653,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 10664,
+   "corroborated_age_seconds": 17868,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73666,7 +73807,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 9420,
+   "observed_age_seconds": 16624,
    "origin": "observed",
    "points": [
     "30",
@@ -82064,7 +82205,7 @@
    "ranking": 790
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-09T06:15:26.866Z",
   "torneoClave": "challenger|Nonthaburi 3, Thailand",
