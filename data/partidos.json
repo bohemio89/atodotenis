@@ -58874,7 +58874,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T16:00:48.273Z",
+  "visto": "2026-12-10T16:30:54.754Z",
   "torneoClave": "challenger|Copenhagen (Denmark)",
   "tier": "challenger_50",
   "importante": false,
@@ -58882,11 +58882,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-10T16:00:31.841046Z",
-   "age_seconds": 16,
+   "accepted_at": "2026-12-10T16:30:45.733425Z",
+   "age_seconds": 8,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 7,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -58894,32 +58894,34 @@
    },
    "games": [
     [
+     6,
      2
     ],
     [
+     0,
      0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 7,
    "origin": "observed",
    "points": [
-    "40",
-    "AD"
+    "30",
+    "30"
    ],
-   "received_at": "2026-12-10T16:00:31.537923Z",
-   "sequence": 26,
+   "received_at": "2026-12-10T16:30:45.430212Z",
+   "sequence": 66,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-10T16:00:40.754818Z",
+   "timestamp": "2026-12-10T16:30:45.733424Z",
    "puntos": [
-    "40",
-    "AD"
+    "30",
+    "30"
    ],
    "saca": 2
   },
@@ -59180,7 +59182,7 @@
  },
  "230694": {
   "id": 230694,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Trnava 2 (Slovakia)",
   "ronda": "Trnava 2 - Quarter-finals",
   "rondaCod": "QF",
@@ -59211,7 +59213,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T16:00:48.272Z",
+  "visto": "2026-12-10T16:30:54.754Z",
   "torneoClave": "challenger|Trnava 2 (Slovakia)",
   "tier": "challenger_50",
   "importante": false,
@@ -59219,8 +59221,8 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-10T16:00:27.288596Z",
-   "age_seconds": 20,
+   "accepted_at": "2026-12-10T16:30:51.722244Z",
+   "age_seconds": 2,
    "changing_sources_count": 2,
    "corroborated": true,
    "corroborated_age_seconds": 1,
@@ -59231,32 +59233,34 @@
    },
    "games": [
     [
-     3
+     6,
+     2
     ],
     [
-     3
+     4,
+     2
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "0",
+    "15"
    ],
-   "received_at": "2026-12-10T16:00:22.792833Z",
-   "sequence": 40,
+   "received_at": "2026-12-10T16:30:47.931681Z",
+   "sequence": 89,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-10T16:00:27.288594Z",
+   "timestamp": "2026-12-10T16:30:51.722242Z",
    "puntos": [
-    "30",
-    "40"
+    "0",
+    "15"
    ],
    "saca": 2
   },
@@ -60313,32 +60317,79 @@
  "230829": {
   "id": 230829,
   "tour": "challenger",
-  "torneo": "La Paz (Bolivia) - Qualification",
+  "torneo": "La Paz (Bolivia)",
   "ronda": "La Paz - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-10T16:05:00Z",
+  "horario": "2026-12-10T16:10:00Z",
   "j1": {
-   "id": 16696,
-   "nombre": "N. Hollender",
-   "pais": "arg",
-   "ranking": null
-  },
-  "j2": {
    "id": 434,
    "nombre": "Mateus Alves",
    "pais": "bra",
    "ranking": 412
   },
+  "j2": {
+   "id": 16696,
+   "nombre": "Nicolas Hollender",
+   "pais": "arg",
+   "ranking": 1471
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T16:00:48.273Z",
-  "torneoClave": "challenger|La Paz (Bolivia) - Qualification",
+  "visto": "2026-12-10T16:30:54.754Z",
+  "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14931",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-10T16:30:10.043618Z",
+   "age_seconds": 44,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 7,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-10T16:30:09.323044Z",
+   "sequence": 34,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-10T16:30:20.872335Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230830": {
   "id": 230830,
@@ -60738,32 +60789,79 @@
  "230857": {
   "id": 230857,
   "tour": "challenger",
-  "torneo": "La Paz (Bolivia) - Qualification",
+  "torneo": "La Paz (Bolivia)",
   "ronda": "La Paz - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-10T16:05:00Z",
+  "horario": "2026-12-10T16:10:00Z",
   "j1": {
-   "id": 1649,
-   "nombre": "K. Chopra",
-   "pais": "usa",
-   "ranking": null
-  },
-  "j2": {
    "id": 345,
    "nombre": "Luciano Emanuel Ambrogi",
    "pais": "arg",
-   "ranking": 347
+   "ranking": 341
+  },
+  "j2": {
+   "id": 1649,
+   "nombre": "Keshav Chopra",
+   "pais": "usa",
+   "ranking": 664
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T16:00:48.273Z",
-  "torneoClave": "challenger|La Paz (Bolivia) - Qualification",
+  "visto": "2026-12-10T16:30:54.754Z",
+  "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14931",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-10T16:30:07.007629Z",
+   "age_seconds": 47,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "15",
+    "0"
+   ],
+   "received_at": "2026-12-10T16:30:06.628700Z",
+   "sequence": 25,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-10T16:30:40.755478Z",
+   "puntos": [
+    "15",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230858": {
   "id": 230858,
@@ -60929,7 +61027,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T16:00:48.273Z",
+  "visto": "2026-12-10T16:30:54.754Z",
   "torneoClave": "challenger|Rio De Janeiro (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -60937,9 +61035,9 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-10T16:00:46.909950Z",
-   "age_seconds": 0,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-10T16:30:36.147498Z",
+   "age_seconds": 18,
+   "changing_sources_count": 2,
    "corroborated": true,
    "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
@@ -60950,22 +61048,22 @@
    "games": [
     [
      6,
-     2
+     3
     ],
     [
      3,
-     1
+     2
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "AD",
+    "40"
    ],
-   "received_at": "2026-12-10T16:00:46.524354Z",
-   "sequence": 93,
+   "received_at": "2026-12-10T16:30:35.936446Z",
+   "sequence": 132,
    "server": 1,
    "sets": [
     1,
@@ -60973,10 +61071,10 @@
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-10T16:00:46.909943Z",
+   "timestamp": "2026-12-10T16:30:45.757383Z",
    "puntos": [
-    "0",
-    "0"
+    "AD",
+    "40"
    ],
    "saca": 1
   },
@@ -62615,17 +62713,27 @@
  },
  "231143": {
   "id": 231143,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Trnava 2 (Slovakia)",
   "ronda": "Trnava 2 - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-10T15:55:00Z",
+  "horario": "2026-12-10T16:05:00Z",
   "j1": {
+   "id": 17593,
+   "nombre": "Lukas Pokorny / Molchanov",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "svk",
+    "ukr"
+   ]
+  },
+  "j2": {
    "id": 47516,
-   "nombre": "Papa/ Vasa",
+   "nombre": "Christopher Papa / Vasa",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -62633,23 +62741,60 @@
     "fin"
    ]
   },
-  "j2": {
-   "id": 17593,
-   "nombre": "Molchanov/ Pokorny",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "ukr",
-    "svk"
-   ]
-  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T16:00:48.273Z",
+  "visto": "2026-12-10T16:30:54.754Z",
   "torneoClave": "challenger|Trnava 2 (Slovakia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14927",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-10T16:30:51.089836Z",
+   "age_seconds": 3,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     5
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "15",
+    "0"
+   ],
+   "received_at": "2026-12-10T16:30:47.931681Z",
+   "sequence": 24,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-10T16:30:51.089833Z",
+   "puntos": [
+    "15",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231144": {
   "id": 231144,
@@ -62916,7 +63061,7 @@
  },
  "231192": {
   "id": 231192,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Copenhagen (Denmark)",
   "ronda": "Copenhagen - Quarter-finals",
   "rondaCod": "QF",
@@ -62947,7 +63092,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T16:00:48.273Z",
+  "visto": "2026-12-10T16:30:54.754Z",
   "torneoClave": "challenger|Copenhagen (Denmark)",
   "tier": "challenger_50",
   "importante": false,
@@ -62955,11 +63100,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-10T15:59:29.135550Z",
-   "age_seconds": 78,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-10T16:30:32.165566Z",
+   "age_seconds": 22,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -62968,22 +63113,22 @@
    "games": [
     [
      3,
-     0
+     4
     ],
     [
      6,
-     0
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "15",
+    "15"
    ],
-   "received_at": "2026-12-10T15:59:28.852888Z",
-   "sequence": 56,
+   "received_at": "2026-12-10T16:30:31.985572Z",
+   "sequence": 106,
    "server": 1,
    "sets": [
     0,
@@ -62991,10 +63136,10 @@
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-10T16:00:44.209137Z",
+   "timestamp": "2026-12-10T16:30:47.758210Z",
    "puntos": [
-    "0",
-    "0"
+    "15",
+    "15"
    ],
    "saca": 1
   },
