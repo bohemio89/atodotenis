@@ -57876,9 +57876,9 @@
    "ranking": 626
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-10T05:45:36.641Z",
+  "visto": "2026-12-10T06:30:37.264Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -57886,11 +57886,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-10T05:45:29.674014Z",
-   "age_seconds": 4,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "accepted_at": "2026-12-10T06:24:25.388611Z",
+   "age_seconds": 371,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -57900,39 +57900,39 @@
     [
      3,
      6,
-     1
+     4
     ],
     [
      6,
      2,
-     0
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 362,
    "origin": "observed",
    "points": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-10T05:45:27.258178Z",
-   "sequence": 120,
-   "server": 2,
+   "received_at": "2026-12-10T06:24:25.253930Z",
+   "sequence": 170,
+   "server": 1,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-10T05:45:29.674008Z",
+   "timestamp": "2026-12-10T06:24:34.249338Z",
    "puntos": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "230639": {
   "id": 230639,
@@ -57957,7 +57957,7 @@
    "ranking": 229
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-10T05:45:36.641Z",
   "torneoClave": "challenger|Nonthaburi 3",
@@ -58464,26 +58464,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-10T05:40:00Z",
+  "horario": "2026-12-10T06:20:00Z",
   "j1": {
    "id": 70,
    "nombre": "Naoya Honda",
    "pais": "jpn",
-   "ranking": 487
+   "ranking": 492
   },
   "j2": {
    "id": 670,
    "nombre": "Jie Cui",
    "pais": "chn",
-   "ranking": 372
+   "ranking": 374
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T04:15:31.176Z",
+  "visto": "2026-12-10T06:30:37.083Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7778",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-10T06:30:08.901314Z",
+   "age_seconds": 26,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "30",
+    "15"
+   ],
+   "received_at": "2026-12-10T06:30:08.514431Z",
+   "sequence": 20,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-10T06:30:30.826106Z",
+   "puntos": [
+    "30",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230666": {
   "id": 230666,
