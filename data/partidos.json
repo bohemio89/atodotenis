@@ -58480,7 +58480,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T06:30:37.083Z",
+  "visto": "2026-12-10T07:00:43.655Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -58488,11 +58488,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-10T06:30:08.901314Z",
-   "age_seconds": 26,
+   "accepted_at": "2026-12-10T06:56:35.764107Z",
+   "age_seconds": 246,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "corroborated_age_seconds": 5,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -58500,32 +58500,34 @@
    },
    "games": [
     [
-     1
+     6,
+     0
     ],
     [
-     2
+     3,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-10T06:30:08.514431Z",
-   "sequence": 20,
+   "received_at": "2026-12-10T06:56:35.664396Z",
+   "sequence": 58,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
-   "stale": false,
-   "timestamp": "2026-12-10T06:30:30.826106Z",
+   "sources_count": 2,
+   "stale": true,
+   "timestamp": "2026-12-10T07:00:38.739019Z",
    "puntos": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
    "saca": 2
   },
@@ -58541,26 +58543,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-10T05:40:00Z",
+  "horario": "2026-12-10T06:40:00Z",
   "j1": {
    "id": 475,
    "nombre": "Kasidit Samrej",
    "pais": "tha",
-   "ranking": 341
+   "ranking": 345
   },
   "j2": {
    "id": 14056,
-   "nombre": "C. Hoole",
+   "nombre": "Casey Hoole",
    "pais": "aus",
-   "ranking": null
+   "ranking": 606
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T04:15:31.176Z",
+  "visto": "2026-12-10T07:00:43.655Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7778",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-10T07:00:37.413536Z",
+   "age_seconds": 5,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "0",
+    "40"
+   ],
+   "received_at": "2026-12-10T07:00:37.252957Z",
+   "sequence": 36,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-10T07:00:37.413533Z",
+   "puntos": [
+    "0",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230672": {
   "id": 230672,
