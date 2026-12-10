@@ -54998,13 +54998,13 @@
  "230149": {
   "id": 230149,
   "tour": "atp",
-  "torneo": "Next Gen Finals - Jeddah",
+  "torneo": "Next Gen Finals - Reggio Calabria",
   "ronda": null,
   "rondaCod": null,
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-10T20:00:00Z",
+  "horario": "2026-12-10T20:45:00Z",
   "j1": {
    "id": 15,
    "nombre": "Martin Landaluce",
@@ -55018,12 +55018,59 @@
    "ranking": 150
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T16:00:48.082Z",
-  "torneoClave": "atp|Next Gen Finals - Jeddah",
-  "tier": null,
-  "importante": true
+  "visto": "2026-12-10T21:00:44.233Z",
+  "torneoClave": "atp|Next Gen Finals - Reggio Calabria",
+  "tier": "next_gen_finals",
+  "importante": true,
+  "torneoId": "2793",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-10T21:00:13.294237Z",
+   "age_seconds": 30,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "40",
+    "30"
+   ],
+   "received_at": "2026-12-10T21:00:12.368550Z",
+   "sequence": 30,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-10T21:00:39.877612Z",
+   "puntos": [
+    "40",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230150": {
   "id": 230150,
@@ -60305,26 +60352,75 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-10T18:00:00Z",
+  "horario": "2026-12-10T20:35:00Z",
   "j1": {
+   "id": 347,
+   "nombre": "Vitor Ceolin Joao Goncalves",
+   "pais": "bra",
+   "ranking": 966
+  },
+  "j2": {
    "id": 555,
    "nombre": "Oriol Roca Batalla",
    "pais": "esp",
-   "ranking": 275
-  },
-  "j2": {
-   "id": 347,
-   "nombre": "V. Goncalves",
-   "pais": "bra",
-   "ranking": null
+   "ranking": 276
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T16:00:48.273Z",
+  "visto": "2026-12-10T21:00:44.233Z",
   "torneoClave": "challenger|Rio De Janeiro (Brazil) - Qualification",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14933",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-10T21:00:00.376571Z",
+   "age_seconds": 43,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1,
+     0
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-10T21:00:00.051590Z",
+   "sequence": 41,
+   "server": 2,
+   "sets": [
+    0,
+    1
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-10T21:00:11.048204Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "230823": {
   "id": 230823,
@@ -63725,7 +63821,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-10T20:30:38.847Z",
   "torneoClave": "challenger|Rio de Janeiro",
@@ -63852,7 +63948,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T20:30:38.847Z",
+  "visto": "2026-12-10T21:00:44.233Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -63860,11 +63956,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-10T20:30:36.887934Z",
-   "age_seconds": 1,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-10T21:00:32.749581Z",
+   "age_seconds": 11,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -63872,34 +63968,36 @@
    },
    "games": [
     [
+     6,
      2
     ],
     [
-     2
+     4,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
     "30",
     "15"
    ],
-   "received_at": "2026-12-10T20:30:36.658446Z",
-   "sequence": 31,
-   "server": 2,
+   "received_at": "2026-12-10T21:00:32.493738Z",
+   "sequence": 79,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-10T20:30:36.887928Z",
+   "timestamp": "2026-12-10T21:00:41.057388Z",
    "puntos": [
     "30",
     "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -63935,7 +64033,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-10T20:30:38.847Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
@@ -63993,17 +64091,17 @@
  },
  "231278": {
   "id": 231278,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "La Paz (Bolivia)",
   "ronda": "La Paz - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-10T20:30:00Z",
+  "horario": "2026-12-10T20:45:00Z",
   "j1": {
    "id": 47533,
-   "nombre": "Agamenone/ Hollender",
+   "nombre": "Agamenone / Hollender",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -64013,7 +64111,7 @@
   },
   "j2": {
    "id": 48507,
-   "nombre": "Matta/ Urrea",
+   "nombre": "Anders Matta / Urrea",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -64022,12 +64120,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-10T16:00:48.272Z",
+  "visto": "2026-12-10T21:00:44.233Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14931",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-10T21:00:07.191577Z",
+   "age_seconds": 36,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "15",
+    "15"
+   ],
+   "received_at": "2026-12-10T21:00:05.628373Z",
+   "sequence": 25,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-10T21:00:40.376216Z",
+   "puntos": [
+    "15",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231330": {
   "id": 231330,
