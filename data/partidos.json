@@ -47383,7 +47383,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-09T16:00:48.207Z",
+  "visto": "2026-12-10T02:30:42.207Z",
   "torneoClave": "challenger|Trnava 2 (Slovakia)",
   "tier": "challenger_50",
   "importante": false,
@@ -47391,11 +47391,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-09T12:30:02.994216Z",
-   "age_seconds": 45,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-09T12:32:51.489696Z",
+   "age_seconds": 50270,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 8,
+   "corroborated_age_seconds": 50261,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -47405,7 +47405,7 @@
     [
      4,
      6,
-     6
+     7
     ],
     [
      6,
@@ -47413,31 +47413,44 @@
      6
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 8,
+   "is_tiebreak": false,
+   "observed_age_seconds": 50261,
    "origin": "observed",
    "points": [
-    "5",
-    "4"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-09T12:30:01.315677Z",
-   "sequence": 210,
+   "received_at": "2026-12-09T12:32:29.835246Z",
+   "sequence": 212,
    "server": 1,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-09T12:30:29.591713Z",
+   "tiebreaks": [
+    null,
+    null,
+    {
+     "p1": 7,
+     "p2": 4
+    }
+   ],
+   "tiebreaks_source": [
+    null,
+    null,
+    "summary"
+   ],
+   "timestamp": "2026-12-09T12:32:51.489694Z",
    "puntos": [
-    "5",
-    "4"
+    "0",
+    "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "229285": {
   "id": 229285,
