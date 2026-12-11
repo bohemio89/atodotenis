@@ -54577,7 +54577,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-11T21:00:52.034Z",
+  "visto": "2026-12-11T21:45:32.459Z",
   "torneoClave": "atp|Next Gen Finals - Reggio Calabria",
   "tier": "next_gen_finals",
   "importante": true,
@@ -54585,11 +54585,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-11T20:59:50.245425Z",
-   "age_seconds": 59,
+   "accepted_at": "2026-12-11T21:44:56.879854Z",
+   "age_seconds": 34,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -54598,30 +54598,34 @@
    "games": [
     [
      4,
-     2
+     2,
+     4,
+     1
     ],
     [
      1,
-     3
+     4,
+     3,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-11T20:59:49.815500Z",
-   "sequence": 51,
+   "received_at": "2026-12-11T21:44:56.629473Z",
+   "sequence": 104,
    "server": 2,
    "sets": [
-    1,
-    0
+    2,
+    1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-11T21:00:30.963943Z",
+   "timestamp": "2026-12-11T21:44:56.879847Z",
    "puntos": [
     "0",
     "0"
@@ -64401,7 +64405,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-11T21:00:52.034Z",
+  "visto": "2026-12-11T21:45:32.459Z",
   "torneoClave": "challenger|Rio De Janeiro (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -64409,8 +64413,8 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-11T21:00:11.596665Z",
-   "age_seconds": 38,
+   "accepted_at": "2026-12-11T21:45:19.653199Z",
+   "age_seconds": 11,
    "changing_sources_count": 1,
    "corroborated": true,
    "corroborated_age_seconds": 1,
@@ -64422,11 +64426,11 @@
    "games": [
     [
      6,
-     1
+     5
     ],
     [
      7,
-     1
+     5
     ]
    ],
    "is_tiebreak": false,
@@ -64436,8 +64440,8 @@
     "0",
     "0"
    ],
-   "received_at": "2026-12-11T21:00:11.380949Z",
-   "sequence": 130,
+   "received_at": "2026-12-11T21:45:19.529587Z",
+   "sequence": 188,
    "server": 1,
    "sets": [
     0,
@@ -64445,7 +64449,7 @@
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-11T21:00:46.516678Z",
+   "timestamp": "2026-12-11T21:45:28.200696Z",
    "puntos": [
     "0",
     "0"
@@ -66739,7 +66743,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-11T21:00:52.034Z",
+  "visto": "2026-12-11T21:45:32.459Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -66747,48 +66751,50 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-11T21:00:45.832881Z",
-   "age_seconds": 4,
-   "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
-   "deciding_match_tiebreak_next": false,
+   "accepted_at": "2026-12-11T21:36:51.545425Z",
+   "age_seconds": 519,
+   "changing_sources_count": 0,
+   "corroborated": true,
+   "corroborated_age_seconds": 170,
+   "deciding_match_tiebreak_next": true,
    "deciding_set": {
-    "basis": "inferred",
+    "basis": "confirmed",
     "rule": "match_tiebreak"
    },
    "games": [
     [
      6,
-     2
+     6,
+     0
     ],
     [
      4,
-     2
+     7,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "15",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-11T21:00:45.534421Z",
-   "sequence": 77,
-   "server": 2,
+   "received_at": "2026-12-11T21:36:46.927089Z",
+   "sequence": 134,
+   "server": 1,
    "sets": [
     1,
-    0
+    1
    ],
-   "sources_count": 2,
-   "stale": false,
-   "timestamp": "2026-12-11T21:00:45.832877Z",
+   "sources_count": 1,
+   "stale": true,
+   "timestamp": "2026-12-11T21:45:24.515497Z",
    "puntos": [
-    "15",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -66824,7 +66830,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-11T21:00:52.034Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
