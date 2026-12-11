@@ -61356,9 +61356,9 @@
    "ranking": 413
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-11T05:30:35.662Z",
+  "visto": "2026-12-11T10:15:28.134Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -61366,11 +61366,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-11T05:30:08.445015Z",
-   "age_seconds": 26,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 8,
+   "accepted_at": "2026-12-11T05:40:32.993642Z",
+   "age_seconds": 16495,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -61379,7 +61379,7 @@
    "games": [
     [
      6,
-     4
+     7
     ],
     [
      3,
@@ -61387,30 +61387,30 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 16495,
    "origin": "observed",
    "points": [
-    "15",
-    "30"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-11T05:30:08.372800Z",
-   "sequence": 98,
-   "server": 1,
+   "received_at": "2026-12-11T05:40:32.548177Z",
+   "sequence": 112,
+   "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-11T05:30:32.817387Z",
+   "timestamp": "2026-12-11T05:40:32.993637Z",
    "puntos": [
-    "15",
-    "30"
+    "0",
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "230988": {
   "id": 230988,
@@ -62551,32 +62551,79 @@
  "231081": {
   "id": 231081,
   "tour": "challenger",
-  "torneo": "Trnava 2 (Slovakia) - Qualification",
+  "torneo": "Trnava 2 (Slovakia)",
   "ronda": "Trnava 2 - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-11T10:00:00Z",
+  "horario": "2026-12-11T10:05:00Z",
   "j1": {
    "id": 320,
-   "nombre": "M. Karol",
+   "nombre": "Milos Karol",
    "pais": "svk",
-   "ranking": null
+   "ranking": 619
   },
   "j2": {
    "id": 1245,
-   "nombre": "O. Paldanius",
+   "nombre": "Oskari Paldanius",
    "pais": "fin",
-   "ranking": null
+   "ranking": 600
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-11T04:45:30.082Z",
-  "torneoClave": "challenger|Trnava 2 (Slovakia) - Qualification",
+  "visto": "2026-12-11T10:15:28.010Z",
+  "torneoClave": "challenger|Trnava 2 (Slovakia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14927",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-11T10:14:51.268422Z",
+   "age_seconds": 36,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "40",
+    "15"
+   ],
+   "received_at": "2026-12-11T10:14:50.602032Z",
+   "sequence": 6,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-11T10:15:11.281748Z",
+   "puntos": [
+    "40",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231105": {
   "id": 231105,
@@ -62838,32 +62885,79 @@
  "231111": {
   "id": 231111,
   "tour": "challenger",
-  "torneo": "Monastir 3 (Tunisia) - Qualification",
+  "torneo": "Monastir 3 (Tunisia)",
   "ronda": "Monastir 3 - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-11T10:00:00Z",
+  "horario": "2026-12-11T10:05:00Z",
   "j1": {
+   "id": 516,
+   "nombre": "Tiago Pereira",
+   "pais": "por",
+   "ranking": 340
+  },
+  "j2": {
    "id": 1096,
    "nombre": "Felix Balshaw",
    "pais": "fra",
    "ranking": 174
   },
-  "j2": {
-   "id": 516,
-   "nombre": "Tiago Pereira",
-   "pais": "por",
-   "ranking": 336
-  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-11T04:45:30.082Z",
-  "torneoClave": "challenger|Monastir 3 (Tunisia) - Qualification",
+  "visto": "2026-12-11T10:15:28.010Z",
+  "torneoClave": "challenger|Monastir 3 (Tunisia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14926",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-11T10:15:13.041071Z",
+   "age_seconds": 14,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "30",
+    "40"
+   ],
+   "received_at": "2026-12-11T10:15:12.740338Z",
+   "sequence": 13,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-11T10:15:25.061082Z",
+   "puntos": [
+    "30",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231112": {
   "id": 231112,
@@ -62898,32 +62992,79 @@
  "231113": {
   "id": 231113,
   "tour": "challenger",
-  "torneo": "Trnava 2 (Slovakia) - Qualification",
+  "torneo": "Trnava 2 (Slovakia)",
   "ronda": "Trnava 2 - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-11T10:00:00Z",
+  "horario": "2026-12-11T10:05:00Z",
   "j1": {
-   "id": 574,
-   "nombre": "Ivan Ivanov",
-   "pais": "bul",
-   "ranking": 458
-  },
-  "j2": {
    "id": 562,
    "nombre": "Petr Brunclik",
    "pais": "cze",
-   "ranking": 556
+   "ranking": 545
+  },
+  "j2": {
+   "id": 574,
+   "nombre": "Ivan Ivanov",
+   "pais": "bul",
+   "ranking": 427
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-11T04:45:30.083Z",
-  "torneoClave": "challenger|Trnava 2 (Slovakia) - Qualification",
+  "visto": "2026-12-11T10:15:28.010Z",
+  "torneoClave": "challenger|Trnava 2 (Slovakia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14927",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-11T10:15:13.685943Z",
+   "age_seconds": 13,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-11T10:15:13.315835Z",
+   "sequence": 7,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-11T10:15:24.390460Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231140": {
   "id": 231140,
@@ -64345,21 +64486,21 @@
    "ranking": 626
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-11T07:00:39.649Z",
+  "visto": "2026-12-11T10:15:28.084Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "7778",
   "cubierto": false,
-  "resultado": null,
+  "resultado": "retired",
   "score": {
-   "accepted_at": "2026-12-11T07:00:21.972815Z",
-   "age_seconds": 17,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-11T07:10:34.712964Z",
+   "age_seconds": 11093,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "corroborated_age_seconds": 10858,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -64368,38 +64509,38 @@
    "games": [
     [
      6,
-     1
+     2
     ],
     [
      4,
-     1
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 10858,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-11T07:00:21.724485Z",
-   "sequence": 74,
+   "received_at": "2026-12-11T07:10:34.522714Z",
+   "sequence": 93,
    "server": 2,
    "sets": [
     1,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-11T07:00:21.972814Z",
+   "timestamp": "2026-12-11T07:10:34.712961Z",
    "puntos": [
     "0",
     "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "231352": {
   "id": 231352,
@@ -64600,7 +64741,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-11T09:30:49.928Z",
+  "visto": "2026-12-11T10:15:28.009Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -64608,11 +64749,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-11T09:30:21.072115Z",
-   "age_seconds": 28,
+   "accepted_at": "2026-12-11T10:15:08.151652Z",
+   "age_seconds": 19,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -64620,34 +64761,36 @@
    },
    "games": [
     [
+     7,
      5
     ],
     [
-     5
+     5,
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "15",
+    "40",
     "15"
    ],
-   "received_at": "2026-12-11T09:30:20.918454Z",
-   "sequence": 58,
-   "server": 2,
+   "received_at": "2026-12-11T10:15:07.931552Z",
+   "sequence": 117,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-11T09:30:45.963388Z",
+   "timestamp": "2026-12-11T10:15:24.966352Z",
    "puntos": [
-    "15",
+    "40",
     "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -64655,32 +64798,79 @@
  "231384": {
   "id": 231384,
   "tour": "challenger",
-  "torneo": "Monastir 3 (Tunisia) - Qualification",
+  "torneo": "Monastir 3 (Tunisia)",
   "ronda": "Monastir 3 - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-11T10:00:00Z",
+  "horario": "2026-12-11T10:05:00Z",
   "j1": {
-   "id": 1256,
-   "nombre": "Aziz Ouakaa",
-   "pais": "tun",
-   "ranking": 474
-  },
-  "j2": {
    "id": 415,
    "nombre": "Roberto Carballes Baena",
    "pais": "esp",
-   "ranking": 267
+   "ranking": 272
+  },
+  "j2": {
+   "id": 1256,
+   "nombre": "Aziz Ouakaa",
+   "pais": "tun",
+   "ranking": 478
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-11T04:45:30.083Z",
-  "torneoClave": "challenger|Monastir 3 (Tunisia) - Qualification",
+  "visto": "2026-12-11T10:15:28.010Z",
+  "torneoClave": "challenger|Monastir 3 (Tunisia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14926",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-11T10:15:19.048891Z",
+   "age_seconds": 8,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 7,
+   "origin": "observed",
+   "points": [
+    "15",
+    "15"
+   ],
+   "received_at": "2026-12-11T10:15:18.403213Z",
+   "sequence": 12,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-11T10:15:19.048888Z",
+   "puntos": [
+    "15",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231388": {
   "id": 231388,
