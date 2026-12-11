@@ -64511,7 +64511,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-11T07:30:41.571Z",
   "torneoClave": "challenger|Nonthaburi 3",
@@ -64569,27 +64569,17 @@
  },
  "231383": {
   "id": 231383,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Nonthaburi 3",
   "ronda": "Nonthaburi 3 - Semi-finals",
   "rondaCod": "SF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-11T08:30:00Z",
+  "horario": "2026-12-11T07:45:00Z",
   "j1": {
-   "id": 48470,
-   "nombre": "Jones/ Padgham",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    null,
-    "aus"
-   ]
-  },
-  "j2": {
    "id": 48466,
-   "nombre": "Isaro/ Sornlaksup",
+   "nombre": "Pruchya Isaro / Sornlaksup",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -64597,13 +64587,70 @@
     "tha"
    ]
   },
+  "j2": {
+   "id": 48470,
+   "nombre": "Jones / Padgham",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "aus"
+   ]
+  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-11T04:45:30.083Z",
+  "visto": "2026-12-11T08:15:30.598Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "7780",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-11T08:13:35.018346Z",
+   "age_seconds": 113,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 39,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-11T08:13:34.405644Z",
+   "sequence": 39,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-11T08:15:22.501727Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231384": {
   "id": 231384,
