@@ -7099,7 +7099,7 @@
    "ranking": null,
    "paises": [
     "ita",
-    "chi"
+    null
    ]
   },
   "dobles": true,
@@ -7534,7 +7534,7 @@
    "ranking": null,
    "paises": [
     "chi",
-    "chi"
+    null
    ]
   },
   "dobles": true,
@@ -29813,7 +29813,7 @@
    "ranking": null,
    "paises": [
     "ita",
-    "chi"
+    null
    ]
   },
   "dobles": true,
@@ -30342,7 +30342,7 @@
    "ranking": null,
    "paises": [
     "chi",
-    "chi"
+    null
    ]
   },
   "dobles": true,
@@ -44452,7 +44452,7 @@
    "ranking": null,
    "paises": [
     null,
-    "chi"
+    null
    ]
   },
   "dobles": true,
@@ -55614,7 +55614,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-08T21:45:41.115Z",
+  "visto": "2026-12-12T04:00:55.268Z",
   "torneoClave": "challenger|Monastir 3 (Tunisia)",
   "tier": "challenger_50",
   "importante": false,
@@ -55622,11 +55622,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T16:00:13.807216Z",
-   "age_seconds": 26,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "accepted_at": "2026-12-08T16:01:49.480457Z",
+   "age_seconds": 302345,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -55635,7 +55635,7 @@
    "games": [
     [
      6,
-     5
+     6
     ],
     [
      2,
@@ -55643,30 +55643,30 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 302345,
    "origin": "observed",
    "points": [
     "40",
-    "0"
+    "40"
    ],
-   "received_at": "2026-12-08T16:00:12.990523Z",
-   "sequence": 123,
-   "server": 2,
+   "received_at": "2026-12-08T16:01:47.449405Z",
+   "sequence": 126,
+   "server": 1,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-08T16:00:22.773686Z",
+   "timestamp": "2026-12-08T16:01:49.480455Z",
    "puntos": [
     "40",
-    "0"
+    "40"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "230199": {
   "id": 230199,
@@ -57292,15 +57292,15 @@
    "ranking": 389
   },
   "j2": {
-   "id": 911,
-   "nombre": "Benjamin Perez",
-   "pais": "chi",
-   "ranking": 1804
+   "id": 5688,
+   "nombre": "Brandon Perez",
+   "pais": "ven",
+   "ranking": null
   },
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-08T21:45:41.115Z",
+  "visto": "2026-12-12T04:00:55.039Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -57308,11 +57308,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T16:41:23.904393Z",
-   "age_seconds": 243,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "accepted_at": "2026-12-08T17:11:37.605706Z",
+   "age_seconds": 298157,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -57322,7 +57322,7 @@
     [
      6,
      6,
-     0
+     6
     ],
     [
      7,
@@ -57331,30 +57331,43 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 298157,
    "origin": "observed",
    "points": [
     "0",
-    "0"
+    "30"
    ],
-   "received_at": "2026-12-08T16:41:23.696745Z",
-   "sequence": 135,
+   "received_at": "2026-12-08T17:11:36.438948Z",
+   "sequence": 175,
    "server": 2,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 2,
-   "stale": true,
-   "timestamp": "2026-12-08T16:45:23.421378Z",
+   "sources_count": 0,
+   "stale": false,
+   "tiebreaks": [
+    {
+     "p1": 9,
+     "p2": 11
+    },
+    null,
+    null
+   ],
+   "tiebreaks_source": [
+    "summary",
+    null,
+    null
+   ],
+   "timestamp": "2026-12-08T17:11:37.605702Z",
    "puntos": [
     "0",
-    "0"
+    "30"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "230318": {
   "id": 230318,
@@ -57381,7 +57394,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-08T21:45:41.115Z",
+  "visto": "2026-12-12T04:00:55.161Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -57389,11 +57402,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-08T16:44:46.102816Z",
-   "age_seconds": 41,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "accepted_at": "2026-12-08T17:08:52.618421Z",
+   "age_seconds": 298322,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -57403,39 +57416,39 @@
     [
      4,
      6,
-     2
+     4
     ],
     [
      6,
      4,
-     1
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 298322,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-08T16:44:45.104216Z",
-   "sequence": 152,
-   "server": 2,
+   "received_at": "2026-12-08T17:08:41.539311Z",
+   "sequence": 189,
+   "server": 1,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-08T16:44:56.267673Z",
+   "timestamp": "2026-12-08T17:08:52.618415Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "230514": {
   "id": 230514,
