@@ -67968,7 +67968,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-12T18:00:40.570Z",
+  "visto": "2026-12-12T18:45:31.461Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -67977,10 +67977,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-12T17:11:07.298015Z",
-   "age_seconds": 1166,
+   "age_seconds": 5662,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -67995,7 +67995,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
     "30",
@@ -68010,7 +68010,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2026-12-12T17:13:34.261632Z",
+   "timestamp": "2026-12-12T18:21:38.964677Z",
    "puntos": [
     "30",
     "0"
@@ -68081,7 +68081,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-12T18:00:40.570Z",
   "torneoClave": "challenger|Rio de Janeiro",
@@ -68622,12 +68622,12 @@
   "id": 231811,
   "tour": "atp",
   "torneo": "Next Gen Finals - Reggio Calabria",
-  "ronda": "ATP Next Gen Finals - Reggio Calabria - Semi-final",
+  "ronda": "ATP Next Gen Finals - Reggio Calabria - Semi-finals",
   "rondaCod": "SF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-12T18:00:00Z",
+  "horario": "2026-12-12T18:10:00Z",
   "j1": {
    "id": 15,
    "nombre": "Martin Landaluce",
@@ -68641,12 +68641,61 @@
    "ranking": 139
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-12T18:00:40.364Z",
+  "visto": "2026-12-12T18:45:31.461Z",
   "torneoClave": "atp|Next Gen Finals - Reggio Calabria",
   "tier": "next_gen_finals",
-  "importante": true
+  "importante": true,
+  "torneoId": "2793",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-12T18:45:20.816637Z",
+   "age_seconds": 9,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4,
+     3
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "15",
+    "30"
+   ],
+   "received_at": "2026-12-12T18:45:20.696927Z",
+   "sequence": 55,
+   "server": 2,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-12T18:45:20.816634Z",
+   "puntos": [
+    "15",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "null": {
   "id": null,
