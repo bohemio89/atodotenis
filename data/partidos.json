@@ -67310,7 +67310,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-12T13:30:49.320Z",
+  "visto": "2026-12-12T14:15:26.248Z",
   "torneoClave": "challenger|Copenhagen (Denmark)",
   "tier": "challenger_50",
   "importante": false,
@@ -67318,11 +67318,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-12T13:30:19.295610Z",
-   "age_seconds": 28,
+   "accepted_at": "2026-12-12T14:14:59.561149Z",
+   "age_seconds": 26,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -67332,23 +67332,23 @@
     [
      7,
      2,
-     2
+     6
     ],
     [
      6,
      6,
-     2
+     6
     ]
    ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "is_tiebreak": true,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "3",
+    "5"
    ],
-   "received_at": "2026-12-12T13:30:19.191293Z",
-   "sequence": 156,
+   "received_at": "2026-12-12T14:14:59.110940Z",
+   "sequence": 212,
    "server": 1,
    "sets": [
     1,
@@ -67356,10 +67356,10 @@
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-12T13:30:29.791659Z",
+   "timestamp": "2026-12-12T14:15:09.438321Z",
    "puntos": [
-    "0",
-    "0"
+    "3",
+    "5"
    ],
    "saca": 1
   },
@@ -67524,27 +67524,17 @@
  },
  "231640": {
   "id": 231640,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Monastir 3 (Tunisia)",
   "ronda": "Monastir 3 - Final",
   "rondaCod": "F",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-12T13:10:00Z",
+  "horario": "2026-12-12T13:45:00Z",
   "j1": {
-   "id": 48490,
-   "nombre": "Perego/ Rahmani",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "ita",
-    "iri"
-   ]
-  },
-  "j2": {
    "id": 16073,
-   "nombre": "Barroso Campos/ Carballes Baena",
+   "nombre": "Alberto Barroso Campos / Roberto Carballes Baena",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -67552,27 +67542,94 @@
     "esp"
    ]
   },
+  "j2": {
+   "id": 48490,
+   "nombre": "Perego / Rahmani",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "ita",
+    "iri"
+   ]
+  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-12T12:00:40.286Z",
+  "visto": "2026-12-12T14:15:26.248Z",
   "torneoClave": "challenger|Monastir 3 (Tunisia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14926",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-12T14:14:35.716465Z",
+   "age_seconds": 50,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     5
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "15",
+    "0"
+   ],
+   "received_at": "2026-12-12T14:14:35.081697Z",
+   "sequence": 46,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-12T14:15:10.355636Z",
+   "puntos": [
+    "15",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231656": {
   "id": 231656,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Trnava 2 (Slovakia)",
   "ronda": "Trnava 2 - Final",
   "rondaCod": "F",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-12T13:45:00Z",
+  "horario": "2026-12-12T14:10:00Z",
   "j1": {
+   "id": 17593,
+   "nombre": "Lukas Pokorny / Molchanov",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "svk",
+    "ukr"
+   ]
+  },
+  "j2": {
    "id": 23409,
-   "nombre": "Karol/ Vrbensky",
+   "nombre": "Karol / Vrbensky",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -67580,23 +67637,60 @@
     "cze"
    ]
   },
-  "j2": {
-   "id": 17593,
-   "nombre": "Molchanov/ Pokorny",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "ukr",
-    "svk"
-   ]
-  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-12T12:00:40.286Z",
+  "visto": "2026-12-12T14:15:26.248Z",
   "torneoClave": "challenger|Trnava 2 (Slovakia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14927",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-12T14:14:34.235093Z",
+   "age_seconds": 51,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-12T14:14:34.018174Z",
+   "sequence": 17,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-12T14:15:23.481721Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231674": {
   "id": 231674,
@@ -67637,26 +67731,73 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-12T14:00:00Z",
+  "horario": "2026-12-12T14:10:00Z",
   "j1": {
-   "id": 426,
-   "nombre": "Gonzalo Villanueva",
-   "pais": "arg",
-   "ranking": 333
-  },
-  "j2": {
    "id": 174,
    "nombre": "Federico Agustin Gomez",
    "pais": "arg",
-   "ranking": 349
+   "ranking": 258
+  },
+  "j2": {
+   "id": 426,
+   "nombre": "Gonzalo Villanueva",
+   "pais": "arg",
+   "ranking": 310
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-12T12:00:40.286Z",
+  "visto": "2026-12-12T14:15:26.248Z",
   "torneoClave": "challenger|Rio De Janeiro (Brazil) - Qualification",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "14933",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-12T14:13:03.661522Z",
+   "age_seconds": 142,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 8,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-12T14:13:03.302436Z",
+   "sequence": 10,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": true,
+   "timestamp": "2026-12-12T14:15:25.817870Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231689": {
   "id": 231689,
