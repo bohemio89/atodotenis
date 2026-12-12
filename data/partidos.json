@@ -67048,7 +67048,7 @@
    "ranking": 606
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-12T06:00:37.967Z",
   "torneoClave": "challenger|Nonthaburi 3",
@@ -67137,7 +67137,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-12T06:00:37.967Z",
+  "visto": "2026-12-12T06:45:27.756Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": false,
@@ -67145,11 +67145,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-12T06:00:32.391438Z",
+   "accepted_at": "2026-12-12T06:45:21.876245Z",
    "age_seconds": 5,
    "changing_sources_count": 2,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -67157,32 +67157,34 @@
    },
    "games": [
     [
-     2
+     2,
+     5
     ],
     [
-     3
+     6,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
     "0",
-    "0"
+    "15"
    ],
-   "received_at": "2026-12-12T06:00:32.251872Z",
-   "sequence": 24,
+   "received_at": "2026-12-12T06:45:13.655252Z",
+   "sequence": 94,
    "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-12T06:00:32.391434Z",
+   "timestamp": "2026-12-12T06:45:21.876242Z",
    "puntos": [
     "0",
-    "0"
+    "15"
    ],
    "saca": 2
   },
