@@ -739,8 +739,8 @@
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
-    null
+    "rou",
+    "pol"
    ]
   },
   "j2": {
@@ -67150,7 +67150,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-12T18:00:40.571Z",
+  "visto": "2026-12-12T22:00:48.850Z",
   "torneoClave": "challenger|Monastir 3 (Tunisia)",
   "tier": "challenger_50",
   "importante": false,
@@ -67158,11 +67158,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-12T12:45:23.203872Z",
-   "age_seconds": 3,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "accepted_at": "2026-12-12T13:27:18.910575Z",
+   "age_seconds": 30809,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -67171,38 +67171,49 @@
    "games": [
     [
      6,
-     3
+     7
     ],
     [
      4,
-     2
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 30809,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-12T12:45:23.026831Z",
-   "sequence": 90,
+   "received_at": "2026-12-12T13:27:14.621802Z",
+   "sequence": 147,
    "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-12T12:45:23.203870Z",
+   "tiebreaks": [
+    null,
+    {
+     "p1": 7,
+     "p2": 3
+    }
+   ],
+   "tiebreaks_source": [
+    null,
+    "summary"
+   ],
+   "timestamp": "2026-12-12T13:27:18.910574Z",
    "puntos": [
     "0",
     "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "231620": {
   "id": 231620,
@@ -67229,7 +67240,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-12T18:00:40.571Z",
+  "visto": "2026-12-12T22:00:49.215Z",
   "torneoClave": "challenger|Trnava 2 (Slovakia)",
   "tier": "challenger_50",
   "importante": false,
@@ -67237,11 +67248,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-12T12:00:31.798081Z",
-   "age_seconds": 6,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "accepted_at": "2026-12-12T12:01:18.035348Z",
+   "age_seconds": 35971,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -67251,7 +67262,7 @@
     [
      6,
      4,
-     5
+     6
     ],
     [
      2,
@@ -67260,30 +67271,30 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 35971,
    "origin": "observed",
    "points": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-12T12:00:31.406744Z",
-   "sequence": 186,
-   "server": 2,
+   "received_at": "2026-12-12T12:01:17.952932Z",
+   "sequence": 187,
+   "server": 1,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-12T12:00:31.798074Z",
+   "timestamp": "2026-12-12T12:01:18.035342Z",
    "puntos": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "231637": {
   "id": 231637,
@@ -67310,7 +67321,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-12T18:00:40.571Z",
+  "visto": "2026-12-12T22:00:49.056Z",
   "torneoClave": "challenger|Copenhagen (Denmark)",
   "tier": "challenger_50",
   "importante": false,
@@ -67318,11 +67329,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-12T14:14:59.561149Z",
-   "age_seconds": 26,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "accepted_at": "2026-12-12T14:17:35.725612Z",
+   "age_seconds": 27793,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -67337,34 +67348,50 @@
     [
      6,
      6,
-     6
+     7
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 0,
+   "is_tiebreak": false,
+   "observed_age_seconds": 27793,
    "origin": "observed",
    "points": [
-    "3",
-    "5"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-12T14:14:59.110940Z",
-   "sequence": 212,
-   "server": 1,
+   "received_at": "2026-12-12T14:17:35.174822Z",
+   "sequence": 215,
+   "server": 2,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-12T14:15:09.438321Z",
-   "puntos": [
-    "3",
-    "5"
+   "tiebreaks": [
+    {
+     "p1": 7,
+     "p2": 3
+    },
+    null,
+    {
+     "p1": 4,
+     "p2": 7
+    }
    ],
-   "saca": 1
+   "tiebreaks_source": [
+    "summary",
+    null,
+    "summary"
+   ],
+   "timestamp": "2026-12-12T14:17:35.725609Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "231638": {
   "id": 231638,
@@ -67391,7 +67418,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-12T18:00:40.571Z",
+  "visto": "2026-12-12T22:00:49.339Z",
   "torneoClave": "challenger|Monastir 3 (Tunisia)",
   "tier": "challenger_50",
   "importante": false,
@@ -67399,11 +67426,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-12T11:15:17.058376Z",
-   "age_seconds": 16,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "accepted_at": "2026-12-12T11:28:40.189194Z",
+   "age_seconds": 37929,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -67412,38 +67439,38 @@
    "games": [
     [
      2,
-     1
+     2
     ],
     [
      6,
-     4
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 37929,
    "origin": "observed",
    "points": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-12T11:15:16.983164Z",
-   "sequence": 89,
-   "server": 2,
+   "received_at": "2026-12-12T11:28:40.098932Z",
+   "sequence": 102,
+   "server": 1,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-12T11:15:28.188991Z",
+   "timestamp": "2026-12-12T11:28:40.189190Z",
    "puntos": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "231639": {
   "id": 231639,
@@ -67966,9 +67993,9 @@
    "ranking": 362
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-12T21:30:33.741Z",
+  "visto": "2026-12-12T22:00:48.596Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -67976,11 +68003,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-12T21:29:54.889527Z",
-   "age_seconds": 38,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "accepted_at": "2026-12-12T21:40:31.820184Z",
+   "age_seconds": 1216,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -67995,34 +68022,50 @@
     [
      7,
      6,
-     3
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 1216,
    "origin": "observed",
    "points": [
-    "40",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-12T21:29:54.138742Z",
-   "sequence": 204,
-   "server": 1,
+   "received_at": "2026-12-12T21:40:31.428065Z",
+   "sequence": 220,
+   "server": 2,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-12T21:30:16.371746Z",
-   "puntos": [
-    "40",
-    "15"
+   "tiebreaks": [
+    {
+     "p1": 7,
+     "p2": 9
+    },
+    {
+     "p1": 7,
+     "p2": 4
+    },
+    null
    ],
-   "saca": 1
+   "tiebreaks_source": [
+    "summary",
+    "summary",
+    null
+   ],
+   "timestamp": "2026-12-12T21:40:31.820180Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "231694": {
   "id": 231694,
@@ -68049,7 +68092,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-12T21:30:33.741Z",
+  "visto": "2026-12-12T22:00:48.181Z",
   "torneoClave": "challenger|La Paz (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -68057,11 +68100,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-12T21:30:17.809493Z",
-   "age_seconds": 15,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-12T22:00:21.279128Z",
+   "age_seconds": 25,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 8,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -68070,35 +68113,35 @@
    "games": [
     [
      6,
-     1
+     2
     ],
     [
      7,
-     0
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 8,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "15",
+    "40"
    ],
-   "received_at": "2026-12-12T21:30:17.626644Z",
-   "sequence": 83,
-   "server": 2,
+   "received_at": "2026-12-12T22:00:20.974410Z",
+   "sequence": 120,
+   "server": 1,
    "sets": [
     0,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-12T21:30:28.747888Z",
+   "timestamp": "2026-12-12T22:00:31.986749Z",
    "puntos": [
-    "0",
-    "0"
+    "15",
+    "40"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -68664,9 +68707,9 @@
    "ranking": 163
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-12T21:30:33.741Z",
+  "visto": "2026-12-12T22:00:48.382Z",
   "torneoClave": "atp|Next Gen Finals - Reggio Calabria",
   "tier": "next_gen_finals",
   "importante": true,
@@ -68674,11 +68717,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-12T21:30:21.092380Z",
-   "age_seconds": 12,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "accepted_at": "2026-12-12T21:37:56.405049Z",
+   "age_seconds": 1371,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -68689,7 +68732,7 @@
      1,
      4,
      4,
-     3
+     4
     ],
     [
      4,
@@ -68699,30 +68742,30 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 1371,
    "origin": "observed",
    "points": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-12T21:30:20.952437Z",
-   "sequence": 118,
+   "received_at": "2026-12-12T21:37:55.845423Z",
+   "sequence": 124,
    "server": 2,
    "sets": [
-    2,
+    3,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-12T21:30:32.405368Z",
+   "timestamp": "2026-12-12T21:37:56.405042Z",
    "puntos": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "231811": {
   "id": 231811,
@@ -68833,8 +68876,8 @@
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
-    null
+    "rou",
+    "pol"
    ]
   },
   "dobles": true,
