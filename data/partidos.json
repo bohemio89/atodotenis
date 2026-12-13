@@ -69834,7 +69834,7 @@
    "ranking": 804
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-13T12:45:30.102Z",
   "tier": "challenger_50",
@@ -71366,7 +71366,7 @@
    "ranking": 720
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-13T12:45:30.102Z",
   "torneoClave": "challenger_women|Limoges",
@@ -71424,33 +71424,82 @@
  },
  "231909": {
   "id": 231909,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - Final",
   "rondaCod": "F",
   "superficie": "hard",
   "clasificacion": true,
   "genero": "women",
-  "horario": "2026-12-13T12:50:00Z",
+  "horario": "2026-12-13T12:55:00Z",
   "j1": {
-   "id": 2918,
-   "nombre": "Aneta Laboutkova",
-   "pais": "cze",
-   "ranking": 338
-  },
-  "j2": {
    "id": 642,
    "nombre": "Ekaterina Kazionova",
    "pais": "rus",
    "ranking": 525
   },
+  "j2": {
+   "id": 2918,
+   "nombre": "Aneta Laboutkova",
+   "pais": "cze",
+   "ranking": 338
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T12:00:48.377Z",
+  "visto": "2026-12-13T13:30:33.435Z",
   "torneoClave": "challenger_women|Limoges",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "2249",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-13T13:29:31.124258Z",
+   "age_seconds": 62,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     6,
+     0
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-13T13:29:30.969350Z",
+   "sequence": 55,
+   "server": 1,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-13T13:30:29.811371Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231910": {
   "id": 231910,
@@ -71847,18 +71896,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T12:45:30.102Z",
+  "visto": "2026-12-13T13:30:33.435Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "15284",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-13T12:45:13.603820Z",
-   "age_seconds": 16,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-13T13:30:06.675148Z",
+   "age_seconds": 26,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -71867,35 +71916,35 @@
    "games": [
     [
      4,
-     1
+     7
     ],
     [
      6,
-     0
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "0",
+    "40",
     "40"
    ],
-   "received_at": "2026-12-13T12:45:13.559993Z",
-   "sequence": 78,
-   "server": 2,
+   "received_at": "2026-12-13T13:30:06.326628Z",
+   "sequence": 139,
+   "server": 1,
    "sets": [
-    0,
+    1,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-13T12:45:29.004602Z",
+   "timestamp": "2026-12-13T13:30:15.899488Z",
    "puntos": [
-    "0",
+    "40",
     "40"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -71909,25 +71958,72 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-12-13T13:10:00Z",
+  "horario": "2026-12-13T13:00:00Z",
   "j1": {
-   "id": 939,
-   "nombre": "J. Sels",
-   "pais": "ned",
-   "ranking": null
+   "id": 927,
+   "nombre": "Kai Wehnelt",
+   "pais": "ger",
+   "ranking": 621
   },
   "j2": {
-   "id": 927,
-   "nombre": "K. Wehnelt",
-   "pais": "ger",
-   "ranking": null
+   "id": 939,
+   "nombre": "Jelle Sels",
+   "pais": "ned",
+   "ranking": 733
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T12:00:48.377Z",
+  "visto": "2026-12-13T13:30:33.435Z",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15284",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-13T13:30:13.461249Z",
+   "age_seconds": 19,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     5
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "40",
+    "30"
+   ],
+   "received_at": "2026-12-13T13:30:13.264532Z",
+   "sequence": 48,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-13T13:30:22.869090Z",
+   "puntos": [
+    "40",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231918": {
   "id": 231918,
@@ -72126,9 +72222,9 @@
    "ranking": 174
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-13T12:45:30.102Z",
+  "visto": "2026-12-13T13:30:33.516Z",
   "torneoClave": "challenger|Monastir 3 (Tunisia)",
   "tier": "challenger_50",
   "importante": true,
@@ -72136,11 +72232,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-13T12:45:11.766226Z",
-   "age_seconds": 18,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "accepted_at": "2026-12-13T13:02:40.561761Z",
+   "age_seconds": 1672,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -72149,38 +72245,38 @@
    "games": [
     [
      5,
-     4
+     5
     ],
     [
      7,
-     4
+     7
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 1672,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-13T12:45:11.666453Z",
-   "sequence": 130,
+   "received_at": "2026-12-13T13:02:40.128185Z",
+   "sequence": 153,
    "server": 2,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-13T12:45:21.626389Z",
+   "timestamp": "2026-12-13T13:02:40.561754Z",
    "puntos": [
     "0",
     "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "231925": {
   "id": 231925,
