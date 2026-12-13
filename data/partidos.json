@@ -73977,7 +73977,7 @@
    "ranking": 1517
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-13T20:30:40.195Z",
   "tier": "challenger_50",
@@ -74043,25 +74043,72 @@
   "superficie": "clay",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-12-13T19:20:00Z",
+  "horario": "2026-12-13T20:50:00Z",
   "j1": {
+   "id": 364,
+   "nombre": "Gray Voelzke",
+   "pais": "usa",
+   "ranking": 1243
+  },
+  "j2": {
    "id": 48515,
-   "nombre": "F. Arancibia",
+   "nombre": "Franco Arancibia",
    "pais": "bol",
    "ranking": null
   },
-  "j2": {
-   "id": 364,
-   "nombre": "G. Voelzke",
-   "pais": "usa",
-   "ranking": null
-  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T18:15:33.554Z",
+  "visto": "2026-12-13T21:00:42.809Z",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15287",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-13T21:00:37.009723Z",
+   "age_seconds": 4,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "40",
+    "40"
+   ],
+   "received_at": "2026-12-13T21:00:36.650090Z",
+   "sequence": 13,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-13T21:00:37.009716Z",
+   "puntos": [
+    "40",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "232245": {
   "id": 232245,
@@ -74246,18 +74293,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T20:30:40.195Z",
+  "visto": "2026-12-13T21:00:42.809Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "15287",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-13T20:30:20.864420Z",
-   "age_seconds": 17,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-13T20:58:31.461956Z",
+   "age_seconds": 129,
+   "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "corroborated_age_seconds": 29,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -74266,35 +74313,35 @@
    "games": [
     [
      6,
-     0
+     2
     ],
     [
      2,
-     1
+     6
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "40",
-    "AD"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-13T20:30:20.666235Z",
-   "sequence": 57,
-   "server": 1,
+   "received_at": "2026-12-13T20:58:31.364694Z",
+   "sequence": 92,
+   "server": 2,
    "sets": [
     1,
-    0
+    1
    ],
    "sources_count": 2,
-   "stale": false,
-   "timestamp": "2026-12-13T20:30:20.864413Z",
+   "stale": true,
+   "timestamp": "2026-12-13T21:00:40.894418Z",
    "puntos": [
-    "40",
-    "AD"
+    "0",
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
