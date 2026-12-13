@@ -68525,7 +68525,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T04:45:27.276Z",
+  "visto": "2026-12-13T05:15:34.382Z",
   "torneoClave": "challenger|Nonthaburi 3",
   "tier": "challenger_50",
   "importante": true,
@@ -68533,11 +68533,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-13T04:43:23.533133Z",
-   "age_seconds": 122,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-13T05:15:31.570927Z",
+   "age_seconds": 2,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -68545,32 +68545,34 @@
    },
    "games": [
     [
-     4
+     4,
+     2
     ],
     [
-     5
+     6,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "0",
-    "0"
+    "40"
    ],
-   "received_at": "2026-12-13T04:43:23.205718Z",
-   "sequence": 51,
+   "received_at": "2026-12-13T05:15:31.428601Z",
+   "sequence": 82,
    "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 1,
-   "stale": true,
-   "timestamp": "2026-12-13T04:43:37.335465Z",
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-13T05:15:31.570920Z",
    "puntos": [
     "0",
-    "0"
+    "40"
    ],
    "saca": 2
   },
@@ -69070,7 +69072,7 @@
    "ranking": 1267
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-13T04:45:27.276Z",
   "tier": "challenger_50",
@@ -69228,18 +69230,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T04:45:27.276Z",
+  "visto": "2026-12-13T05:15:34.382Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "11755",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-13T04:44:33.749011Z",
-   "age_seconds": 52,
+   "accepted_at": "2026-12-13T05:15:28.766245Z",
+   "age_seconds": 5,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -69247,31 +69249,33 @@
    },
    "games": [
     [
-     1
+     6,
+     0
     ],
     [
-     2
+     4,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
-    "0",
+    "15",
     "0"
    ],
-   "received_at": "2026-12-13T04:44:33.390501Z",
-   "sequence": 16,
+   "received_at": "2026-12-13T05:15:28.564977Z",
+   "sequence": 59,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-13T04:44:44.771232Z",
+   "timestamp": "2026-12-13T05:15:28.766244Z",
    "puntos": [
-    "0",
+    "15",
     "0"
    ],
    "saca": 1
@@ -69288,25 +69292,72 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-12-13T04:30:00Z",
+  "horario": "2026-12-13T05:05:00Z",
   "j1": {
    "id": 1222,
-   "nombre": "N. K. Sinha",
+   "nombre": "Nitin Kumar Sinha",
    "pais": "ind",
-   "ranking": null
+   "ranking": 1138
   },
   "j2": {
    "id": 13414,
-   "nombre": "S. C. Hong",
+   "nombre": "Seong Chan Hong",
    "pais": "kor",
-   "ranking": null
+   "ranking": 790
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T00:00:54.091Z",
+  "visto": "2026-12-13T05:15:34.382Z",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11755",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-13T05:15:14.517585Z",
+   "age_seconds": 19,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "0",
+    "15"
+   ],
+   "received_at": "2026-12-13T05:15:14.382716Z",
+   "sequence": 23,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-13T05:15:23.896341Z",
+   "puntos": [
+    "0",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231825": {
   "id": 231825,
