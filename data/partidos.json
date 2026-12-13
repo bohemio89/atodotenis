@@ -72123,25 +72123,72 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-12-13T18:20:00Z",
+  "horario": "2026-12-13T18:25:00Z",
   "j1": {
    "id": 1321,
    "nombre": "Cem Ilkel",
    "pais": "tur",
-   "ranking": 521
+   "ranking": 1642
   },
   "j2": {
    "id": 5605,
-   "nombre": "G. Perego",
+   "nombre": "Giulio Perego",
    "pais": "ita",
-   "ranking": null
+   "ranking": 682
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T18:15:33.554Z",
+  "visto": "2026-12-13T19:00:46.684Z",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15284",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-13T19:00:14.039425Z",
+   "age_seconds": 32,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     5
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "AD",
+    "40"
+   ],
+   "received_at": "2026-12-13T19:00:13.457943Z",
+   "sequence": 62,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-13T19:00:35.435857Z",
+   "puntos": [
+    "AD",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231923": {
   "id": 231923,
@@ -72166,7 +72213,7 @@
    "ranking": 925
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-13T18:15:33.554Z",
   "tier": "challenger_50",
@@ -73464,18 +73511,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T18:15:33.554Z",
+  "visto": "2026-12-13T19:00:46.683Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "15286",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-13T18:09:15.835708Z",
-   "age_seconds": 376,
-   "changing_sources_count": 0,
-   "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "accepted_at": "2026-12-13T19:00:44.183482Z",
+   "age_seconds": 2,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73484,33 +73531,33 @@
    "games": [
     [
      7,
-     0
+     4
     ],
     [
      6,
-     0
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "30",
+    "30"
    ],
-   "received_at": "2026-12-13T18:09:15.233542Z",
-   "sequence": 102,
+   "received_at": "2026-12-13T19:00:44.033333Z",
+   "sequence": 156,
    "server": 1,
    "sets": [
     1,
     0
    ],
    "sources_count": 2,
-   "stale": true,
-   "timestamp": "2026-12-13T18:15:25.948628Z",
+   "stale": false,
+   "timestamp": "2026-12-13T19:00:44.183479Z",
    "puntos": [
-    "0",
-    "0"
+    "30",
+    "30"
    ],
    "saca": 1
   },
@@ -73542,16 +73589,16 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T18:15:33.554Z",
+  "visto": "2026-12-13T19:00:46.683Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "15286",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-13T18:15:03.315677Z",
-   "age_seconds": 29,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-13T19:00:33.495336Z",
+   "age_seconds": 13,
+   "changing_sources_count": 2,
    "corroborated": false,
    "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
@@ -73561,34 +73608,36 @@
    },
    "games": [
     [
-     5
+     6,
+     4
     ],
     [
-     3
+     3,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 13,
    "origin": "observed",
    "points": [
-    "40",
-    "30"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-13T18:15:03.289345Z",
-   "sequence": 56,
-   "server": 1,
+   "received_at": "2026-12-13T19:00:31.470357Z",
+   "sequence": 103,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 1,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-13T18:15:32.051767Z",
+   "timestamp": "2026-12-13T19:00:33.495330Z",
    "puntos": [
-    "40",
-    "30"
+    "0",
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -73848,7 +73897,7 @@
    "ranking": 2167
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-13T18:15:33.554Z",
   "tier": "challenger_50",
@@ -73928,18 +73977,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T18:15:33.554Z",
+  "visto": "2026-12-13T19:00:46.683Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "15287",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-13T18:15:18.773615Z",
-   "age_seconds": 14,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-13T19:00:44.136864Z",
+   "age_seconds": 2,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -73947,29 +73996,31 @@
    },
    "games": [
     [
-     5
+     6,
+     3
     ],
     [
-     0
+     0,
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-13T18:15:17.823216Z",
-   "sequence": 38,
+   "received_at": "2026-12-13T19:00:43.881650Z",
+   "sequence": 94,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-13T18:15:27.887381Z",
+   "timestamp": "2026-12-13T19:00:44.136863Z",
    "puntos": [
     "0",
     "0"
@@ -74033,18 +74084,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T18:15:33.554Z",
+  "visto": "2026-12-13T19:00:46.683Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "15287",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-13T18:14:33.555599Z",
-   "age_seconds": 59,
+   "accepted_at": "2026-12-13T19:00:03.186065Z",
+   "age_seconds": 43,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -74052,32 +74103,34 @@
    },
    "games": [
     [
-     1
+     6,
+     0
     ],
     [
-     1
+     4,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
     "0",
-    "0"
+    "40"
    ],
-   "received_at": "2026-12-13T18:14:33.444073Z",
-   "sequence": 10,
+   "received_at": "2026-12-13T19:00:03.059853Z",
+   "sequence": 73,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-13T18:15:12.382559Z",
+   "timestamp": "2026-12-13T19:00:35.412729Z",
    "puntos": [
     "0",
-    "0"
+    "40"
    ],
    "saca": 2
   },
@@ -74093,25 +74146,74 @@
   "superficie": "clay",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-12-13T18:20:00Z",
+  "horario": "2026-12-13T18:25:00Z",
   "j1": {
    "id": 358,
-   "nombre": "F. Zeballos",
+   "nombre": "Federico Zeballos",
    "pais": "bol",
-   "ranking": null
+   "ranking": 1189
   },
   "j2": {
    "id": 23129,
-   "nombre": "L. Trigo",
+   "nombre": "Lucas Trigo",
    "pais": "bol",
    "ranking": null
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-13T18:15:33.554Z",
+  "visto": "2026-12-13T19:00:46.683Z",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15287",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-13T19:00:20.233498Z",
+   "age_seconds": 26,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 8,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     6,
+     2
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 8,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-13T19:00:18.632156Z",
+   "sequence": 52,
+   "server": 2,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-13T19:00:20.233490Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "232247": {
   "id": 232247,
