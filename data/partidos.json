@@ -69400,7 +69400,7 @@
    "ranking": 465
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-14T09:48:42.965Z",
   "torneoClave": "challenger|Nonthaburi 4",
@@ -69724,26 +69724,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-14T08:45:00Z",
+  "horario": "2026-12-14T10:05:00Z",
   "j1": {
    "id": 946,
    "nombre": "Karan Singh",
    "pais": "ind",
-   "ranking": 375
+   "ranking": 354
   },
   "j2": {
    "id": 956,
    "nombre": "Robert Strombachs",
    "pais": "lat",
-   "ranking": 351
+   "ranking": 401
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T06:45:29.622Z",
+  "visto": "2026-12-14T10:30:37.983Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11755",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-14T10:30:26.651489Z",
+   "age_seconds": 11,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "40",
+    "AD"
+   ],
+   "received_at": "2026-12-14T10:30:26.424527Z",
+   "sequence": 42,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-14T10:30:35.762062Z",
+   "puntos": [
+    "40",
+    "AD"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231842": {
   "id": 231842,
@@ -69768,7 +69815,7 @@
    "ranking": 486
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-14T09:48:42.965Z",
   "torneoClave": "challenger|Nonthaburi 4",
@@ -75649,7 +75696,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-14T09:48:42.965Z",
   "torneoClave": "challenger|Limoges",
@@ -75837,7 +75884,7 @@
    "ranking": 583
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-14T09:48:42.965Z",
   "torneoClave": "challenger|Guanzate (Italy)",
@@ -75918,7 +75965,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T09:48:42.965Z",
+  "visto": "2026-12-14T10:30:37.983Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -75926,11 +75973,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T09:48:38.926641Z",
-   "age_seconds": 3,
+   "accepted_at": "2026-12-14T10:30:21.440806Z",
+   "age_seconds": 16,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 7,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -75938,32 +75985,34 @@
    },
    "games": [
     [
-     5
+     6,
+     2
     ],
     [
-     3
+     4,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "40",
-    "AD"
+    "30",
+    "15"
    ],
-   "received_at": "2026-12-14T09:48:38.486888Z",
-   "sequence": 58,
+   "received_at": "2026-12-14T10:30:21.126140Z",
+   "sequence": 112,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-14T09:48:38.926635Z",
+   "timestamp": "2026-12-14T10:30:31.215988Z",
    "puntos": [
-    "40",
-    "AD"
+    "30",
+    "15"
    ],
    "saca": 2
   },
