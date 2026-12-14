@@ -70600,7 +70600,7 @@
  },
  "231881": {
   "id": 231881,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - 1/16-finals",
   "rondaCod": "R32",
@@ -70609,24 +70609,71 @@
   "genero": "women",
   "horario": "2026-12-14T14:00:00Z",
   "j1": {
-   "id": 1579,
-   "nombre": "Joanna Garland",
-   "pais": "tai",
-   "ranking": 138
-  },
-  "j2": {
    "id": 1080,
    "nombre": "Lucie Nguyen Tan",
    "pais": "fra",
-   "ranking": 366
+   "ranking": 365
+  },
+  "j2": {
+   "id": 1579,
+   "nombre": "Joanna Garland",
+   "pais": "tai",
+   "ranking": 137
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T12:45:30.427Z",
-  "torneoClave": "challenger_women|Limoges",
+  "visto": "2026-12-14T14:00:54.371Z",
+  "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "2249",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-14T14:00:29.975534Z",
+   "age_seconds": 24,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "15",
+    "15"
+   ],
+   "received_at": "2026-12-14T14:00:29.726230Z",
+   "sequence": 4,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-14T14:00:47.014620Z",
+   "puntos": [
+    "15",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231882": {
   "id": 231882,
@@ -70730,7 +70777,7 @@
    "ranking": 323
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-14T13:15:33.071Z",
   "torneoClave": "challenger|Limoges",
@@ -76343,7 +76390,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T13:15:33.071Z",
+  "visto": "2026-12-14T14:00:54.371Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -76351,11 +76398,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T13:15:26.422924Z",
-   "age_seconds": 5,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-14T13:59:49.627134Z",
+   "age_seconds": 64,
+   "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -76364,35 +76411,35 @@
    "games": [
     [
      6,
-     0
+     5
     ],
     [
      4,
-     0
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "40",
-    "AD"
+    "0",
+    "15"
    ],
-   "received_at": "2026-12-14T13:15:25.811505Z",
-   "sequence": 83,
-   "server": 2,
+   "received_at": "2026-12-14T13:59:48.851100Z",
+   "sequence": 145,
+   "server": 1,
    "sets": [
     1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-14T13:15:26.422918Z",
+   "timestamp": "2026-12-14T14:00:47.567497Z",
    "puntos": [
-    "40",
-    "AD"
+    "0",
+    "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -76452,18 +76499,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T13:15:33.071Z",
+  "visto": "2026-12-14T14:00:54.371Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "15284",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T13:15:31.547695Z",
-   "age_seconds": 0,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-14T14:00:43.212423Z",
+   "age_seconds": 11,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "corroborated_age_seconds": 2,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -76471,32 +76518,34 @@
    },
    "games": [
     [
-     6
+     7,
+     5
     ],
     [
+     6,
      6
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 0,
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "1",
-    "2"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-14T13:15:30.973422Z",
-   "sequence": 72,
+   "received_at": "2026-12-14T14:00:42.668898Z",
+   "sequence": 144,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-14T13:15:31.547692Z",
+   "timestamp": "2026-12-14T14:00:52.905940Z",
    "puntos": [
-    "1",
-    "2"
+    "0",
+    "0"
    ],
    "saca": 1
   },
