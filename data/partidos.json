@@ -69656,26 +69656,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-14T07:15:00Z",
+  "horario": "2026-12-14T07:00:00Z",
   "j1": {
    "id": 479,
    "nombre": "James Kent Trotter",
    "pais": "jpn",
-   "ranking": 462
+   "ranking": 466
   },
   "j2": {
    "id": 1290,
    "nombre": "Amit Vales",
    "pais": "isr",
-   "ranking": 473
+   "ranking": 486
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T06:45:29.622Z",
+  "visto": "2026-12-14T07:30:35.342Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11755",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-14T07:30:04.786951Z",
+   "age_seconds": 30,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     5
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "40",
+    "AD"
+   ],
+   "received_at": "2026-12-14T07:30:04.620233Z",
+   "sequence": 52,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-14T07:30:25.917811Z",
+   "puntos": [
+    "40",
+    "AD"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231843": {
   "id": 231843,
@@ -75415,7 +75462,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T06:45:29.623Z",
+  "visto": "2026-12-14T07:30:35.342Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -75423,11 +75470,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T06:44:20.547883Z",
-   "age_seconds": 68,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-14T07:29:19.016062Z",
+   "age_seconds": 76,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -75435,32 +75482,34 @@
    },
    "games": [
     [
-     6
+     6,
+     4
     ],
     [
-     6
+     7,
+     3
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 2,
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "6",
-    "6"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-14T06:44:20.371558Z",
-   "sequence": 88,
+   "received_at": "2026-12-14T07:29:18.872991Z",
+   "sequence": 139,
    "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-14T06:45:26.940796Z",
+   "timestamp": "2026-12-14T07:29:43.491408Z",
    "puntos": [
-    "6",
-    "6"
+    "0",
+    "0"
    ],
    "saca": 1
   },
@@ -75702,7 +75751,7 @@
    "ranking": 804
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-14T06:45:29.623Z",
   "tier": "challenger_50",
