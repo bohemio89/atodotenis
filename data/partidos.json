@@ -70831,7 +70831,7 @@
  },
  "231908": {
   "id": 231908,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - Final",
   "rondaCod": "F",
@@ -70849,12 +70849,12 @@
    "id": 3061,
    "nombre": "Liv Boulard",
    "pais": "fra",
-   "ranking": 720
+   "ranking": 722
   },
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-13T18:15:33.554Z",
+  "visto": "2026-12-14T05:00:42.659Z",
   "torneoClave": "challenger_women|Limoges",
   "tier": "wta_125",
   "importante": false,
@@ -70863,8 +70863,8 @@
   "resultado": null,
   "score": {
    "accepted_at": "2026-12-13T12:44:38.073150Z",
-   "age_seconds": 51,
-   "changing_sources_count": 1,
+   "age_seconds": 58564,
+   "changing_sources_count": 0,
    "corroborated": false,
    "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
@@ -70883,7 +70883,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 51,
+   "observed_age_seconds": 58564,
    "origin": "observed",
    "points": [
     "0",
@@ -70896,7 +70896,7 @@
     0,
     2
    ],
-   "sources_count": 1,
+   "sources_count": 0,
    "stale": false,
    "timestamp": "2026-12-13T12:44:38.073147Z",
    "puntos": [
@@ -70905,8 +70905,8 @@
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "231909": {
   "id": 231909,
@@ -75095,7 +75095,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T04:15:33.091Z",
+  "visto": "2026-12-14T05:00:42.569Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -75103,11 +75103,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T04:15:25.113540Z",
-   "age_seconds": 7,
+   "accepted_at": "2026-12-14T05:00:11.213623Z",
+   "age_seconds": 31,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 5,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -75116,33 +75116,35 @@
    "games": [
     [
      6,
-     1
+     3,
+     2
     ],
     [
      1,
-     3
+     6,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "40",
+    "30"
    ],
-   "received_at": "2026-12-14T04:15:24.856657Z",
-   "sequence": 88,
+   "received_at": "2026-12-14T05:00:11.084086Z",
+   "sequence": 135,
    "server": 2,
    "sets": [
     1,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-14T04:15:25.113535Z",
+   "timestamp": "2026-12-14T05:00:34.783231Z",
    "puntos": [
-    "30",
-    "40"
+    "40",
+    "30"
    ],
    "saca": 2
   },
@@ -75174,7 +75176,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T04:15:33.091Z",
+  "visto": "2026-12-14T05:00:42.569Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -75182,11 +75184,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T04:15:13.391291Z",
-   "age_seconds": 19,
+   "accepted_at": "2026-12-14T04:59:37.155591Z",
+   "age_seconds": 65,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 8,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -75195,33 +75197,35 @@
    "games": [
     [
      4,
-     3
+     6,
+     0
     ],
     [
      6,
-     1
+     3,
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-14T04:15:13.331981Z",
-   "sequence": 94,
+   "received_at": "2026-12-14T04:59:36.715774Z",
+   "sequence": 142,
    "server": 1,
    "sets": [
-    0,
+    1,
     1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-14T04:15:30.161638Z",
+   "timestamp": "2026-12-14T04:59:46.877873Z",
    "puntos": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
    "saca": 1
   },
@@ -75237,7 +75241,7 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-12-14T04:00:00Z",
+  "horario": "2026-12-14T04:10:00Z",
   "j1": {
    "id": 70,
    "nombre": "Naoya Honda",
@@ -75253,7 +75257,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T04:15:33.092Z",
+  "visto": "2026-12-14T05:00:42.569Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -75261,11 +75265,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T04:15:11.670345Z",
-   "age_seconds": 21,
+   "accepted_at": "2026-12-14T04:57:23.778181Z",
+   "age_seconds": 198,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -75273,34 +75277,36 @@
    },
    "games": [
     [
-     1
+     5,
+     0
     ],
     [
+     7,
      0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-14T04:15:11.264237Z",
-   "sequence": 11,
-   "server": 1,
+   "received_at": "2026-12-14T04:57:23.531233Z",
+   "sequence": 73,
+   "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 3,
-   "stale": false,
-   "timestamp": "2026-12-14T04:15:32.297810Z",
+   "sources_count": 2,
+   "stale": true,
+   "timestamp": "2026-12-14T05:00:38.361876Z",
    "puntos": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
