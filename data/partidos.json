@@ -69740,7 +69740,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T10:30:37.983Z",
+  "visto": "2026-12-14T11:00:44.291Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -69748,11 +69748,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T10:30:26.651489Z",
-   "age_seconds": 11,
+   "accepted_at": "2026-12-14T11:00:37.420937Z",
+   "age_seconds": 6,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 5,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -69760,32 +69760,34 @@
    },
    "games": [
     [
-     3
+     3,
+     1
     ],
     [
-     3
+     6,
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
     "40",
-    "AD"
+    "15"
    ],
-   "received_at": "2026-12-14T10:30:26.424527Z",
-   "sequence": 42,
+   "received_at": "2026-12-14T11:00:37.350196Z",
+   "sequence": 87,
    "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-14T10:30:35.762062Z",
+   "timestamp": "2026-12-14T11:00:37.420936Z",
    "puntos": [
     "40",
-    "AD"
+    "15"
    ],
    "saca": 1
   },
@@ -70708,33 +70710,80 @@
  },
  "231882": {
   "id": 231882,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-14T10:30:00Z",
+  "horario": "2026-12-14T10:45:00Z",
   "j1": {
-   "id": 2919,
-   "nombre": "Emma Lene",
-   "pais": "fra",
-   "ranking": 407
-  },
-  "j2": {
    "id": 540,
    "nombre": "Maria Timofeeva",
    "pais": "uzb",
    "ranking": 70
   },
+  "j2": {
+   "id": 2919,
+   "nombre": "Emma Lene",
+   "pais": "fra",
+   "ranking": 406
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T06:45:29.622Z",
-  "torneoClave": "challenger_women|Limoges",
+  "visto": "2026-12-14T11:00:44.291Z",
+  "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "2249",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-14T11:00:37.413374Z",
+   "age_seconds": 6,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "30",
+    "30"
+   ],
+   "received_at": "2026-12-14T11:00:37.318078Z",
+   "sequence": 37,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-14T11:00:37.413371Z",
+   "puntos": [
+    "30",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231883": {
   "id": 231883,
@@ -75965,7 +76014,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T10:30:37.983Z",
+  "visto": "2026-12-14T11:00:44.291Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -75973,9 +76022,9 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T10:30:21.440806Z",
-   "age_seconds": 16,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-14T10:58:39.897640Z",
+   "age_seconds": 124,
+   "changing_sources_count": 2,
    "corroborated": true,
    "corroborated_age_seconds": 7,
    "deciding_match_tiebreak_next": false,
@@ -75986,35 +76035,37 @@
    "games": [
     [
      6,
-     2
+     3,
+     0
     ],
     [
      4,
-     2
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 7,
    "origin": "observed",
    "points": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-14T10:30:21.126140Z",
-   "sequence": 112,
-   "server": 2,
+   "received_at": "2026-12-14T10:58:39.605971Z",
+   "sequence": 150,
+   "server": 1,
    "sets": [
     1,
-    0
+    1
    ],
-   "sources_count": 3,
-   "stale": false,
-   "timestamp": "2026-12-14T10:30:31.215988Z",
+   "sources_count": 2,
+   "stale": true,
+   "timestamp": "2026-12-14T11:00:36.480875Z",
    "puntos": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -76166,26 +76217,73 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-12-14T10:30:00Z",
+  "horario": "2026-12-14T10:40:00Z",
   "j1": {
+   "id": 927,
+   "nombre": "Kai Wehnelt",
+   "pais": "ger",
+   "ranking": 621
+  },
+  "j2": {
    "id": 1886,
    "nombre": "Theo Papamalamis",
    "pais": "fra",
-   "ranking": 526
-  },
-  "j2": {
-   "id": 927,
-   "nombre": "K. Wehnelt",
-   "pais": "ger",
-   "ranking": null
+   "ranking": 535
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T06:45:29.623Z",
+  "visto": "2026-12-14T11:00:44.291Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15284",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-14T11:00:38.131725Z",
+   "age_seconds": 6,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "15",
+    "15"
+   ],
+   "received_at": "2026-12-14T11:00:38.038652Z",
+   "sequence": 35,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-14T11:00:38.131720Z",
+   "puntos": [
+    "15",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "232349": {
   "id": 232349,
