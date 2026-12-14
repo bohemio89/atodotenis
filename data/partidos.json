@@ -14771,85 +14771,6 @@
   "tier": "challenger_75",
   "importante": false
  },
- "226196": {
-  "id": 226196,
-  "tour": "challenger",
-  "torneo": "Bogota (Los Lagartos), Colombia",
-  "ronda": "Round of 32",
-  "rondaCod": "R32",
-  "superficie": "clay",
-  "clasificacion": false,
-  "genero": "men",
-  "horario": "2026-11-30T20:25:00Z",
-  "j1": {
-   "id": 141,
-   "nombre": "Juan Pablo Ficovich",
-   "pais": "arg",
-   "ranking": 339
-  },
-  "j2": {
-   "id": 575,
-   "nombre": "Nicolas Jarry",
-   "pais": "chi",
-   "ranking": 748
-  },
-  "dobles": false,
-  "estado": "finalizado",
-  "motivo": null,
-  "visto": "2026-11-30T22:30:39.056Z",
-  "torneoClave": "challenger|Bogota (Los Lagartos), Colombia",
-  "tier": "challenger_75",
-  "importante": false,
-  "torneoId": "13512",
-  "cubierto": false,
-  "resultado": null,
-  "score": {
-   "accepted_at": "2026-11-30T22:14:59.190992Z",
-   "age_seconds": 939,
-   "changing_sources_count": 0,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
-   "deciding_match_tiebreak_next": false,
-   "deciding_set": {
-    "basis": "default",
-    "rule": "full_set"
-   },
-   "games": [
-    [
-     4,
-     4
-    ],
-    [
-     6,
-     6
-    ]
-   ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 939,
-   "origin": "observed",
-   "points": [
-    "0",
-    "0"
-   ],
-   "received_at": "2026-11-30T22:14:37.605032Z",
-   "sequence": 134,
-   "server": 1,
-   "sets": [
-    0,
-    2
-   ],
-   "sources_count": 0,
-   "stale": false,
-   "timestamp": "2026-11-30T22:14:59.190985Z",
-   "puntos": [
-    "0",
-    "0"
-   ],
-   "saca": 1
-  },
-  "confirmado": true,
-  "ganador": 2
- },
  "226197": {
   "id": 226197,
   "tour": "challenger",
@@ -29283,99 +29204,6 @@
   },
   "confirmado": false,
   "ganador": null
- },
- "228354": {
-  "id": 228354,
-  "tour": "challenger",
-  "torneo": "Bogota (Los Lagartos), Colombia",
-  "ronda": "Quarterfinals",
-  "rondaCod": "QF",
-  "superficie": "clay",
-  "clasificacion": false,
-  "genero": "men",
-  "horario": "2026-12-04T20:40:00Z",
-  "j1": {
-   "id": 210,
-   "nombre": "Stefan Horia Haita",
-   "pais": "rou",
-   "ranking": 670
-  },
-  "j2": {
-   "id": 436,
-   "nombre": "Stefan Kozlov",
-   "pais": "usa",
-   "ranking": 270
-  },
-  "dobles": false,
-  "estado": "finalizado",
-  "motivo": null,
-  "visto": "2026-12-04T23:00:42.811Z",
-  "torneoClave": "challenger|Bogota (Los Lagartos), Colombia",
-  "tier": "challenger_75",
-  "importante": false,
-  "torneoId": "13512",
-  "cubierto": false,
-  "resultado": null,
-  "score": {
-   "accepted_at": "2026-12-04T22:55:23.829469Z",
-   "age_seconds": 318,
-   "changing_sources_count": 0,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
-   "deciding_match_tiebreak_next": false,
-   "deciding_set": {
-    "basis": "default",
-    "rule": "full_set"
-   },
-   "games": [
-    [
-     6,
-     6
-    ],
-    [
-     7,
-     7
-    ]
-   ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 318,
-   "origin": "observed",
-   "points": [
-    "0",
-    "0"
-   ],
-   "received_at": "2026-12-04T22:55:14.693698Z",
-   "sequence": 184,
-   "server": 2,
-   "sets": [
-    0,
-    2
-   ],
-   "sources_count": 0,
-   "stale": false,
-   "tiebreaks": [
-    {
-     "p1": 3,
-     "p2": 7
-    },
-    {
-     "p1": 4,
-     "p2": 7
-    }
-   ],
-   "tiebreaks_source": [
-    "summary",
-    "summary"
-   ],
-   "timestamp": "2026-12-04T22:55:23.829463Z",
-   "puntos": [
-    "0",
-    "0"
-   ],
-   "saca": 2
-  },
-  "confirmado": true,
-  "ganador": 2
  },
  "228355": {
   "id": 228355,
@@ -70590,7 +70418,7 @@
    "ranking": 1284
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-14T20:00:39.318Z",
   "torneoClave": "challenger|Guanzate (Italy)",
@@ -75108,32 +74936,79 @@
  "232260": {
   "id": 232260,
   "tour": "challenger",
-  "torneo": "La Paz 2 (Bolivia) - Qualification",
+  "torneo": "La Paz 2 (Bolivia)",
   "ronda": "La Paz 2 - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-14T20:20:00Z",
+  "horario": "2026-12-14T20:40:00Z",
   "j1": {
    "id": 1281,
    "nombre": "Andrey Chepelev",
    "pais": "rus",
-   "ranking": 367
+   "ranking": 376
   },
   "j2": {
    "id": 13167,
-   "nombre": "A. E. Cuellar Lorberg",
+   "nombre": "Agustin Eduardo Cuellar Lorberg",
    "pais": "bol",
-   "ranking": null
+   "ranking": 939
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T18:45:28.781Z",
-  "torneoClave": "challenger|La Paz 2 (Bolivia) - Qualification",
+  "visto": "2026-12-14T20:45:29.580Z",
+  "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15285",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-14T20:45:07.556739Z",
+   "age_seconds": 20,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "30",
+    "30"
+   ],
+   "received_at": "2026-12-14T20:45:07.316049Z",
+   "sequence": 6,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-14T20:45:24.031657Z",
+   "puntos": [
+    "30",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "232261": {
   "id": 232261,
@@ -75234,7 +75109,7 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-14T19:55:00Z",
+  "horario": "2026-12-14T20:00:00Z",
   "j1": {
    "id": 141,
    "nombre": "Juan Pablo Ficovich",
@@ -75250,7 +75125,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T20:00:39.318Z",
+  "visto": "2026-12-14T20:45:29.580Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -75258,8 +75133,8 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T20:00:30.510383Z",
-   "age_seconds": 8,
+   "accepted_at": "2026-12-14T20:45:10.380447Z",
+   "age_seconds": 17,
    "changing_sources_count": 1,
    "corroborated": false,
    "corroborated_age_seconds": null,
@@ -75270,32 +75145,32 @@
    },
    "games": [
     [
-     0
+     5
     ],
     [
-     0
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "15",
-    "30"
+    "40",
+    "15"
    ],
-   "received_at": "2026-12-14T20:00:30.308083Z",
-   "sequence": 5,
+   "received_at": "2026-12-14T20:45:10.154100Z",
+   "sequence": 73,
    "server": 1,
    "sets": [
     0,
     0
    ],
-   "sources_count": 1,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-14T20:00:38.896628Z",
+   "timestamp": "2026-12-14T20:45:26.755817Z",
    "puntos": [
-    "15",
-    "30"
+    "40",
+    "15"
    ],
    "saca": 1
   },
@@ -76471,26 +76346,75 @@
   "superficie": "clay",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-12-14T14:10:00Z",
+  "horario": "2026-12-14T20:10:00Z",
   "j1": {
    "id": 347,
-   "nombre": "V. Goncalves",
+   "nombre": "Vitor Ceolin Joao Goncalves",
    "pais": "bra",
-   "ranking": null
+   "ranking": 966
   },
   "j2": {
    "id": 2050,
-   "nombre": "T. F. Wong",
+   "nombre": "Tsz Fu Wong",
    "pais": "hkg",
-   "ranking": null
+   "ranking": 1563
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T18:45:28.781Z",
+  "visto": "2026-12-14T20:45:29.580Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15286",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-14T20:45:14.031892Z",
+   "age_seconds": 14,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     6,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 6,
+   "origin": "observed",
+   "points": [
+    "15",
+    "15"
+   ],
+   "received_at": "2026-12-14T20:45:13.823151Z",
+   "sequence": 48,
+   "server": 1,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-14T20:45:22.086031Z",
+   "puntos": [
+    "15",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "232337": {
   "id": 232337,
@@ -76501,26 +76425,73 @@
   "superficie": "clay",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-12-14T14:10:00Z",
+  "horario": "2026-12-14T20:20:00Z",
   "j1": {
    "id": 2410,
-   "nombre": "T. Martinez",
+   "nombre": "Tomas Martinez",
    "pais": "arg",
-   "ranking": null
+   "ranking": 773
   },
   "j2": {
    "id": 15812,
-   "nombre": "E. Bogo",
+   "nombre": "Enrique Bogo",
    "pais": "bra",
-   "ranking": null
+   "ranking": 1768
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T18:45:28.781Z",
+  "visto": "2026-12-14T20:45:29.580Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15286",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-14T20:45:10.390084Z",
+   "age_seconds": 17,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-14T20:45:10.154101Z",
+   "sequence": 28,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-14T20:45:26.775560Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "232338": {
   "id": 232338,
@@ -76610,26 +76581,75 @@
   "superficie": "clay",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2026-12-14T14:10:00Z",
+  "horario": "2026-12-14T20:05:00Z",
   "j1": {
    "id": 582,
-   "nombre": "E. Camargo Lima",
+   "nombre": "Enzo Camargo Lima",
    "pais": "bra",
-   "ranking": null
+   "ranking": 1214
   },
   "j2": {
    "id": 36444,
-   "nombre": "B. Malacarne",
+   "nombre": "Bruno Vieira Alves Malacarne Bruno",
    "pais": "bra",
-   "ranking": null
+   "ranking": 2007
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T18:45:28.781Z",
+  "visto": "2026-12-14T20:45:29.580Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15286",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-14T20:43:49.900722Z",
+   "age_seconds": 98,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     6,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-14T20:43:49.478299Z",
+   "sequence": 57,
+   "server": 1,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-14T20:45:20.369768Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "232350": {
   "id": 232350,
@@ -77215,7 +77235,7 @@
    "ranking": 2091
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-14T20:00:39.318Z",
   "tier": "challenger_50",
