@@ -70241,32 +70241,79 @@
  "231869": {
   "id": 231869,
   "tour": "challenger",
-  "torneo": "Guanzate (Italy)",
-  "ronda": "Guanzate - 1/16-finals",
+  "torneo": "Guanzate, Italy",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-14T13:45:00Z",
+  "horario": "2026-12-14T14:30:00Z",
   "j1": {
    "id": 611,
    "nombre": "Matisse Bobichon",
    "pais": "fra",
-   "ranking": 570
+   "ranking": 576
   },
   "j2": {
    "id": 947,
    "nombre": "Millen Hurrion",
    "pais": "gbr",
-   "ranking": 508
+   "ranking": 517
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T12:45:30.427Z",
-  "torneoClave": "challenger|Guanzate (Italy)",
+  "visto": "2026-12-14T14:45:31.680Z",
+  "torneoClave": "challenger|Guanzate, Italy",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15284",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-14T14:45:09.935478Z",
+   "age_seconds": 21,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "30",
+    "30"
+   ],
+   "received_at": "2026-12-14T14:45:09.875813Z",
+   "sequence": 26,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-14T14:45:20.610058Z",
+   "puntos": [
+    "30",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231870": {
   "id": 231870,
@@ -70623,7 +70670,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T14:00:54.371Z",
+  "visto": "2026-12-14T14:45:31.680Z",
   "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
   "importante": false,
@@ -70631,11 +70678,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T14:00:29.975534Z",
-   "age_seconds": 24,
+   "accepted_at": "2026-12-14T14:44:40.083353Z",
+   "age_seconds": 51,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -70643,31 +70690,33 @@
    },
    "games": [
     [
-     0
+     1,
+     1
     ],
     [
-     0
+     6,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "15",
+    "30",
     "15"
    ],
-   "received_at": "2026-12-14T14:00:29.726230Z",
-   "sequence": 4,
+   "received_at": "2026-12-14T14:44:39.901257Z",
+   "sequence": 65,
    "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-14T14:00:47.014620Z",
+   "timestamp": "2026-12-14T14:45:30.305115Z",
    "puntos": [
-    "15",
+    "30",
     "15"
    ],
    "saca": 2
@@ -76368,9 +76417,9 @@
  "232351": {
   "id": 232351,
   "tour": "challenger",
-  "torneo": "Guanzate (Italy)",
-  "ronda": "Guanzate - Final",
-  "rondaCod": "F",
+  "torneo": "Guanzate, Italy, Qualifying",
+  "ronda": "Qualification Final",
+  "rondaCod": "Q",
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
@@ -76390,7 +76439,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T14:00:54.371Z",
+  "visto": "2026-12-14T14:45:31.680Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -76398,45 +76447,44 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T13:59:49.627134Z",
-   "age_seconds": 64,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 0,
-   "deciding_match_tiebreak_next": false,
-   "deciding_set": {
-    "basis": "default",
-    "rule": "full_set"
-   },
+   "accepted_at": "2026-12-14T14:45:31.371355Z",
+   "age_seconds": 0,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": null,
+   "deciding_set": null,
    "games": [
     [
      6,
-     5
+     6,
+     1
     ],
     [
      4,
-     4
+     7,
+     1
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "0",
+    "15",
     "15"
    ],
-   "received_at": "2026-12-14T13:59:48.851100Z",
-   "sequence": 145,
+   "received_at": "2026-12-14T14:45:30.989198Z",
+   "sequence": 196,
    "server": 1,
    "sets": [
     1,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-14T14:00:47.567497Z",
+   "timestamp": "2026-12-14T14:45:31.371352Z",
    "puntos": [
-    "0",
+    "15",
     "15"
    ],
    "saca": 1
@@ -76497,7 +76545,7 @@
    "ranking": 529
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-14T14:00:54.371Z",
   "tier": "challenger_50",
