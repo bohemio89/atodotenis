@@ -51415,86 +51415,6 @@
   "confirmado": false,
   "ganador": null
  },
- "229402": {
-  "id": 229402,
-  "tour": "challenger",
-  "torneo": "Monastir 3, Tunisia, Qualifying",
-  "ronda": "Qualification Final",
-  "rondaCod": "F",
-  "superficie": "hard",
-  "clasificacion": true,
-  "genero": "men",
-  "horario": "2026-12-07T12:15:00Z",
-  "j1": {
-   "id": 1044,
-   "nombre": "Federico Iannaccone",
-   "pais": "ita",
-   "ranking": 565
-  },
-  "j2": {
-   "id": 2099,
-   "nombre": "Alberto Barroso Campos",
-   "pais": "esp",
-   "ranking": 822
-  },
-  "dobles": false,
-  "estado": "finalizado",
-  "motivo": null,
-  "visto": "2026-12-07T21:30:35.350Z",
-  "tier": "challenger_50",
-  "importante": false,
-  "torneoId": "14929",
-  "cubierto": false,
-  "resultado": null,
-  "score": {
-   "accepted_at": "2026-12-07T14:59:36.737795Z",
-   "age_seconds": 67,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 5,
-   "deciding_match_tiebreak_next": false,
-   "deciding_set": {
-    "basis": "default",
-    "rule": "full_set"
-   },
-   "games": [
-    [
-     3,
-     7,
-     3
-    ],
-    [
-     6,
-     5,
-     4
-    ]
-   ],
-   "is_tiebreak": false,
-   "observed_age_seconds": 5,
-   "origin": "observed",
-   "points": [
-    "40",
-    "40"
-   ],
-   "received_at": "2026-12-07T14:59:35.847787Z",
-   "sequence": 190,
-   "server": 2,
-   "sets": [
-    1,
-    1
-   ],
-   "sources_count": 2,
-   "stale": false,
-   "timestamp": "2026-12-07T15:00:14.225622Z",
-   "puntos": [
-    "40",
-    "40"
-   ],
-   "saca": 2
-  },
-  "confirmado": false,
-  "ganador": null
- },
  "229403": {
   "id": 229403,
   "tour": "challenger",
@@ -70731,7 +70651,7 @@
    "ranking": 406
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-14T11:45:27.545Z",
   "torneoClave": "challenger|Limoges",
@@ -70789,33 +70709,80 @@
  },
  "231883": {
   "id": 231883,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-14T12:00:00Z",
+  "horario": "2026-12-14T12:30:00Z",
   "j1": {
-   "id": 2951,
-   "nombre": "Jenny Lim",
-   "pais": "fra",
-   "ranking": 325
-  },
-  "j2": {
    "id": 979,
    "nombre": "Lucrezia Stefanini",
    "pais": "ita",
    "ranking": 110
   },
+  "j2": {
+   "id": 2951,
+   "nombre": "Jenny Lim",
+   "pais": "fra",
+   "ranking": 323
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T06:45:29.622Z",
-  "torneoClave": "challenger_women|Limoges",
+  "visto": "2026-12-14T12:15:29.224Z",
+  "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "2249",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-14T12:15:09.106252Z",
+   "age_seconds": 19,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "0",
+    "40"
+   ],
+   "received_at": "2026-12-14T12:15:08.697833Z",
+   "sequence": 5,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 1,
+   "stale": false,
+   "timestamp": "2026-12-14T12:15:25.688574Z",
+   "puntos": [
+    "0",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231884": {
   "id": 231884,
@@ -76014,7 +75981,7 @@
    "ranking": 717
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-14T11:45:27.545Z",
   "torneoClave": "challenger|Guanzate (Italy)",
@@ -76235,7 +76202,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-14T11:45:27.545Z",
+  "visto": "2026-12-14T12:15:29.224Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -76243,11 +76210,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T11:45:20.324951Z",
-   "age_seconds": 7,
+   "accepted_at": "2026-12-14T12:14:43.921073Z",
+   "age_seconds": 44,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 2,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -76256,33 +76223,33 @@
    "games": [
     [
      7,
-     2
+     6
     ],
     [
      6,
-     1
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
     "40",
-    "0"
+    "15"
    ],
-   "received_at": "2026-12-14T11:45:19.810368Z",
-   "sequence": 97,
+   "received_at": "2026-12-14T12:14:43.274803Z",
+   "sequence": 138,
    "server": 1,
    "sets": [
     1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-14T11:45:20.324947Z",
+   "timestamp": "2026-12-14T12:15:06.339990Z",
    "puntos": [
     "40",
-    "0"
+    "15"
    ],
    "saca": 1
   },
