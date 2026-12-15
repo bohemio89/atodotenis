@@ -71591,7 +71591,7 @@
    "ranking": 283
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-15T21:00:41.993Z",
   "torneoClave": "challenger|Limoges",
@@ -76858,7 +76858,7 @@
    "ranking": 636
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-15T21:00:41.993Z",
   "torneoClave": "challenger|La Paz 2, Bolivia",
@@ -80795,8 +80795,8 @@
  "232836": {
   "id": 232836,
   "tour": "challenger",
-  "torneo": "La Paz 2, Bolivia",
-  "ronda": "Round of 32",
+  "torneo": "La Paz 2 (Bolivia)",
+  "ronda": "La Paz 2 - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
@@ -80817,17 +80817,17 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-15T21:00:41.993Z",
-  "torneoClave": "challenger|La Paz 2, Bolivia",
+  "visto": "2026-12-15T21:45:29.814Z",
+  "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "15285",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-15T21:00:14.972758Z",
-   "age_seconds": 26,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-15T21:45:11.802779Z",
+   "age_seconds": 17,
+   "changing_sources_count": 1,
    "corroborated": true,
    "corroborated_age_seconds": 8,
    "deciding_match_tiebreak_next": false,
@@ -80837,34 +80837,36 @@
    },
    "games": [
     [
+     3,
      2
     ],
     [
+     6,
      5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 8,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "30",
+    "40"
    ],
-   "received_at": "2026-12-15T21:00:14.321253Z",
-   "sequence": 54,
-   "server": 1,
+   "received_at": "2026-12-15T21:45:11.089574Z",
+   "sequence": 104,
+   "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-15T21:00:40.755974Z",
+   "timestamp": "2026-12-15T21:45:21.551469Z",
    "puntos": [
-    "0",
-    "0"
+    "30",
+    "40"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -80951,32 +80953,79 @@
  "232838": {
   "id": 232838,
   "tour": "challenger",
-  "torneo": "La Paz 2 (Bolivia) - Qualification",
+  "torneo": "La Paz 2 (Bolivia)",
   "ronda": "La Paz 2 - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-15T20:35:00Z",
+  "horario": "2026-12-15T21:30:00Z",
   "j1": {
-   "id": 11753,
-   "nombre": "S. Lora",
-   "pais": "bol",
-   "ranking": null
+   "id": 2021,
+   "nombre": "Adhithya Ganesan",
+   "pais": "usa",
+   "ranking": 809
   },
   "j2": {
-   "id": 2021,
-   "nombre": "A. Ganesan",
-   "pais": "usa",
-   "ranking": null
+   "id": 11753,
+   "nombre": "Santiago Lora",
+   "pais": "bol",
+   "ranking": 2191
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-15T18:30:46.633Z",
-  "torneoClave": "challenger|La Paz 2 (Bolivia) - Qualification",
+  "visto": "2026-12-15T21:45:29.814Z",
+  "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15285",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-15T21:45:20.243614Z",
+   "age_seconds": 9,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 8,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-15T21:45:20.107497Z",
+   "sequence": 27,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-15T21:45:28.549351Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "232839": {
   "id": 232839,
@@ -81001,7 +81050,7 @@
    "ranking": 1523
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-15T21:00:41.993Z",
   "torneoClave": "challenger|La Paz 2, Bolivia",
