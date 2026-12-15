@@ -70147,7 +70147,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-15T20:15:45.844Z",
   "torneoClave": "challenger|Guanzate (Italy)",
@@ -71570,33 +71570,82 @@
  },
  "231884": {
   "id": 231884,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - 1/16-finals",
   "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-15T19:45:00Z",
+  "horario": "2026-12-15T20:20:00Z",
   "j1": {
    "id": 850,
    "nombre": "Greet Minnen",
    "pais": "bel",
-   "ranking": 185
+   "ranking": 186
   },
   "j2": {
    "id": 2953,
    "nombre": "Gina Feistel",
    "pais": "pol",
-   "ranking": 284
+   "ranking": 283
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-15T18:30:46.633Z",
-  "torneoClave": "challenger_women|Limoges",
+  "visto": "2026-12-15T21:00:41.993Z",
+  "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "2249",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-15T20:59:52.279838Z",
+   "age_seconds": 49,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     6,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "AD",
+    "40"
+   ],
+   "received_at": "2026-12-15T20:59:52.098456Z",
+   "sequence": 63,
+   "server": 2,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-15T21:00:33.768749Z",
+   "puntos": [
+    "AD",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231885": {
   "id": 231885,
@@ -76789,8 +76838,8 @@
  "232267": {
   "id": 232267,
   "tour": "challenger",
-  "torneo": "La Paz 2 (Bolivia)",
-  "ronda": "La Paz 2 - 1/16-finals",
+  "torneo": "La Paz 2, Bolivia",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
@@ -76811,19 +76860,19 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-15T20:15:45.844Z",
-  "torneoClave": "challenger|La Paz 2 (Bolivia)",
+  "visto": "2026-12-15T21:00:41.993Z",
+  "torneoClave": "challenger|La Paz 2, Bolivia",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "15285",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-15T20:13:55.722306Z",
-   "age_seconds": 110,
+   "accepted_at": "2026-12-15T21:00:10.216053Z",
+   "age_seconds": 31,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -76832,32 +76881,34 @@
    "games": [
     [
      2,
-     4
+     6,
+     2
     ],
     [
      6,
-     1
+     4,
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "0",
+    "15",
     "0"
    ],
-   "received_at": "2026-12-15T20:13:55.378365Z",
-   "sequence": 90,
+   "received_at": "2026-12-15T21:00:10.040668Z",
+   "sequence": 146,
    "server": 2,
    "sets": [
-    0,
+    1,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-15T20:15:41.619793Z",
+   "timestamp": "2026-12-15T21:00:36.435300Z",
    "puntos": [
-    "0",
+    "15",
     "0"
    ],
    "saca": 2
@@ -80744,32 +80795,79 @@
  "232836": {
   "id": 232836,
   "tour": "challenger",
-  "torneo": "La Paz 2 (Bolivia) - Qualification",
-  "ronda": "La Paz 2 - 1/16-finals",
+  "torneo": "La Paz 2, Bolivia",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-15T20:10:00Z",
+  "horario": "2026-12-15T20:25:00Z",
   "j1": {
    "id": 367,
-   "nombre": "M. Covato",
+   "nombre": "Matteo Covato",
    "pais": "ita",
-   "ranking": null
+   "ranking": 847
   },
   "j2": {
    "id": 8793,
-   "nombre": "S. L. Hernandez R.",
+   "nombre": "Sergio Luis Hernandez Ramirez",
    "pais": "col",
-   "ranking": null
+   "ranking": 1065
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-15T18:30:46.633Z",
-  "torneoClave": "challenger|La Paz 2 (Bolivia) - Qualification",
+  "visto": "2026-12-15T21:00:41.993Z",
+  "torneoClave": "challenger|La Paz 2, Bolivia",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15285",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-15T21:00:14.972758Z",
+   "age_seconds": 26,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 8,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     5
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-15T21:00:14.321253Z",
+   "sequence": 54,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-15T21:00:40.755974Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "232837": {
   "id": 232837,
@@ -80883,32 +80981,81 @@
  "232839": {
   "id": 232839,
   "tour": "challenger",
-  "torneo": "La Paz 2 (Bolivia) - Qualification",
-  "ronda": "La Paz 2 - 1/16-finals",
+  "torneo": "La Paz 2, Bolivia",
+  "ronda": "Round of 32",
   "rondaCod": "R32",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-15T20:10:00Z",
+  "horario": "2026-12-15T20:15:00Z",
   "j1": {
    "id": 911,
-   "nombre": "B. Perez",
+   "nombre": "Benjamin Perez",
    "pais": "chi",
-   "ranking": null
+   "ranking": 1804
   },
   "j2": {
    "id": 2369,
-   "nombre": "M. Mouilleron Salvo",
+   "nombre": "Manuel Mouilleron Salvo",
    "pais": "arg",
-   "ranking": null
+   "ranking": 1523
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-15T18:30:46.633Z",
-  "torneoClave": "challenger|La Paz 2 (Bolivia) - Qualification",
+  "visto": "2026-12-15T21:00:41.993Z",
+  "torneoClave": "challenger|La Paz 2, Bolivia",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15285",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-15T21:00:21.973653Z",
+   "age_seconds": 19,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     6,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "30",
+    "0"
+   ],
+   "received_at": "2026-12-15T21:00:21.005161Z",
+   "sequence": 57,
+   "server": 2,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-15T21:00:32.329316Z",
+   "puntos": [
+    "30",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "232840": {
   "id": 232840,
@@ -81042,7 +81189,7 @@
    "ranking": 1097
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-15T20:15:45.844Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
