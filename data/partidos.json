@@ -67922,7 +67922,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-15T10:00:57.959Z",
   "torneoClave": "challenger|Nonthaburi 4",
@@ -69338,7 +69338,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-15T10:00:57.959Z",
+  "visto": "2026-12-15T10:45:39.925Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -69346,11 +69346,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-15T10:00:43.285254Z",
-   "age_seconds": 14,
+   "accepted_at": "2026-12-15T10:44:59.499535Z",
+   "age_seconds": 40,
    "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -69358,32 +69358,34 @@
    },
    "games": [
     [
-     4
+     6,
+     5
     ],
     [
-     1
+     2,
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "0",
-    "40"
+    "15"
    ],
-   "received_at": "2026-12-15T10:00:43.237514Z",
-   "sequence": 33,
+   "received_at": "2026-12-15T10:44:59.254104Z",
+   "sequence": 91,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-15T10:00:51.565658Z",
+   "timestamp": "2026-12-15T10:45:32.640185Z",
    "puntos": [
     "0",
-    "40"
+    "15"
    ],
    "saca": 2
   },
@@ -69478,26 +69480,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-15T09:00:00Z",
+  "horario": "2026-12-15T10:35:00Z",
   "j1": {
-   "id": 10956,
-   "nombre": "Ognjen Milić",
-   "pais": "srb",
-   "ranking": 377
-  },
-  "j2": {
    "id": 673,
    "nombre": "Moerani Bouzige",
    "pais": "aus",
    "ranking": 433
   },
+  "j2": {
+   "id": 10956,
+   "nombre": "Ognjen Milić",
+   "pais": "srb",
+   "ranking": 399
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-15T06:45:30.078Z",
+  "visto": "2026-12-15T10:45:39.925Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11755",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-15T10:45:13.368061Z",
+   "age_seconds": 26,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "40",
+    "40"
+   ],
+   "received_at": "2026-12-15T10:45:13.096609Z",
+   "sequence": 19,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-15T10:45:38.469096Z",
+   "puntos": [
+    "40",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231839": {
   "id": 231839,
@@ -70556,7 +70605,7 @@
    "ranking": 281
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-15T10:00:57.959Z",
   "torneoClave": "challenger|Guanzate (Italy)",
@@ -71191,7 +71240,7 @@
    "ranking": 176
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-15T10:00:57.959Z",
   "torneoClave": "challenger|Limoges",
@@ -78710,7 +78759,7 @@
    "ranking": 1056
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-15T10:00:57.959Z",
   "torneoClave": "challenger|Nonthaburi 4",
@@ -79078,7 +79127,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-15T10:00:57.959Z",
+  "visto": "2026-12-15T10:45:39.925Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -79086,11 +79135,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-15T10:00:39.481057Z",
-   "age_seconds": 18,
+   "accepted_at": "2026-12-15T10:42:45.829428Z",
+   "age_seconds": 173,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "corroborated_age_seconds": 134,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -79098,32 +79147,34 @@
    },
    "games": [
     [
-     6
+     6,
+     5
     ],
     [
+     7,
      6
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 0,
+   "is_tiebreak": false,
+   "observed_age_seconds": 134,
    "origin": "observed",
    "points": [
-    "3",
-    "5"
+    "30",
+    "40"
    ],
-   "received_at": "2026-12-15T10:00:39.340545Z",
-   "sequence": 75,
+   "received_at": "2026-12-15T10:42:45.235617Z",
+   "sequence": 140,
    "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 3,
-   "stale": false,
-   "timestamp": "2026-12-15T10:00:55.762634Z",
+   "sources_count": 0,
+   "stale": true,
+   "timestamp": "2026-12-15T10:43:11.006870Z",
    "puntos": [
-    "3",
-    "5"
+    "30",
+    "40"
    ],
    "saca": 1
   },
