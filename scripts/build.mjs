@@ -16,6 +16,31 @@ const DIST = path.join(ROOT, 'dist', EN ? 'en' : '');
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(path.join(DIST, 'nota'), { recursive: true });
 if (!EN) fs.cpSync(path.join(ROOT, 'static'), DIST, { recursive: true });
+// Vercel gratis guarda cada publicación (10 GB en total): no se suben pruebas, candidatos ni las placas de Instagram
+// que ya se publicaron hace más de 3 días. Las fotos de jugadores solo van si alguna nota las usa.
+if (!EN) {
+  const IG = path.join(DIST, 'ig');
+  const borrar = (f) => fs.rmSync(f, { recursive: true, force: true });
+  borrar(path.join(IG, 'prueba')); borrar(path.join(IG, 'candidatos'));
+  for (const f of fs.existsSync(IG) ? fs.readdirSync(IG) : []) if (/^prueba.*\.html$/.test(f)) borrar(path.join(IG, f));
+  let textoNotas = '';
+  for (const d of ['content', 'content/notas']) for (const f of fs.existsSync(path.join(ROOT, d)) ? fs.readdirSync(path.join(ROOT, d)) : []) if (f.endsWith('.json')) textoNotas += fs.readFileSync(path.join(ROOT, d, f), 'utf8');
+  const dirFotos = path.join(IG, 'fotos');
+  for (const f of fs.existsSync(dirFotos) ? fs.readdirSync(dirFotos) : []) if (!textoNotas.includes(`/ig/fotos/${f}`)) borrar(path.join(dirFotos, f));
+  let pub = []; try { pub = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/instagram.json'), 'utf8')).publicadas || []; } catch {}
+  const viejos = pub.filter((x) => x.slug && Date.now() - Date.parse(x.fecha || 0) > 3 * 864e5).map((x) => x.slug).sort((a, b) => b.length - a.length);
+  const recientes = new Set(pub.filter((x) => x.slug && Date.now() - Date.parse(x.fecha || 0) <= 3 * 864e5).map((x) => x.slug));
+  const limpiar = (dir) => {
+    for (const f of fs.readdirSync(dir)) {
+      const ruta = path.join(dir, f);
+      if (fs.statSync(ruta).isDirectory()) { if (f !== 'fotos') limpiar(ruta); continue; }
+      if (textoNotas.includes(f)) continue;
+      const s = viejos.find((v) => f === `${v}.jpg` || f.startsWith(`${v}-`) || f.startsWith(`${v}.`));
+      if (s && ![...recientes].some((r) => f.startsWith(r))) borrar(ruta);
+    }
+  };
+  if (fs.existsSync(IG)) limpiar(IG);
+}
 
 const partidos = Object.values(leerJSON('data/partidos.json', {}));
 const avatares = leerJSON('data/avatares.json', {});
