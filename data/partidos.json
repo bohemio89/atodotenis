@@ -52117,7 +52117,7 @@
    "ranking": 445
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-16T12:00:43.149Z",
   "torneoClave": "challenger|Guanzate (Italy)",
@@ -52987,7 +52987,7 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-16T12:15:00Z",
+  "horario": "2026-12-16T12:00:00Z",
   "j1": {
    "id": 303,
    "nombre": "Shuai Zhang",
@@ -53003,7 +53003,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T12:00:43.149Z",
+  "visto": "2026-12-16T12:45:39.591Z",
   "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
   "importante": false,
@@ -53011,8 +53011,8 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-16T12:00:15.587525Z",
-   "age_seconds": 27,
+   "accepted_at": "2026-12-16T12:45:27.170735Z",
+   "age_seconds": 11,
    "changing_sources_count": 1,
    "corroborated": true,
    "corroborated_age_seconds": 0,
@@ -53023,32 +53023,34 @@
    },
    "games": [
     [
-     0
+     6,
+     3
     ],
     [
-     0
+     1,
+     2
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "40",
-    "30"
+    "15",
+    "0"
    ],
-   "received_at": "2026-12-16T12:00:15.401354Z",
-   "sequence": 7,
+   "received_at": "2026-12-16T12:45:26.956058Z",
+   "sequence": 77,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-16T12:00:40.287165Z",
+   "timestamp": "2026-12-16T12:45:35.592547Z",
    "puntos": [
-    "40",
-    "30"
+    "15",
+    "0"
    ],
    "saca": 1
   },
@@ -63317,12 +63319,12 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-16T12:00:00Z",
+  "horario": "2026-12-16T12:15:00Z",
   "j1": {
    "id": 550,
    "nombre": "Svyatoslav Gulin",
    "pais": "rus",
-   "ranking": 292
+   "ranking": 297
   },
   "j2": {
    "id": 1690,
@@ -63331,12 +63333,59 @@
    "ranking": 470
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T07:00:53.356Z",
+  "visto": "2026-12-16T12:45:39.591Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15284",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-16T12:45:20.577730Z",
+   "age_seconds": 17,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "40",
+    "30"
+   ],
+   "received_at": "2026-12-16T12:45:20.354549Z",
+   "sequence": 52,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-16T12:45:20.577726Z",
+   "puntos": [
+    "40",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233168": {
   "id": 233168,
@@ -63361,7 +63410,7 @@
    "ranking": 472
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-16T12:00:43.149Z",
   "torneoClave": "challenger|Guanzate (Italy)",
