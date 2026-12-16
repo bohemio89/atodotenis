@@ -3276,7 +3276,14 @@
   "nombre": "Blumenau",
   "tour": "challenger",
   "id": "5173",
-  "meta": null,
+  "meta": {
+   "ciudad": null,
+   "pais": null,
+   "categoria": "challenger",
+   "superficie": "clay",
+   "cubierto": false,
+   "genero": "men"
+  },
   "campeones": {},
   "primeraVez": "2026-12-14T18:30:00Z",
   "ultimaVez": "2026-12-17T13:00:00Z",
@@ -3298,7 +3305,7 @@
   },
   "campeones": {},
   "primeraVez": "2026-12-14T18:10:00Z",
-  "ultimaVez": "2026-12-16T21:30:00Z",
+  "ultimaVez": "2026-12-16T22:05:00Z",
   "superficie": "clay",
   "tier": "challenger_50"
  },
@@ -3414,11 +3421,37 @@
   "nombre": "Limoges, France",
   "tour": "challenger_women",
   "id": "2249",
-  "meta": null,
+  "meta": {
+   "ciudad": null,
+   "pais": null,
+   "categoria": "challenger",
+   "superficie": "hard",
+   "cubierto": true,
+   "genero": "women"
+  },
   "campeones": {},
   "primeraVez": "2026-12-16T13:15:00Z",
   "ultimaVez": "2026-12-16T13:15:00Z",
   "tier": "wta_125",
   "superficie": "hard"
+ },
+ "challenger|Blumenau, Brazil": {
+  "clave": "challenger|Blumenau, Brazil",
+  "nombre": "Blumenau, Brazil",
+  "tour": "challenger",
+  "id": "15286",
+  "meta": {
+   "ciudad": null,
+   "pais": null,
+   "categoria": null,
+   "superficie": "clay",
+   "cubierto": false,
+   "genero": "men"
+  },
+  "campeones": {},
+  "primeraVez": "2026-12-16T21:35:00Z",
+  "ultimaVez": "2026-12-16T21:35:00Z",
+  "tier": "challenger_50",
+  "superficie": "clay"
  }
 }
