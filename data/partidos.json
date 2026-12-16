@@ -81596,9 +81596,9 @@
    "ranking": 734
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-16T04:15:44.010Z",
+  "visto": "2026-12-16T05:00:45.838Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -81606,11 +81606,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-16T04:15:18.089591Z",
-   "age_seconds": 25,
+   "accepted_at": "2026-12-16T04:58:13.943352Z",
+   "age_seconds": 151,
    "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -81618,37 +81618,39 @@
    },
    "games": [
     [
-     5
+     6,
+     6
     ],
     [
+     3,
      3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 151,
    "origin": "observed",
    "points": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-16T04:15:17.923916Z",
-   "sequence": 60,
+   "received_at": "2026-12-16T04:58:13.685777Z",
+   "sequence": 115,
    "server": 1,
    "sets": [
-    0,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-16T04:15:42.747890Z",
+   "timestamp": "2026-12-16T04:58:13.943347Z",
    "puntos": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "233026": {
   "id": 233026,
@@ -81703,7 +81705,7 @@
    "ranking": 474
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-16T04:15:44.010Z",
   "torneoClave": "challenger|Nonthaburi 4",
@@ -81784,7 +81786,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T04:15:44.010Z",
+  "visto": "2026-12-16T05:00:45.659Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -81792,11 +81794,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-16T04:15:24.944592Z",
-   "age_seconds": 19,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-16T05:00:36.184408Z",
+   "age_seconds": 9,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -81804,32 +81806,34 @@
    },
    "games": [
     [
-     5
+     6,
+     3
     ],
     [
-     5
+     7,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "30",
-    "15"
+    "40",
+    "40"
    ],
-   "received_at": "2026-12-16T04:15:24.674428Z",
-   "sequence": 57,
+   "received_at": "2026-12-16T05:00:35.719996Z",
+   "sequence": 106,
    "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-16T04:15:24.944590Z",
+   "timestamp": "2026-12-16T05:00:36.184402Z",
    "puntos": [
-    "30",
-    "15"
+    "40",
+    "40"
    ],
    "saca": 2
   },
