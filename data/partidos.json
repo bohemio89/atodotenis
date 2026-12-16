@@ -67846,7 +67846,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-16T07:00:53.356Z",
   "torneoClave": "challenger|Nonthaburi 4",
@@ -68152,17 +68152,17 @@
  },
  "231775": {
   "id": 231775,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Nonthaburi 4",
   "ronda": "Nonthaburi 4 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-16T07:00:00Z",
+  "horario": "2026-12-16T07:10:00Z",
   "j1": {
    "id": 49166,
-   "nombre": "Loof/ Samrej",
+   "nombre": "Loof / Samrej",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -68172,7 +68172,7 @@
   },
   "j2": {
    "id": 49167,
-   "nombre": "Delaney/ Padgham",
+   "nombre": "Delaney / Padgham",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -68181,16 +68181,63 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T07:00:53.356Z",
+  "visto": "2026-12-16T07:45:28.159Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11760",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-16T07:44:59.894761Z",
+   "age_seconds": 28,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     5
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-16T07:44:59.751659Z",
+   "sequence": 52,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-16T07:45:24.302006Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231776": {
   "id": 231776,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Nonthaburi 4",
   "ronda": "Nonthaburi 4 - 1/8-finals",
   "rondaCod": "R16",
@@ -68221,7 +68268,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T07:00:53.356Z",
+  "visto": "2026-12-16T07:45:28.159Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -68229,11 +68276,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-16T07:00:40.799286Z",
-   "age_seconds": 12,
+   "accepted_at": "2026-12-16T07:45:10.227149Z",
+   "age_seconds": 17,
    "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "corroborated": true,
+   "corroborated_age_seconds": 8,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -68241,34 +68288,36 @@
    },
    "games": [
     [
-     0
+     6,
+     1
     ],
     [
-     1
+     3,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "40",
-    "30"
+    "0"
    ],
-   "received_at": "2026-12-16T07:00:40.699071Z",
-   "sequence": 14,
-   "server": 2,
+   "received_at": "2026-12-16T07:45:10.050514Z",
+   "sequence": 70,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-16T07:00:49.056334Z",
+   "timestamp": "2026-12-16T07:45:26.682068Z",
    "puntos": [
     "40",
-    "30"
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
