@@ -35918,7 +35918,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-16T19:26:45.225Z",
   "torneoClave": "challenger|Guanzate (Italy)",
@@ -39435,32 +39435,22 @@
   "motivo": null,
   "visto": "2026-12-16T19:26:45.225Z",
   "torneoClave": "challenger|Blumenau",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "231927": {
   "id": 231927,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Blumenau",
   "ronda": "Blumenau - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-16T19:15:00Z",
+  "horario": "2026-12-16T19:30:00Z",
   "j1": {
-   "id": 37865,
-   "nombre": "Loureiro/  Remondy Pagotto",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    null,
-    null
-   ]
-  },
-  "j2": {
    "id": 19685,
-   "nombre": "Cigarran/ De La Fuente",
+   "nombre": "Cigarran / Santiago De La Fuente",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -39468,37 +39458,84 @@
     "arg"
    ]
   },
+  "j2": {
+   "id": 37865,
+   "nombre": "Joao Victor Couto Loureiro / Victor Hugo Remondy Pagotto",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "bra",
+    "bra"
+   ]
+  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T19:26:45.225Z",
+  "visto": "2026-12-16T20:00:43.108Z",
   "torneoClave": "challenger|Blumenau",
-  "tier": null,
-  "importante": false
+  "tier": "challenger_50",
+  "importante": false,
+  "torneoId": "5173",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-16T20:00:05.938848Z",
+   "age_seconds": 35,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     5
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "15",
+    "40"
+   ],
+   "received_at": "2026-12-16T20:00:05.563862Z",
+   "sequence": 53,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-16T20:00:39.752574Z",
+   "puntos": [
+    "15",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231928": {
   "id": 231928,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Blumenau",
   "ronda": "Blumenau - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-16T19:45:00Z",
+  "horario": "2026-12-16T19:50:00Z",
   "j1": {
-   "id": 49183,
-   "nombre": "Goncalves/ Wong",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    null,
-    null
-   ]
-  },
-  "j2": {
-   "id": 41283,
-   "nombre": "Chabalgoity/ Fontes Damorim",
+   "id": 41450,
+   "nombre": "Chabalgoity / Francisco Fontes Damorim",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -39506,13 +39543,70 @@
     "bra"
    ]
   },
+  "j2": {
+   "id": 49183,
+   "nombre": "Goncalves / Wong",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    null
+   ]
+  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T19:26:45.225Z",
+  "visto": "2026-12-16T20:00:43.108Z",
   "torneoClave": "challenger|Blumenau",
-  "tier": null,
-  "importante": false
+  "tier": "challenger_50",
+  "importante": false,
+  "torneoId": "5173",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-16T20:00:37.077531Z",
+   "age_seconds": 4,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "40",
+    "40"
+   ],
+   "received_at": "2026-12-16T20:00:29.966844Z",
+   "sequence": 20,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-16T20:00:37.077528Z",
+   "puntos": [
+    "40",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231929": {
   "id": 231929,
@@ -39804,17 +39898,17 @@
  },
  "231937": {
   "id": 231937,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "La Paz 2 (Bolivia)",
   "ronda": "La Paz 2 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-16T20:00:00Z",
+  "horario": "2026-12-16T19:55:00Z",
   "j1": {
    "id": 48506,
-   "nombre": "Dickerson/ Osorio",
+   "nombre": "Dickerson / Osorio",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -39824,21 +39918,68 @@
   },
   "j2": {
    "id": 49189,
-   "nombre": "Cuellar Lorberg/ Munoz Navia",
+   "nombre": "Agustin Eduardo Cuellar Lorberg / Munoz Navia",
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
+    "bol",
     "bol"
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T19:26:45.225Z",
+  "visto": "2026-12-16T20:00:43.108Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15285",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-16T20:00:14.216018Z",
+   "age_seconds": 27,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "40",
+    "30"
+   ],
+   "received_at": "2026-12-16T20:00:13.836665Z",
+   "sequence": 12,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-16T20:00:39.758289Z",
+   "puntos": [
+    "40",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231938": {
   "id": 231938,
@@ -42085,7 +42226,7 @@
    "ranking": 820
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-16T19:26:45.225Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
@@ -46465,7 +46606,7 @@
    "ranking": 722
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-16T19:26:45.225Z",
   "torneoClave": "challenger_women|Limoges",
@@ -49251,7 +49392,7 @@
    "ranking": 288
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-16T19:26:45.225Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
@@ -49369,33 +49510,80 @@
  },
  "233269": {
   "id": 233269,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-16T19:50:00Z",
+  "horario": "2026-12-16T20:00:00Z",
   "j1": {
-   "id": 850,
-   "nombre": "Greet Minnen",
-   "pais": "bel",
-   "ranking": 186
-  },
-  "j2": {
    "id": 540,
    "nombre": "Maria Timofeeva",
    "pais": "uzb",
    "ranking": 70
   },
+  "j2": {
+   "id": 850,
+   "nombre": "Greet Minnen",
+   "pais": "bel",
+   "ranking": 186
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T19:26:45.225Z",
-  "torneoClave": "challenger_women|Limoges",
+  "visto": "2026-12-16T20:00:43.109Z",
+  "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "2249",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-16T20:00:41.381728Z",
+   "age_seconds": 0,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "0",
+    "40"
+   ],
+   "received_at": "2026-12-16T20:00:41.013591Z",
+   "sequence": 14,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-16T20:00:41.381726Z",
+   "puntos": [
+    "0",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233284": {
   "id": 233284,
@@ -49631,7 +49819,7 @@
   "motivo": null,
   "visto": "2026-12-16T19:26:45.225Z",
   "torneoClave": "challenger|Blumenau",
-  "tier": null,
+  "tier": "challenger_50",
   "importante": false
  },
  "233380": {
@@ -50112,7 +50300,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-16T19:26:45.225Z",
   "importante": false,
