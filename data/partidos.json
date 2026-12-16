@@ -68018,17 +68018,17 @@
  },
  "231774": {
   "id": 231774,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Nonthaburi 4",
   "ronda": "Nonthaburi 4 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-16T05:00:00Z",
+  "horario": "2026-12-16T05:15:00Z",
   "j1": {
    "id": 20307,
-   "nombre": "Delaney/ Purcell",
+   "nombre": "Delaney / Purcell",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -68038,7 +68038,7 @@
   },
   "j2": {
    "id": 48467,
-   "nombre": "Hsieh/ Zheng",
+   "nombre": "Hsieh / Zheng",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -68047,12 +68047,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T00:45:43.141Z",
+  "visto": "2026-12-16T05:45:27.066Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11760",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-16T05:45:14.223945Z",
+   "age_seconds": 12,
+   "changing_sources_count": 3,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     5
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "40",
+    "30"
+   ],
+   "received_at": "2026-12-16T05:45:08.049480Z",
+   "sequence": 51,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-16T05:45:14.223942Z",
+   "puntos": [
+    "40",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "231775": {
   "id": 231775,
@@ -81661,26 +81708,75 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-16T05:00:00Z",
+  "horario": "2026-12-16T05:15:00Z",
   "j1": {
    "id": 956,
    "nombre": "Robert Strombachs",
    "pais": "lat",
-   "ranking": 401
+   "ranking": 404
   },
   "j2": {
    "id": 1945,
    "nombre": "Muhamad Rifqi Fitriadi",
    "pais": "ina",
-   "ranking": 542
+   "ranking": 549
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T00:45:43.141Z",
+  "visto": "2026-12-16T05:45:27.066Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11755",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-16T05:43:07.704788Z",
+   "age_seconds": 139,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     6,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-16T05:43:07.606079Z",
+   "sequence": 53,
+   "server": 1,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 2,
+   "stale": true,
+   "timestamp": "2026-12-16T05:45:23.631054Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233053": {
   "id": 233053,
@@ -81786,7 +81882,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-16T05:00:45.659Z",
+  "visto": "2026-12-16T05:45:27.066Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -81794,11 +81890,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-16T05:00:36.184408Z",
+   "accepted_at": "2026-12-16T05:45:17.562838Z",
    "age_seconds": 9,
-   "changing_sources_count": 1,
+   "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -81807,35 +81903,37 @@
    "games": [
     [
      6,
-     3
+     6,
+     1
     ],
     [
      7,
-     0
+     3,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "40",
-    "40"
+    "0"
    ],
-   "received_at": "2026-12-16T05:00:35.719996Z",
-   "sequence": 106,
-   "server": 2,
+   "received_at": "2026-12-16T05:45:17.156697Z",
+   "sequence": 154,
+   "server": 1,
    "sets": [
-    0,
+    1,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-16T05:00:36.184402Z",
+   "timestamp": "2026-12-16T05:45:25.728789Z",
    "puntos": [
     "40",
-    "40"
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
