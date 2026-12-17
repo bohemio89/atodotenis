@@ -39872,7 +39872,7 @@
   "dobles": true,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -44102,7 +44102,7 @@
  },
  "232328": {
   "id": 232328,
-  "tour": "challenger",
+  "tour": "challenger_women_doubles",
   "torneo": "Limoges",
   "ronda": "Limoges - Quarter-finals",
   "rondaCod": "QF",
@@ -44131,10 +44131,10 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
-  "motivo": null,
-  "visto": "2026-12-17T19:00:47.238Z",
-  "torneoClave": "challenger|Limoges",
+  "estado": "cancelado",
+  "motivo": "retired",
+  "visto": "2026-12-17T19:45:36.316Z",
+  "torneoClave": "challenger_women|Limoges",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "2251",
@@ -47488,7 +47488,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger_women|Limoges",
   "tier": "wta_125",
   "importante": false,
@@ -48943,7 +48943,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -49024,7 +49024,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -49103,7 +49103,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger_women|Limoges",
   "tier": "wta_125",
   "importante": false,
@@ -49520,7 +49520,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -49601,7 +49601,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -49704,26 +49704,73 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T17:00:00Z",
+  "horario": "2026-12-17T19:15:00Z",
   "j1": {
    "id": 492,
    "nombre": "Lorenzo Joaquin Rodriguez",
    "pais": "arg",
-   "ranking": 491
+   "ranking": 497
   },
   "j2": {
    "id": 495,
    "nombre": "Alvaro Guillen Meza",
    "pais": "ecu",
-   "ranking": 546
+   "ranking": 523
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15286",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-17T19:45:28.853920Z",
+   "age_seconds": 7,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "0",
+    "15"
+   ],
+   "received_at": "2026-12-17T19:45:28.590176Z",
+   "sequence": 48,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-17T19:45:28.853914Z",
+   "puntos": [
+    "0",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233197": {
   "id": 233197,
@@ -49806,7 +49853,7 @@
  },
  "233224": {
   "id": 233224,
-  "tour": "challenger",
+  "tour": "challenger_women",
   "torneo": "Limoges",
   "ronda": "Limoges - 1/8-finals",
   "rondaCod": "R16",
@@ -49827,10 +49874,10 @@
    "ranking": 180
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T16:15:39.195Z",
-  "torneoClave": "challenger|Limoges",
+  "visto": "2026-12-17T19:45:36.316Z",
+  "torneoClave": "challenger_women|Limoges",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "2249",
@@ -49906,7 +49953,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T19:00:47.238Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -49914,11 +49961,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T19:00:09.182724Z",
-   "age_seconds": 38,
+   "accepted_at": "2026-12-17T19:45:00.368814Z",
+   "age_seconds": 35,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -49927,35 +49974,37 @@
    "games": [
     [
      6,
-     6
+     6,
+     4
     ],
     [
      2,
-     6
+     7,
+     2
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 3,
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "15",
+    "30"
    ],
-   "received_at": "2026-12-17T19:00:09.034611Z",
-   "sequence": 129,
-   "server": 2,
+   "received_at": "2026-12-17T19:45:00.158500Z",
+   "sequence": 179,
+   "server": 1,
    "sets": [
     1,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-17T19:00:43.281103Z",
+   "timestamp": "2026-12-17T19:45:34.737424Z",
    "puntos": [
-    "0",
-    "0"
+    "15",
+    "30"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -49983,9 +50032,9 @@
    "ranking": 877
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T16:15:39.195Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -50224,7 +50273,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -50287,7 +50336,7 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T21:30:00Z",
+  "horario": "2026-12-17T22:15:00Z",
   "j1": {
    "id": 421,
    "nombre": "Pedro Boscardin Dias",
@@ -50303,7 +50352,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false
@@ -50410,9 +50459,9 @@
    "ranking": 1804
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T17:33:47.214Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -50491,7 +50540,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T19:00:47.238Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -50499,11 +50548,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T19:00:22.888332Z",
-   "age_seconds": 24,
+   "accepted_at": "2026-12-17T19:44:10.539979Z",
+   "age_seconds": 85,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -50511,9 +50560,11 @@
    },
    "games": [
     [
-     2
+     6,
+     1
     ],
     [
+     4,
      2
     ]
    ],
@@ -50521,24 +50572,24 @@
    "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-17T19:00:22.593707Z",
-   "sequence": 24,
-   "server": 2,
+   "received_at": "2026-12-17T19:44:10.266550Z",
+   "sequence": 80,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-17T19:00:39.302911Z",
+   "timestamp": "2026-12-17T19:45:34.883857Z",
    "puntos": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -50566,9 +50617,9 @@
    "ranking": 1065
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T18:16:04.669Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -50723,9 +50774,9 @@
    "ranking": 809
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T19:00:47.238Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -50788,7 +50839,7 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T18:30:00Z",
+  "horario": "2026-12-17T20:45:00Z",
   "j1": {
    "id": 36910,
    "nombre": "Ribeiro/ Zormann Da Silva",
@@ -50812,7 +50863,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Blumenau",
   "tier": "challenger_50",
   "importante": false
@@ -50850,7 +50901,7 @@
   "dobles": true,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -50929,7 +50980,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false
@@ -50959,7 +51010,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false
@@ -50997,7 +51048,7 @@
   "dobles": true,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -51078,7 +51129,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger_women|Limoges",
   "tier": "wta_125",
   "importante": false,
@@ -51165,7 +51216,7 @@
   "dobles": true,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Nonthaburi 4, Thailand, Doubles",
   "tier": "challenger_50",
   "importante": false,
@@ -51250,9 +51301,9 @@
    ]
   },
   "dobles": true,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -51331,7 +51382,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -51410,7 +51461,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -51487,9 +51538,9 @@
    "ranking": 539
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T15:00:47.540Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -51570,7 +51621,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false
@@ -51693,14 +51744,14 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger_women|Limoges",
   "tier": "wta_125",
   "importante": false
  },
  "233520": {
   "id": 233520,
-  "tour": "challenger",
+  "tour": "challenger_doubles",
   "torneo": "Guanzate (Italy)",
   "ronda": "Guanzate - Quarter-finals",
   "rondaCod": "QF",
@@ -51729,9 +51780,9 @@
    ]
   },
   "dobles": true,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T14:15:42.989Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -51787,7 +51838,7 @@
  },
  "233521": {
   "id": 233521,
-  "tour": "challenger",
+  "tour": "challenger_doubles",
   "torneo": "Guanzate (Italy)",
   "ronda": "Guanzate - Quarter-finals",
   "rondaCod": "QF",
@@ -51816,9 +51867,9 @@
    ]
   },
   "dobles": true,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T16:15:39.195Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -51881,10 +51932,10 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T19:00:00Z",
+  "horario": "2026-12-17T19:25:00Z",
   "j1": {
    "id": 31220,
-   "nombre": "Covato/ Voelzke",
+   "nombre": "Covato / Gray Voelzke",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -51894,7 +51945,7 @@
   },
   "j2": {
    "id": 49185,
-   "nombre": "Brown/ Cooper",
+   "nombre": "Brown / Joe Cooper",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -51903,12 +51954,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15285",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-17T19:45:29.823424Z",
+   "age_seconds": 6,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "40",
+    "15"
+   ],
+   "received_at": "2026-12-17T19:45:29.643125Z",
+   "sequence": 35,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-17T19:45:29.823422Z",
+   "puntos": [
+    "40",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233523": {
   "id": 233523,
@@ -51933,9 +52031,9 @@
    "ranking": null
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T17:00:51.829Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -52014,9 +52112,9 @@
    "ranking": 287
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T17:00:51.829Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -52097,14 +52195,14 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia) - Qualification",
   "tier": "challenger_50",
   "importante": false
  },
  "233526": {
   "id": 233526,
-  "tour": "challenger",
+  "tour": "challenger_women",
   "torneo": "Limoges",
   "ronda": "Limoges - 1/8-finals",
   "rondaCod": "R16",
@@ -52125,10 +52223,10 @@
    "ranking": 272
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T15:00:47.540Z",
-  "torneoClave": "challenger|Limoges",
+  "visto": "2026-12-17T19:45:36.316Z",
+  "torneoClave": "challenger_women|Limoges",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "2249",
@@ -52183,7 +52281,7 @@
  },
  "233527": {
   "id": 233527,
-  "tour": "challenger",
+  "tour": "challenger_women",
   "torneo": "Limoges",
   "ronda": "Limoges - 1/8-finals",
   "rondaCod": "R16",
@@ -52204,10 +52302,10 @@
    "ranking": 143
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T18:16:04.669Z",
-  "torneoClave": "challenger|Limoges",
+  "visto": "2026-12-17T19:45:36.316Z",
+  "torneoClave": "challenger_women|Limoges",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "2249",
@@ -52293,7 +52391,7 @@
   "dobles": true,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -52349,10 +52447,10 @@
  },
  "233560": {
   "id": 233560,
-  "tour": "challenger",
+  "tour": "challenger_doubles",
   "torneo": "Guanzate (Italy)",
   "ronda": "Quarterfinals",
-  "rondaCod": "QF",
+  "rondaCod": null,
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -52378,9 +52476,9 @@
    ]
   },
   "dobles": true,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T16:15:39.195Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -52443,7 +52541,7 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T19:00:00Z",
+  "horario": "2026-12-17T20:15:00Z",
   "j1": {
    "id": 12015,
    "nombre": "Arias/ Zeballos",
@@ -52467,7 +52565,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false
@@ -52477,7 +52575,7 @@
   "tour": "challenger",
   "torneo": "Blumenau (Brazil) - Qualification",
   "ronda": "Round of 16",
-  "rondaCod": "R16",
+  "rondaCod": null,
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
@@ -52495,9 +52593,9 @@
    "ranking": 1564
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T18:16:04.669Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -52576,7 +52674,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia) - Qualification",
   "tier": "challenger_50",
   "importante": false
@@ -52606,7 +52704,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger_women|Limoges",
   "tier": "wta_125",
   "importante": false
@@ -52616,7 +52714,7 @@
   "tour": "challenger",
   "torneo": "Blumenau (Brazil) - Qualification",
   "ronda": "Round of 16",
-  "rondaCod": "R16",
+  "rondaCod": null,
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
@@ -52634,9 +52732,9 @@
    "ranking": 706
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T18:16:04.669Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -52694,12 +52792,12 @@
   "id": 233609,
   "tour": "challenger_doubles",
   "torneo": "Blumenau",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Blumenau - Quarter-finals",
+  "rondaCod": "QF",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T18:30:00Z",
+  "horario": "2026-12-17T20:30:00Z",
   "j1": {
    "id": 41283,
    "nombre": "Chabalgoity/ Fontes Damorim",
@@ -52723,7 +52821,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Blumenau",
   "tier": "challenger_50",
   "importante": false
@@ -52732,12 +52830,12 @@
   "id": 233610,
   "tour": "challenger_doubles",
   "torneo": "Blumenau",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Blumenau - Quarter-finals",
+  "rondaCod": "QF",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T17:00:00Z",
+  "horario": "2026-12-17T20:00:00Z",
   "j1": {
    "id": 49182,
    "nombre": "Orlov/ Ribero",
@@ -52761,7 +52859,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Blumenau",
   "tier": "challenger_50",
   "importante": false
@@ -52775,7 +52873,7 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T20:30:00Z",
+  "horario": "2026-12-17T21:10:00Z",
   "j1": {
    "id": 48506,
    "nombre": "Dickerson/ Osorio",
@@ -52799,7 +52897,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false
@@ -52813,7 +52911,7 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T20:30:00Z",
+  "horario": "2026-12-17T21:45:00Z",
   "j1": {
    "id": 48508,
    "nombre": "Gomez/ Perez",
@@ -52837,7 +52935,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false
@@ -52846,8 +52944,8 @@
   "id": 233690,
   "tour": "challenger",
   "torneo": "Nonthaburi 4",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "Nonthaburi 4 - Quarter-finals",
+  "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -52867,7 +52965,113 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
+  "torneoClave": "challenger|Nonthaburi 4",
+  "tier": "challenger_50",
+  "importante": false
+ },
+ "233735": {
+  "id": 233735,
+  "tour": "challenger",
+  "torneo": "Nonthaburi 4",
+  "ronda": "Nonthaburi 4 - Quarter-finals",
+  "rondaCod": "QF",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-18T05:30:00Z",
+  "j1": {
+   "id": 10956,
+   "nombre": "Ognjen Milić",
+   "pais": "srb",
+   "ranking": 413
+  },
+  "j2": {
+   "id": 670,
+   "nombre": "Jie Cui",
+   "pais": "chn",
+   "ranking": 374
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-12-17T19:45:36.316Z",
+  "torneoClave": "challenger|Nonthaburi 4",
+  "tier": "challenger_50",
+  "importante": false
+ },
+ "233736": {
+  "id": 233736,
+  "tour": "challenger_doubles",
+  "torneo": "Nonthaburi 4",
+  "ronda": "Nonthaburi 4 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-18T07:00:00Z",
+  "j1": {
+   "id": 49160,
+   "nombre": "Bax/ Delage",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "fra",
+    "fra"
+   ]
+  },
+  "j2": {
+   "id": 20307,
+   "nombre": "Delaney/ Purcell",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "aus",
+    "aus"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-12-17T19:45:36.316Z",
+  "torneoClave": "challenger|Nonthaburi 4",
+  "tier": "challenger_50",
+  "importante": false
+ },
+ "233737": {
+  "id": 233737,
+  "tour": "challenger_doubles",
+  "torneo": "Nonthaburi 4",
+  "ronda": "Nonthaburi 4 - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2026-12-18T07:00:00Z",
+  "j1": {
+   "id": 1530,
+   "nombre": "Dev S D/ Sinha",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    null
+   ]
+  },
+  "j2": {
+   "id": 48466,
+   "nombre": "Isaro/ Sornlaksup",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "tha"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2026-12-17T19:45:36.316Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false
@@ -52881,7 +53085,7 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T17:00:00Z",
+  "horario": "2026-12-17T19:00:00Z",
   "j1": {
    "id": null,
    "nombre": "Delaney/ Delaney",
@@ -52905,7 +53109,7 @@
   "dobles": true,
   "estado": "programado",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
+  "visto": "2026-12-17T19:45:36.316Z",
   "importante": false,
   "tier": null,
   "torneoClave": "challenger|Taipei"
