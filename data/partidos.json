@@ -51954,7 +51954,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-17T20:30:50.301Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
@@ -52533,18 +52533,18 @@
  },
  "233561": {
   "id": 233561,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "La Paz 2 (Bolivia)",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "La Paz 2 - Quarter-finals",
+  "rondaCod": "QF",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T20:15:00Z",
+  "horario": "2026-12-17T20:40:00Z",
   "j1": {
    "id": 12015,
-   "nombre": "Arias/ Zeballos",
-   "pais": null,
+   "nombre": "Arias / Federico Zeballos",
+   "pais": "bol",
    "ranking": null,
    "paises": [
     "bol",
@@ -52553,7 +52553,7 @@
   },
   "j2": {
    "id": 48501,
-   "nombre": "Chepelev/ Chopra",
+   "nombre": "Chepelev / Chopra",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -52562,12 +52562,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T19:45:36.316Z",
+  "visto": "2026-12-17T21:01:12.171Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15285",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-17T21:00:53.241436Z",
+   "age_seconds": 18,
+   "changing_sources_count": 2,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 18,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-17T21:00:50.735249Z",
+   "sequence": 25,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-17T21:00:53.241430Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233562": {
   "id": 233562,
@@ -52789,27 +52836,17 @@
  },
  "233609": {
   "id": 233609,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Blumenau",
   "ronda": "Blumenau - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T20:30:00Z",
+  "horario": "2026-12-17T20:55:00Z",
   "j1": {
-   "id": 41283,
-   "nombre": "Chabalgoity/ Fontes Damorim",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    null,
-    "bra"
-   ]
-  },
-  "j2": {
    "id": 19685,
-   "nombre": "Cigarran/ De La Fuente",
+   "nombre": "Cigarran / Santiago De La Fuente",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -52817,13 +52854,70 @@
     "arg"
    ]
   },
+  "j2": {
+   "id": 41450,
+   "nombre": "Chabalgoity / Francisco Fontes Damorim",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "bra"
+   ]
+  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T19:45:36.316Z",
+  "visto": "2026-12-17T21:01:12.171Z",
   "torneoClave": "challenger|Blumenau",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "5173",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-17T21:00:53.534546Z",
+   "age_seconds": 17,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "15"
+   ],
+   "received_at": "2026-12-17T21:00:53.380253Z",
+   "sequence": 8,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-17T21:01:10.101384Z",
+   "puntos": [
+    "0",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233610": {
   "id": 233610,
