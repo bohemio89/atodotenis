@@ -3286,7 +3286,7 @@
   },
   "campeones": {},
   "primeraVez": "2026-12-14T18:30:00Z",
-  "ultimaVez": "2026-12-17T20:55:00Z",
+  "ultimaVez": "2026-12-17T22:10:00Z",
   "superficie": "clay",
   "tier": "challenger_50"
  },
@@ -3305,7 +3305,7 @@
   },
   "campeones": {},
   "primeraVez": "2026-12-14T18:10:00Z",
-  "ultimaVez": "2026-12-17T21:45:00Z",
+  "ultimaVez": "2026-12-17T22:10:00Z",
   "superficie": "clay",
   "tier": "challenger_50"
  },
@@ -3450,7 +3450,7 @@
   },
   "campeones": {},
   "primeraVez": "2026-12-16T21:35:00Z",
-  "ultimaVez": "2026-12-16T21:35:00Z",
+  "ultimaVez": "2026-12-17T21:40:00Z",
   "tier": "challenger_50",
   "superficie": "clay"
  },
@@ -3459,7 +3459,14 @@
   "nombre": "Limoges, France",
   "tour": "challenger",
   "id": "2249",
-  "meta": null,
+  "meta": {
+   "ciudad": null,
+   "pais": null,
+   "categoria": "challenger",
+   "superficie": "hard",
+   "cubierto": true,
+   "genero": "women"
+  },
   "campeones": {},
   "primeraVez": "2026-12-17T09:05:00Z",
   "ultimaVez": "2026-12-17T09:05:00Z",
@@ -3471,7 +3478,14 @@
   "nombre": "Nonthaburi 4, Thailand",
   "tour": "challenger",
   "id": "11755",
-  "meta": null,
+  "meta": {
+   "ciudad": null,
+   "pais": null,
+   "categoria": "challenger",
+   "superficie": "hard",
+   "cubierto": false,
+   "genero": "men"
+  },
   "campeones": {},
   "primeraVez": "2026-12-17T07:00:00Z",
   "ultimaVez": "2026-12-17T07:00:00Z",
@@ -3483,11 +3497,37 @@
   "nombre": "Nonthaburi 4, Thailand, Doubles",
   "tour": "challenger",
   "id": "11760",
-  "meta": null,
+  "meta": {
+   "ciudad": null,
+   "pais": null,
+   "categoria": "challenger",
+   "superficie": "hard",
+   "cubierto": false,
+   "genero": "men"
+  },
   "campeones": {},
   "primeraVez": "2026-12-17T08:20:00Z",
   "ultimaVez": "2026-12-17T08:20:00Z",
   "tier": "challenger_50",
   "superficie": "hard"
+ },
+ "challenger|La Paz 2, Bolivia, Doubles": {
+  "clave": "challenger|La Paz 2, Bolivia, Doubles",
+  "nombre": "La Paz 2, Bolivia, Doubles",
+  "tour": "challenger",
+  "id": "15285",
+  "meta": {
+   "ciudad": null,
+   "pais": null,
+   "categoria": "challenger",
+   "superficie": "clay",
+   "cubierto": false,
+   "genero": "men"
+  },
+  "campeones": {},
+  "primeraVez": "2026-12-17T21:30:00Z",
+  "ultimaVez": "2026-12-17T21:30:00Z",
+  "tier": "challenger_50",
+  "superficie": "clay"
  }
 }
