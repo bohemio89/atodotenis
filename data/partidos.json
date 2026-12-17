@@ -48849,7 +48849,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T05:00:46.443Z",
+  "visto": "2026-12-17T05:45:30.445Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -48857,11 +48857,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T05:00:18.640375Z",
-   "age_seconds": 27,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-17T05:44:52.523916Z",
+   "age_seconds": 35,
+   "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 9,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -48869,34 +48869,36 @@
    },
    "games": [
     [
+     3,
      3
     ],
     [
-     3
+     6,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "40",
-    "AD"
+    "0"
    ],
-   "received_at": "2026-12-17T05:00:18.445644Z",
-   "sequence": 69,
-   "server": 2,
+   "received_at": "2026-12-17T05:44:52.403673Z",
+   "sequence": 115,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-17T05:00:41.194589Z",
+   "timestamp": "2026-12-17T05:45:27.339431Z",
    "puntos": [
     "40",
-    "AD"
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -48924,7 +48926,7 @@
    "ranking": 824
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-17T05:00:46.443Z",
   "torneoClave": "challenger|Nonthaburi 4",
@@ -49357,7 +49359,7 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T05:30:00Z",
+  "horario": "2026-12-17T05:45:00Z",
   "j1": {
    "id": 212,
    "nombre": "Billy Harris",
@@ -49368,15 +49370,62 @@
    "id": 10956,
    "nombre": "Ognjen Milić",
    "pais": "srb",
-   "ranking": 413
+   "ranking": 399
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T01:30:45.278Z",
+  "visto": "2026-12-17T05:45:30.445Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11755",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-17T05:45:09.823005Z",
+   "age_seconds": 18,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "30",
+    "15"
+   ],
+   "received_at": "2026-12-17T05:45:09.691791Z",
+   "sequence": 5,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-17T05:45:27.287698Z",
+   "puntos": [
+    "30",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233170": {
   "id": 233170,
