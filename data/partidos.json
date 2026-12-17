@@ -49859,7 +49859,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T17:33:47.214Z",
+  "visto": "2026-12-17T18:16:04.669Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -49867,11 +49867,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T17:33:21.887554Z",
-   "age_seconds": 25,
+   "accepted_at": "2026-12-17T18:15:35.800937Z",
+   "age_seconds": 27,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -49879,34 +49879,36 @@
    },
    "games": [
     [
-     1
+     6,
+     2
     ],
     [
+     2,
      1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "40",
-    "40"
+    "15",
+    "30"
    ],
-   "received_at": "2026-12-17T17:33:21.610416Z",
-   "sequence": 25,
-   "server": 2,
+   "received_at": "2026-12-17T18:15:35.713811Z",
+   "sequence": 76,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-17T17:33:46.978065Z",
+   "timestamp": "2026-12-17T18:16:01.065620Z",
    "puntos": [
-    "40",
-    "40"
+    "15",
+    "30"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -50361,7 +50363,7 @@
    "ranking": 1804
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-17T17:33:47.214Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
@@ -50472,7 +50474,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T17:33:47.214Z",
+  "visto": "2026-12-17T18:16:04.669Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -50480,11 +50482,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T17:33:26.108031Z",
-   "age_seconds": 21,
+   "accepted_at": "2026-12-17T18:15:47.909713Z",
+   "age_seconds": 15,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -50493,32 +50495,34 @@
    "games": [
     [
      6,
-     6
+     6,
+     1
     ],
     [
      1,
-     6
+     7,
+     4
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 3,
+   "is_tiebreak": false,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
-    "3",
+    "0",
     "0"
    ],
-   "received_at": "2026-12-17T17:33:25.847219Z",
-   "sequence": 113,
+   "received_at": "2026-12-17T18:15:47.549145Z",
+   "sequence": 161,
    "server": 2,
    "sets": [
     1,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-17T17:33:26.108029Z",
+   "timestamp": "2026-12-17T18:15:47.909710Z",
    "puntos": [
-    "3",
+    "0",
     "0"
    ],
    "saca": 2
@@ -50605,32 +50609,79 @@
  "233295": {
   "id": 233295,
   "tour": "challenger",
-  "torneo": "La Paz 2 (Bolivia) - Qualification",
+  "torneo": "La Paz 2 (Bolivia)",
   "ronda": "La Paz 2 - 1/8-finals",
   "rondaCod": "R16",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T17:30:00Z",
+  "horario": "2026-12-17T17:55:00Z",
   "j1": {
-   "id": 2021,
-   "nombre": "A. Ganesan",
-   "pais": "usa",
-   "ranking": null
-  },
-  "j2": {
    "id": 437,
    "nombre": "Alan Magadan",
    "pais": "mex",
-   "ranking": 422
+   "ranking": 426
+  },
+  "j2": {
+   "id": 2021,
+   "nombre": "Adhithya Ganesan",
+   "pais": "usa",
+   "ranking": 809
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T13:45:35.080Z",
-  "torneoClave": "challenger|La Paz 2 (Bolivia) - Qualification",
+  "visto": "2026-12-17T18:16:04.669Z",
+  "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15285",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-17T18:15:48.931821Z",
+   "age_seconds": 14,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "0",
+    "40"
+   ],
+   "received_at": "2026-12-17T18:15:48.709773Z",
+   "sequence": 39,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-17T18:15:57.172384Z",
+   "puntos": [
+    "0",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233302": {
   "id": 233302,
@@ -52059,7 +52110,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T17:33:47.214Z",
+  "visto": "2026-12-17T18:16:04.669Z",
   "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
   "importante": false,
@@ -52067,11 +52118,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T17:33:20.657541Z",
-   "age_seconds": 26,
+   "accepted_at": "2026-12-17T18:15:59.513364Z",
+   "age_seconds": 4,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 2,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -52079,34 +52130,36 @@
    },
    "games": [
     [
-     2
+     3,
+     1
     ],
     [
-     4
+     6,
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "0",
-    "30"
+    "15",
+    "40"
    ],
-   "received_at": "2026-12-17T17:33:20.514699Z",
-   "sequence": 55,
-   "server": 2,
+   "received_at": "2026-12-17T18:15:59.189094Z",
+   "sequence": 108,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-17T17:33:45.798812Z",
+   "timestamp": "2026-12-17T18:15:59.513358Z",
    "puntos": [
-    "0",
-    "30"
+    "15",
+    "40"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -52348,7 +52401,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T17:33:47.214Z",
+  "visto": "2026-12-17T18:16:04.669Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -52356,11 +52409,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T17:32:23.861068Z",
-   "age_seconds": 83,
+   "accepted_at": "2026-12-17T18:15:44.737600Z",
+   "age_seconds": 18,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -52368,31 +52421,33 @@
    },
    "games": [
     [
-     6
+     7,
+     4
     ],
     [
-     5
+     6,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "0",
+    "40",
     "0"
    ],
-   "received_at": "2026-12-17T17:32:23.623055Z",
-   "sequence": 74,
+   "received_at": "2026-12-17T18:15:44.631092Z",
+   "sequence": 120,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-17T17:33:47.093194Z",
+   "timestamp": "2026-12-17T18:16:01.091776Z",
    "puntos": [
-    "0",
+    "40",
     "0"
    ],
    "saca": 2
@@ -52469,7 +52524,7 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T17:20:00Z",
+  "horario": "2026-12-17T17:25:00Z",
   "j1": {
    "id": 108,
    "nombre": "Eduardo Ribeiro",
@@ -52485,7 +52540,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T17:33:47.214Z",
+  "visto": "2026-12-17T18:16:04.669Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -52493,11 +52548,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T17:33:43.219583Z",
-   "age_seconds": 3,
-   "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "accepted_at": "2026-12-17T18:08:41.408438Z",
+   "age_seconds": 442,
+   "changing_sources_count": 0,
+   "corroborated": true,
+   "corroborated_age_seconds": 66,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -52505,32 +52560,34 @@
    },
    "games": [
     [
-     1
+     7,
+     0
     ],
     [
-     1
+     5,
+     0
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
-    "30",
-    "30"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-17T17:33:43.081015Z",
-   "sequence": 14,
+   "received_at": "2026-12-17T18:08:38.275472Z",
+   "sequence": 65,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 1,
-   "stale": false,
-   "timestamp": "2026-12-17T17:33:43.219580Z",
+   "stale": true,
+   "timestamp": "2026-12-17T18:15:59.171662Z",
    "puntos": [
-    "30",
-    "30"
+    "0",
+    "0"
    ],
    "saca": 2
   },
