@@ -49009,7 +49009,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T10:00:52.135Z",
+  "visto": "2026-12-17T10:45:29.315Z",
   "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
   "importante": false,
@@ -49017,11 +49017,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T10:00:37.131036Z",
-   "age_seconds": 14,
+   "accepted_at": "2026-12-17T10:45:11.905231Z",
+   "age_seconds": 16,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -49030,33 +49030,33 @@
    "games": [
     [
      3,
-     2
+     5
     ],
     [
      6,
-     1
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "15",
-    "0"
+    "0",
+    "30"
    ],
-   "received_at": "2026-12-17T10:00:36.963192Z",
-   "sequence": 84,
+   "received_at": "2026-12-17T10:45:11.438753Z",
+   "sequence": 145,
    "server": 2,
    "sets": [
     0,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-17T10:00:45.432233Z",
+   "timestamp": "2026-12-17T10:45:28.190025Z",
    "puntos": [
-    "15",
-    "0"
+    "0",
+    "30"
    ],
    "saca": 2
   },
@@ -49505,7 +49505,7 @@
    "ranking": 732
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-17T10:00:52.135Z",
   "torneoClave": "challenger|Nonthaburi 4",
@@ -49985,7 +49985,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T10:00:52.135Z",
+  "visto": "2026-12-17T10:45:29.315Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -49993,11 +49993,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T10:00:48.543456Z",
-   "age_seconds": 3,
+   "accepted_at": "2026-12-17T10:44:55.410659Z",
+   "age_seconds": 33,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 7,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -50005,34 +50005,36 @@
    },
    "games": [
     [
-     5
+     6,
+     4
     ],
     [
+     4,
      4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 7,
    "origin": "observed",
    "points": [
-    "15",
-    "30"
+    "0",
+    "15"
    ],
-   "received_at": "2026-12-17T10:00:47.713113Z",
-   "sequence": 67,
-   "server": 2,
+   "received_at": "2026-12-17T10:44:55.108994Z",
+   "sequence": 129,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-17T10:00:48.543455Z",
+   "timestamp": "2026-12-17T10:45:05.365899Z",
    "puntos": [
-    "15",
-    "30"
+    "0",
+    "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -50382,27 +50384,17 @@
  },
  "233380": {
   "id": 233380,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Nonthaburi 4",
   "ronda": "Nonthaburi 4 - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T08:30:00Z",
+  "horario": "2026-12-17T10:30:00Z",
   "j1": {
-   "id": 49162,
-   "nombre": "Johnson/ Papa",
-   "pais": null,
-   "ranking": null,
-   "paises": [
-    "usa",
-    "usa"
-   ]
-  },
-  "j2": {
    "id": 20307,
-   "nombre": "Delaney/ Purcell",
+   "nombre": "Delaney / Purcell",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -50410,13 +50402,70 @@
     "aus"
    ]
   },
+  "j2": {
+   "id": 49162,
+   "nombre": "Christopher Papa / Johnson",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "usa",
+    "usa"
+   ]
+  },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T07:30:43.202Z",
+  "visto": "2026-12-17T10:45:29.315Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11760",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-17T10:44:55.279146Z",
+   "age_seconds": 33,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 9,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 7,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-17T10:44:55.075717Z",
+   "sequence": 30,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-17T10:45:20.995152Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233381": {
   "id": 233381,
@@ -50480,17 +50529,17 @@
  },
  "233392": {
   "id": 233392,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Nonthaburi 4",
   "ronda": "Nonthaburi 4 - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-17T09:15:00Z",
+  "horario": "2026-12-17T10:10:00Z",
   "j1": {
    "id": 49160,
-   "nombre": "Bax/ Delage",
+   "nombre": "Bax / Delage",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -50500,7 +50549,7 @@
   },
   "j2": {
    "id": 49166,
-   "nombre": "Loof/ Samrej",
+   "nombre": "Loof / Samrej",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -50509,12 +50558,61 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-17T07:30:43.202Z",
+  "visto": "2026-12-17T10:45:29.315Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11760",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-17T10:45:03.289648Z",
+   "age_seconds": 25,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     6,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "0",
+    "30"
+   ],
+   "received_at": "2026-12-17T10:45:02.866888Z",
+   "sequence": 51,
+   "server": 2,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-17T10:45:28.185053Z",
+   "puntos": [
+    "0",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233422": {
   "id": 233422,
@@ -50724,7 +50822,7 @@
    "ranking": 535
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-17T10:00:52.135Z",
   "torneoClave": "challenger|Guanzate (Italy)",
