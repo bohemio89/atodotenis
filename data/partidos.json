@@ -51097,7 +51097,7 @@
    "ranking": 404
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-18T05:30:40.779Z",
   "torneoClave": "challenger|Nonthaburi 4",
@@ -53421,7 +53421,7 @@
    "ranking": 417
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-18T05:30:40.779Z",
   "torneoClave": "challenger|Nonthaburi 4",
@@ -53486,26 +53486,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-18T05:30:00Z",
+  "horario": "2026-12-18T06:00:00Z",
   "j1": {
-   "id": 10956,
-   "nombre": "Ognjen Milić",
-   "pais": "srb",
-   "ranking": 413
-  },
-  "j2": {
    "id": 670,
    "nombre": "Jie Cui",
    "pais": "chn",
-   "ranking": 374
+   "ranking": 365
+  },
+  "j2": {
+   "id": 10956,
+   "nombre": "Ognjen Milić",
+   "pais": "srb",
+   "ranking": 399
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-18T01:31:03.553Z",
+  "visto": "2026-12-18T06:00:45.395Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11755",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-18T05:59:33.956916Z",
+   "age_seconds": 71,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "30",
+    "0"
+   ],
+   "received_at": "2026-12-18T05:59:33.666545Z",
+   "sequence": 4,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-18T06:00:40.090074Z",
+   "puntos": [
+    "30",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233736": {
   "id": 233736,
