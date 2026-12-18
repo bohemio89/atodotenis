@@ -53055,7 +53055,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-18T20:15:41.333Z",
+  "visto": "2026-12-18T20:50:46.974Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -53063,8 +53063,8 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-18T20:14:06.542110Z",
-   "age_seconds": 94,
+   "accepted_at": "2026-12-18T20:50:06.165524Z",
+   "age_seconds": 39,
    "changing_sources_count": 1,
    "corroborated": false,
    "corroborated_age_seconds": null,
@@ -53077,36 +53077,36 @@
     [
      6,
      3,
-     0
+     4
     ],
     [
      4,
      6,
-     0
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "AD",
+    "40"
    ],
-   "received_at": "2026-12-18T20:14:06.283817Z",
-   "sequence": 118,
-   "server": 1,
+   "received_at": "2026-12-18T20:50:05.890984Z",
+   "sequence": 165,
+   "server": 2,
    "sets": [
     1,
     1
    ],
    "sources_count": 1,
    "stale": false,
-   "timestamp": "2026-12-18T20:15:38.284973Z",
+   "timestamp": "2026-12-18T20:50:40.143803Z",
    "puntos": [
-    "0",
-    "0"
+    "AD",
+    "40"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -54477,7 +54477,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-18T20:15:41.333Z",
+  "visto": "2026-12-18T20:50:46.974Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": false,
@@ -54485,11 +54485,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-18T20:15:37.032706Z",
-   "age_seconds": 4,
-   "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "accepted_at": "2026-12-18T20:41:58.826344Z",
+   "age_seconds": 527,
+   "changing_sources_count": 0,
+   "corroborated": true,
+   "corroborated_age_seconds": 389,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -54498,33 +54498,33 @@
    "games": [
     [
      3,
-     1
+     5
     ],
     [
      6,
-     0
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 8,
    "origin": "observed",
    "points": [
-    "40",
-    "AD"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-18T20:15:36.990922Z",
-   "sequence": 55,
+   "received_at": "2026-12-18T20:41:56.092131Z",
+   "sequence": 90,
    "server": 2,
    "sets": [
     0,
     1
    ],
-   "sources_count": 2,
-   "stale": false,
-   "timestamp": "2026-12-18T20:15:37.032702Z",
+   "sources_count": 1,
+   "stale": true,
+   "timestamp": "2026-12-18T20:50:37.459071Z",
    "puntos": [
-    "40",
-    "AD"
+    "0",
+    "0"
    ],
    "saca": 2
   },
@@ -54951,7 +54951,7 @@
    "ranking": 1065
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-18T20:15:41.333Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
@@ -55255,17 +55255,17 @@
  },
  "233858": {
   "id": 233858,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "La Paz 2 (Bolivia)",
   "ronda": "La Paz 2 - Semi-finals",
   "rondaCod": "SF",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-18T20:30:00Z",
+  "horario": "2026-12-18T20:45:00Z",
   "j1": {
    "id": 31220,
-   "nombre": "Covato/ Voelzke",
+   "nombre": "Covato / Gray Voelzke",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -55275,7 +55275,7 @@
   },
   "j2": {
    "id": 48506,
-   "nombre": "Dickerson/ Osorio",
+   "nombre": "Dickerson / Osorio",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -55284,12 +55284,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-18T19:45:34.200Z",
+  "visto": "2026-12-18T20:50:46.974Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15285",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-18T20:50:40.187165Z",
+   "age_seconds": 5,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "0",
+    "30"
+   ],
+   "received_at": "2026-12-18T20:50:39.991795Z",
+   "sequence": 13,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-18T20:50:40.187163Z",
+   "puntos": [
+    "0",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "null": {
   "id": null,
