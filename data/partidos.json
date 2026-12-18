@@ -51860,7 +51860,7 @@
    "ranking": 281
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-18T12:15:36.933Z",
   "torneoClave": "challenger|Guanzate (Italy)",
@@ -53723,7 +53723,7 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-18T12:00:00Z",
+  "horario": "2026-12-18T12:05:00Z",
   "j1": {
    "id": 20307,
    "nombre": "Delaney / Purcell",
@@ -53747,7 +53747,7 @@
   "dobles": true,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-18T12:15:36.933Z",
+  "visto": "2026-12-18T12:45:38.807Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -53755,11 +53755,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-18T12:14:59.582800Z",
-   "age_seconds": 37,
+   "accepted_at": "2026-12-18T12:45:06.229575Z",
+   "age_seconds": 32,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 10,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -53767,21 +53767,21 @@
    },
    "games": [
     [
-     1
+     5
     ],
     [
-     1
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "15",
+    "30",
     "30"
    ],
-   "received_at": "2026-12-18T12:14:59.458622Z",
-   "sequence": 16,
+   "received_at": "2026-12-18T12:45:06.082440Z",
+   "sequence": 62,
    "server": 2,
    "sets": [
     0,
@@ -53789,9 +53789,9 @@
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-18T12:15:32.245566Z",
+   "timestamp": "2026-12-18T12:45:30.528458Z",
    "puntos": [
-    "15",
+    "30",
     "30"
    ],
    "saca": 2
@@ -53801,27 +53801,27 @@
  },
  "233737": {
   "id": 233737,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Nonthaburi 4",
   "ronda": "Nonthaburi 4 - Semi-finals",
   "rondaCod": "SF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-18T07:40:00Z",
+  "horario": "2026-12-18T12:15:00Z",
   "j1": {
    "id": 1530,
-   "nombre": "Dev S D/ Sinha",
+   "nombre": "Nitin Kumar Sinha / S D Prajwal Dev",
    "pais": null,
    "ranking": null,
    "paises": [
-    null,
-    null
+    "ind",
+    "ind"
    ]
   },
   "j2": {
    "id": 48466,
-   "nombre": "Isaro/ Sornlaksup",
+   "nombre": "Pruchya Isaro / Sornlaksup",
    "pais": null,
    "ranking": null,
    "paises": [
@@ -53830,12 +53830,59 @@
    ]
   },
   "dobles": true,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-18T07:45:40.527Z",
+  "visto": "2026-12-18T12:45:38.807Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11760",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-18T12:44:56.177158Z",
+   "age_seconds": 42,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "inferred",
+    "rule": "match_tiebreak"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "30",
+    "15"
+   ],
+   "received_at": "2026-12-18T12:44:56.010694Z",
+   "sequence": 40,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-18T12:45:37.098768Z",
+   "puntos": [
+    "30",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233750": {
   "id": 233750,
@@ -53868,7 +53915,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-18T12:15:36.933Z",
   "torneoClave": "challenger|Guanzate (Italy)",
@@ -54214,33 +54261,80 @@
  },
  "233780": {
   "id": 233780,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - Quarter-finals",
   "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-18T12:00:00Z",
+  "horario": "2026-12-18T12:30:00Z",
   "j1": {
-   "id": 1579,
-   "nombre": "Joanna Garland",
-   "pais": "tai",
-   "ranking": 137
-  },
-  "j2": {
    "id": 661,
    "nombre": "Jessika Ponchet",
    "pais": "fra",
    "ranking": 272
   },
+  "j2": {
+   "id": 1579,
+   "nombre": "Joanna Garland",
+   "pais": "tai",
+   "ranking": 137
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-18T07:45:40.527Z",
-  "torneoClave": "challenger_women|Limoges",
+  "visto": "2026-12-18T12:45:38.807Z",
+  "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "2249",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-18T12:43:46.711043Z",
+   "age_seconds": 111,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-18T12:43:46.559546Z",
+   "sequence": 30,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-18T12:45:37.086213Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233781": {
   "id": 233781,
