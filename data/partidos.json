@@ -51178,7 +51178,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-18T09:45:36.187Z",
+  "visto": "2026-12-18T10:15:57.185Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -51186,11 +51186,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-18T09:45:17.651381Z",
-   "age_seconds": 18,
+   "accepted_at": "2026-12-18T10:15:56.376208Z",
+   "age_seconds": 0,
    "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -51199,33 +51199,33 @@
    "games": [
     [
      7,
-     0
+     4
     ],
     [
      6,
-     0
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "0",
-    "0"
+    "15",
+    "15"
    ],
-   "received_at": "2026-12-18T09:45:17.355733Z",
-   "sequence": 82,
+   "received_at": "2026-12-18T10:15:56.170999Z",
+   "sequence": 129,
    "server": 2,
    "sets": [
     1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-18T09:45:34.460094Z",
+   "timestamp": "2026-12-18T10:15:56.376206Z",
    "puntos": [
-    "0",
-    "0"
+    "15",
+    "15"
    ],
    "saca": 2
   },
@@ -53549,9 +53549,9 @@
    "ranking": 399
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-18T09:45:36.187Z",
+  "visto": "2026-12-18T10:15:57.284Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -53559,11 +53559,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-18T09:44:46.601907Z",
-   "age_seconds": 49,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-18T10:06:27.057103Z",
+   "age_seconds": 570,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 567,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -53576,34 +53576,45 @@
     ],
     [
      7,
-     0
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 567,
    "origin": "observed",
    "points": [
-    "40",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-18T09:44:46.061837Z",
-   "sequence": 79,
+   "received_at": "2026-12-18T10:06:26.941222Z",
+   "sequence": 108,
    "server": 2,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-18T09:45:24.715378Z",
+   "tiebreaks": [
+    {
+     "p1": 4,
+     "p2": 7
+    },
+    null
+   ],
+   "tiebreaks_source": [
+    "summary",
+    null
+   ],
+   "timestamp": "2026-12-18T10:06:27.057097Z",
    "puntos": [
-    "40",
-    "15"
+    "0",
+    "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "233736": {
   "id": 233736,
@@ -53782,7 +53793,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-18T09:45:36.187Z",
+  "visto": "2026-12-18T10:15:57.185Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -53790,11 +53801,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-18T09:45:29.972368Z",
-   "age_seconds": 6,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-18T10:15:36.389559Z",
+   "age_seconds": 20,
+   "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -53803,32 +53814,34 @@
    "games": [
     [
      2,
-     2
+     6,
+     1
     ],
     [
      6,
-     1
+     2,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
-    "30",
+    "0",
     "15"
    ],
-   "received_at": "2026-12-18T09:45:29.785757Z",
-   "sequence": 60,
+   "received_at": "2026-12-18T10:15:34.822717Z",
+   "sequence": 107,
    "server": 1,
    "sets": [
-    0,
+    1,
     1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-18T09:45:29.972362Z",
+   "timestamp": "2026-12-18T10:15:50.407323Z",
    "puntos": [
-    "30",
+    "0",
     "15"
    ],
    "saca": 1
@@ -53861,7 +53874,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-18T09:45:36.187Z",
+  "visto": "2026-12-18T10:15:57.185Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -53869,11 +53882,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-18T09:45:35.586837Z",
-   "age_seconds": 0,
-   "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "accepted_at": "2026-12-18T10:15:26.926590Z",
+   "age_seconds": 30,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -53881,34 +53894,36 @@
    },
    "games": [
     [
-     4
+     6,
+     0
     ],
     [
-     4
+     7,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
     "0",
-    "40"
+    "0"
    ],
-   "received_at": "2026-12-18T09:45:35.314666Z",
-   "sequence": 50,
-   "server": 2,
+   "received_at": "2026-12-18T10:15:26.752614Z",
+   "sequence": 89,
+   "server": 1,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-18T09:45:35.586834Z",
+   "timestamp": "2026-12-18T10:15:26.926586Z",
    "puntos": [
     "0",
-    "40"
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
