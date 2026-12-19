@@ -37218,7 +37218,7 @@
  },
  "231883": {
   "id": 231883,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - 1/16-finals",
   "rondaCod": "R32",
@@ -37241,17 +37241,17 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-14T18:45:28.781Z",
-  "torneoClave": "challenger_women|Limoges",
+  "visto": "2026-12-19T00:45:33.059Z",
+  "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "2249",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T13:15:30.764254Z",
-   "age_seconds": 1,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-14T13:47:31.059419Z",
+   "age_seconds": 385081,
+   "changing_sources_count": 0,
    "corroborated": false,
    "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
@@ -37262,38 +37262,38 @@
    "games": [
     [
      4,
-     1
+     4
     ],
     [
      6,
-     2
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 385081,
    "origin": "observed",
    "points": [
-    "15",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-14T13:15:30.580770Z",
-   "sequence": 80,
-   "server": 2,
+   "received_at": "2026-12-14T13:47:30.431226Z",
+   "sequence": 118,
+   "server": 1,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-14T13:15:30.764252Z",
+   "timestamp": "2026-12-14T13:47:31.059411Z",
    "puntos": [
-    "15",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "231884": {
   "id": 231884,
@@ -44842,8 +44842,8 @@
  "232351": {
   "id": 232351,
   "tour": "challenger",
-  "torneo": "Guanzate, Italy, Qualifying",
-  "ronda": "Qualification Final",
+  "torneo": "Guanzate (Italy)",
+  "ronda": "Guanzate - Final",
   "rondaCod": "F",
   "superficie": "hard",
   "clasificacion": true,
@@ -44853,18 +44853,18 @@
    "id": 1938,
    "nombre": "Leonardo Rossi",
    "pais": "ita",
-   "ranking": 533
+   "ranking": 535
   },
   "j2": {
    "id": 2082,
    "nombre": "Loann Massard",
    "pais": "fra",
-   "ranking": 794
+   "ranking": 805
   },
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-14T18:45:28.781Z",
+  "visto": "2026-12-19T00:45:33.242Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -44872,50 +44872,66 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T14:45:31.371355Z",
-   "age_seconds": 0,
-   "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
-   "deciding_match_tiebreak_next": null,
-   "deciding_set": null,
+   "accepted_at": "2026-12-14T15:22:08.384476Z",
+   "age_seconds": 379404,
+   "changing_sources_count": 0,
+   "corroborated": true,
+   "corroborated_age_seconds": 379397,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
    "games": [
     [
      6,
      6,
-     1
+     4
     ],
     [
      4,
      7,
-     1
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 379397,
    "origin": "observed",
    "points": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-14T14:45:30.989198Z",
-   "sequence": 196,
+   "received_at": "2026-12-14T15:22:08.183468Z",
+   "sequence": 244,
    "server": 1,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-14T14:45:31.371352Z",
+   "tiebreaks": [
+    null,
+    {
+     "p1": 1,
+     "p2": 7
+    },
+    null
+   ],
+   "tiebreaks_source": [
+    null,
+    "summary",
+    null
+   ],
+   "timestamp": "2026-12-14T15:22:08.384470Z",
    "puntos": [
-    "15",
-    "15"
+    "0",
+    "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "232352": {
   "id": 232352,
@@ -45010,29 +45026,29 @@
    "id": 5179,
    "nombre": "Andrea Colombo",
    "pais": "ita",
-   "ranking": 763
+   "ranking": 772
   },
   "j2": {
    "id": 6135,
    "nombre": "Oliver Bonding",
    "pais": "gbr",
-   "ranking": 529
+   "ranking": 539
   },
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-14T18:45:28.781Z",
+  "visto": "2026-12-19T00:45:32.962Z",
   "tier": "challenger_50",
   "importante": false,
   "torneoId": "15284",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T14:00:43.212423Z",
-   "age_seconds": 11,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-14T14:12:27.179595Z",
+   "age_seconds": 383585,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 383585,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -45041,7 +45057,7 @@
    "games": [
     [
      7,
-     5
+     7
     ],
     [
      6,
@@ -45049,30 +45065,44 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 383585,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-14T14:00:42.668898Z",
-   "sequence": 144,
+   "received_at": "2026-12-14T14:12:27.142101Z",
+   "sequence": 161,
    "server": 1,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-14T14:00:52.905940Z",
+   "tiebreaks": [
+    {
+     "p1": 7,
+     "p2": 3
+    },
+    {
+     "p1": 7,
+     "p2": 4
+    }
+   ],
+   "tiebreaks_source": [
+    "summary",
+    "summary"
+   ],
+   "timestamp": "2026-12-14T14:12:27.179594Z",
    "puntos": [
     "0",
     "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "232364": {
   "id": 232364,
