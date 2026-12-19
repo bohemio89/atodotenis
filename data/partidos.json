@@ -55793,26 +55793,73 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-19T15:00:00Z",
+  "horario": "2026-12-19T15:40:00Z",
   "j1": {
+   "id": 351,
+   "nombre": "Santiago De La Fuente",
+   "pais": "arg",
+   "ranking": 672
+  },
+  "j2": {
    "id": 626,
    "nombre": "Nicolas Kicker",
    "pais": "arg",
-   "ranking": 293
-  },
-  "j2": {
-   "id": 351,
-   "nombre": "S. De La Fuente",
-   "pais": "arg",
-   "ranking": null
+   "ranking": 295
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-19T14:15:37.476Z",
+  "visto": "2026-12-19T15:45:34.417Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15286",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-19T15:45:25.663656Z",
+   "age_seconds": 7,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 7,
+   "origin": "observed",
+   "points": [
+    "15",
+    "30"
+   ],
+   "received_at": "2026-12-19T15:45:25.414204Z",
+   "sequence": 14,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-19T15:45:25.663651Z",
+   "puntos": [
+    "15",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233973": {
   "id": 233973,
@@ -55905,14 +55952,14 @@
  },
  "233987": {
   "id": 233987,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - Semi-finals",
   "rondaCod": "SF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-19T15:30:00Z",
+  "horario": "2026-12-19T15:40:00Z",
   "j1": {
    "id": 45,
    "nombre": "Ekaterina Alexandrova",
@@ -55926,12 +55973,59 @@
    "ranking": 95
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-19T14:15:37.476Z",
-  "torneoClave": "challenger_women|Limoges",
+  "visto": "2026-12-19T15:45:34.417Z",
+  "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "2249",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-19T15:45:26.507434Z",
+   "age_seconds": 6,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "30",
+    "40"
+   ],
+   "received_at": "2026-12-19T15:45:26.318161Z",
+   "sequence": 15,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-19T15:45:26.507431Z",
+   "puntos": [
+    "30",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233988": {
   "id": 233988,
@@ -56065,7 +56159,7 @@
    "ranking": 297
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-19T15:00:55.810Z",
   "torneoClave": "challenger|Guanzate (Italy)",
