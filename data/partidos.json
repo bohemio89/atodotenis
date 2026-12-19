@@ -55807,7 +55807,7 @@
    "ranking": 295
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-19T17:00:46.751Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
@@ -55975,7 +55975,7 @@
    "ranking": 95
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-19T17:00:46.751Z",
   "torneoClave": "challenger|Limoges",
@@ -56033,33 +56033,80 @@
  },
  "233988": {
   "id": 233988,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - Semi-finals",
   "rondaCod": "SF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-19T17:30:00Z",
+  "horario": "2026-12-19T17:40:00Z",
   "j1": {
-   "id": 1579,
-   "nombre": "Joanna Garland",
-   "pais": "tai",
-   "ranking": 137
-  },
-  "j2": {
    "id": 850,
    "nombre": "Greet Minnen",
    "pais": "bel",
    "ranking": 186
   },
+  "j2": {
+   "id": 1579,
+   "nombre": "Joanna Garland",
+   "pais": "tai",
+   "ranking": 137
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-19T14:15:37.476Z",
-  "torneoClave": "challenger_women|Limoges",
+  "visto": "2026-12-19T17:42:31.977Z",
+  "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
-  "importante": false
+  "importante": false,
+  "torneoId": "2249",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-19T17:42:27.958424Z",
+   "age_seconds": 3,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "15",
+    "40"
+   ],
+   "received_at": "2026-12-19T17:42:27.709835Z",
+   "sequence": 6,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-19T17:42:27.958417Z",
+   "puntos": [
+    "15",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233989": {
   "id": 233989,
@@ -56257,7 +56304,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-19T17:00:46.751Z",
+  "visto": "2026-12-19T17:42:31.977Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -56265,11 +56312,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-19T17:00:15.074951Z",
-   "age_seconds": 30,
-   "changing_sources_count": 1,
+   "accepted_at": "2026-12-19T17:41:56.870506Z",
+   "age_seconds": 35,
+   "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -56277,34 +56324,36 @@
    },
    "games": [
     [
-     6
+     7,
+     2
     ],
     [
-     6
+     6,
+     2
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 5,
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-19T17:00:14.637534Z",
-   "sequence": 71,
-   "server": 1,
+   "received_at": "2026-12-19T17:41:56.616863Z",
+   "sequence": 124,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-19T17:00:25.532765Z",
+   "timestamp": "2026-12-19T17:41:56.870503Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -56386,26 +56435,73 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-19T15:30:00Z",
+  "horario": "2026-12-19T17:45:00Z",
   "j1": {
-   "id": 555,
-   "nombre": "Oriol Roca Batalla",
-   "pais": "esp",
-   "ranking": 276
-  },
-  "j2": {
    "id": 495,
    "nombre": "Alvaro Guillen Meza",
    "pais": "ecu",
-   "ranking": 546
+   "ranking": 523
+  },
+  "j2": {
+   "id": 555,
+   "nombre": "Oriol Roca Batalla",
+   "pais": "esp",
+   "ranking": 232
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-19T14:15:37.476Z",
+  "visto": "2026-12-19T17:42:31.977Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15286",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-19T17:42:03.541941Z",
+   "age_seconds": 28,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "30"
+   ],
+   "received_at": "2026-12-19T17:42:03.352664Z",
+   "sequence": 4,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-19T17:42:28.528635Z",
+   "puntos": [
+    "0",
+    "30"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "234018": {
   "id": 234018,
