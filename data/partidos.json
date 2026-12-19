@@ -35123,18 +35123,18 @@
    "id": 946,
    "nombre": "Karan Singh",
    "pais": "ind",
-   "ranking": 354
+   "ranking": 359
   },
   "j2": {
    "id": 956,
    "nombre": "Robert Strombachs",
    "pais": "lat",
-   "ranking": 401
+   "ranking": 404
   },
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-14T18:45:28.781Z",
+  "visto": "2026-12-19T12:30:42.721Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -35142,11 +35142,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T11:00:37.420937Z",
-   "age_seconds": 6,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "accepted_at": "2026-12-14T11:10:27.091765Z",
+   "age_seconds": 436815,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -35159,34 +35159,34 @@
     ],
     [
      6,
-     4
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 436815,
    "origin": "observed",
    "points": [
-    "40",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-14T11:00:37.350196Z",
-   "sequence": 87,
+   "received_at": "2026-12-14T11:10:27.012574Z",
+   "sequence": 101,
    "server": 1,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-14T11:00:37.420936Z",
+   "timestamp": "2026-12-14T11:10:27.091762Z",
    "puntos": [
-    "40",
-    "15"
+    "0",
+    "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "231842": {
   "id": 231842,
@@ -55972,26 +55972,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-19T11:30:00Z",
+  "horario": "2026-12-19T11:50:00Z",
   "j1": {
    "id": 1308,
    "nombre": "Giorgio Tabacco",
    "pais": "ita",
-   "ranking": 429
+   "ranking": 431
   },
   "j2": {
    "id": 13030,
    "nombre": "Gabriel Debru",
    "pais": "fra",
-   "ranking": 464
+   "ranking": 472
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-19T08:00:45.560Z",
+  "visto": "2026-12-19T12:30:42.641Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "15284",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-19T12:30:28.797308Z",
+   "age_seconds": 13,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 4,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     5
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-19T12:30:28.660897Z",
+   "sequence": 58,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-19T12:30:39.310824Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233990": {
   "id": 233990,
