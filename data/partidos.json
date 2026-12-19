@@ -35048,7 +35048,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-15T18:30:46.633Z",
+  "visto": "2026-12-19T00:00:48.278Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -35056,11 +35056,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-15T09:13:44.524634Z",
-   "age_seconds": 105,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "accepted_at": "2026-12-15T09:29:59.534582Z",
+   "age_seconds": 311448,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -35070,7 +35070,7 @@
     [
      7,
      4,
-     3
+     6
     ],
     [
      6,
@@ -35079,30 +35079,43 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 311448,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2026-12-15T09:13:44.383874Z",
-   "sequence": 208,
-   "server": 2,
+   "received_at": "2026-12-15T09:29:59.044312Z",
+   "sequence": 223,
+   "server": 1,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-15T09:15:21.264886Z",
+   "tiebreaks": [
+    {
+     "p1": 7,
+     "p2": 2
+    },
+    null,
+    null
+   ],
+   "tiebreaks_source": [
+    "summary",
+    null,
+    null
+   ],
+   "timestamp": "2026-12-15T09:29:59.534581Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "231840": {
   "id": 231840,
@@ -36252,18 +36265,18 @@
    "id": 611,
    "nombre": "Matisse Bobichon",
    "pais": "fra",
-   "ranking": 576
+   "ranking": 584
   },
   "j2": {
    "id": 947,
    "nombre": "Millen Hurrion",
    "pais": "gbr",
-   "ranking": 517
+   "ranking": 527
   },
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-14T18:45:28.781Z",
+  "visto": "2026-12-19T00:00:48.779Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -36271,11 +36284,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T16:44:44.299974Z",
-   "age_seconds": 49,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "accepted_at": "2026-12-14T16:45:36.940716Z",
+   "age_seconds": 371711,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -36285,7 +36298,7 @@
     [
      3,
      7,
-     6
+     7
     ],
     [
      6,
@@ -36294,30 +36307,30 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 371711,
    "origin": "observed",
    "points": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-14T16:44:44.092478Z",
-   "sequence": 199,
-   "server": 2,
+   "received_at": "2026-12-14T16:45:36.894693Z",
+   "sequence": 200,
+   "server": 1,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-14T16:45:08.797038Z",
+   "timestamp": "2026-12-14T16:45:36.940711Z",
    "puntos": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "231870": {
   "id": 231870,
@@ -37047,7 +37060,7 @@
  },
  "231881": {
   "id": 231881,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - 1/16-finals",
   "rondaCod": "R32",
@@ -37070,19 +37083,19 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-14T18:45:28.781Z",
-  "torneoClave": "challenger_women|Limoges",
+  "visto": "2026-12-19T00:00:48.862Z",
+  "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
   "importante": false,
   "torneoId": "2249",
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-14T14:44:40.083353Z",
-   "age_seconds": 51,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "accepted_at": "2026-12-14T15:05:04.755845Z",
+   "age_seconds": 377744,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -37095,34 +37108,34 @@
     ],
     [
      6,
-     2
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 377744,
    "origin": "observed",
    "points": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-14T14:44:39.901257Z",
-   "sequence": 65,
+   "received_at": "2026-12-14T15:05:04.498845Z",
+   "sequence": 94,
    "server": 2,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-14T14:45:30.305115Z",
+   "timestamp": "2026-12-14T15:05:04.755838Z",
    "puntos": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "231882": {
   "id": 231882,
@@ -46054,7 +46067,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-15T18:30:46.633Z",
+  "visto": "2026-12-19T00:00:48.455Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -46062,11 +46075,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-15T05:45:08.353210Z",
-   "age_seconds": 17,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "accepted_at": "2026-12-15T05:49:42.263762Z",
+   "age_seconds": 324666,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -46081,34 +46094,47 @@
     [
      3,
      6,
-     6
+     7
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 0,
+   "is_tiebreak": false,
+   "observed_age_seconds": 324666,
    "origin": "observed",
    "points": [
-    "4",
-    "2"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-15T05:45:08.064911Z",
-   "sequence": 191,
-   "server": 2,
+   "received_at": "2026-12-15T05:49:41.613842Z",
+   "sequence": 197,
+   "server": 1,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-15T05:45:18.791021Z",
-   "puntos": [
-    "4",
-    "2"
+   "tiebreaks": [
+    null,
+    null,
+    {
+     "p1": 5,
+     "p2": 7
+    }
    ],
-   "saca": 2
+   "tiebreaks_source": [
+    null,
+    null,
+    "summary"
+   ],
+   "timestamp": "2026-12-15T05:49:42.263760Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "232651": {
   "id": 232651,
@@ -46124,18 +46150,18 @@
    "id": 4899,
    "nombre": "Spencer Johnson",
    "pais": "usa",
-   "ranking": 411
+   "ranking": 414
   },
   "j2": {
    "id": 13414,
    "nombre": "Seong Chan Hong",
    "pais": "kor",
-   "ranking": 790
+   "ranking": 734
   },
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-15T18:30:46.633Z",
+  "visto": "2026-12-19T00:00:48.597Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -46143,11 +46169,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-15T04:30:15.822484Z",
-   "age_seconds": 18,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "accepted_at": "2026-12-15T04:56:55.055758Z",
+   "age_seconds": 327833,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -46156,38 +46182,49 @@
    "games": [
     [
      3,
-     3
+     6
     ],
     [
      6,
-     4
+     7
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 327833,
    "origin": "observed",
    "points": [
-    "40",
+    "0",
     "0"
    ],
-   "received_at": "2026-12-15T04:30:15.719600Z",
-   "sequence": 102,
+   "received_at": "2026-12-15T04:56:54.565315Z",
+   "sequence": 140,
    "server": 1,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-15T04:30:15.822478Z",
+   "tiebreaks": [
+    null,
+    {
+     "p1": 3,
+     "p2": 7
+    }
+   ],
+   "tiebreaks_source": [
+    null,
+    "summary"
+   ],
+   "timestamp": "2026-12-15T04:56:55.055751Z",
    "puntos": [
-    "40",
+    "0",
     "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "232652": {
   "id": 232652,
@@ -46203,18 +46240,18 @@
    "id": 1945,
    "nombre": "Muhamad Rifqi Fitriadi",
    "pais": "ina",
-   "ranking": 542
+   "ranking": 549
   },
   "j2": {
    "id": 1949,
    "nombre": "James Van Herzeele",
    "pais": "bel",
-   "ranking": 1247
+   "ranking": 1262
   },
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-15T18:30:46.633Z",
+  "visto": "2026-12-19T00:00:48.730Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -46222,11 +46259,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-15T04:30:18.084155Z",
-   "age_seconds": 16,
-   "changing_sources_count": 2,
-   "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "accepted_at": "2026-12-15T04:44:20.436402Z",
+   "age_seconds": 328588,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -46235,38 +46272,49 @@
    "games": [
     [
      6,
-     5
+     7
     ],
     [
      3,
-     5
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 328523,
    "origin": "observed",
    "points": [
-    "40",
-    "AD"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-15T04:30:18.020936Z",
-   "sequence": 111,
+   "received_at": "2026-12-15T04:44:20.171309Z",
+   "sequence": 129,
    "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-15T04:30:26.406928Z",
+   "tiebreaks": [
+    null,
+    {
+     "p1": 7,
+     "p2": 5
+    }
+   ],
+   "tiebreaks_source": [
+    null,
+    "summary"
+   ],
+   "timestamp": "2026-12-15T04:45:25.288352Z",
    "puntos": [
-    "40",
-    "AD"
+    "0",
+    "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "232653": {
   "id": 232653,
