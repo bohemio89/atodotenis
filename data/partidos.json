@@ -55564,7 +55564,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-19T06:45:33.045Z",
+  "visto": "2026-12-19T07:15:53.557Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -55572,8 +55572,8 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-19T06:45:24.698226Z",
-   "age_seconds": 8,
+   "accepted_at": "2026-12-19T07:15:03.531063Z",
+   "age_seconds": 49,
    "changing_sources_count": 1,
    "corroborated": true,
    "corroborated_age_seconds": 7,
@@ -55584,34 +55584,36 @@
    },
    "games": [
     [
-     5
+     6,
+     3
     ],
     [
-     3
+     4,
+     2
     ]
    ],
    "is_tiebreak": false,
    "observed_age_seconds": 7,
    "origin": "observed",
    "points": [
-    "0",
-    "15"
+    "15",
+    "0"
    ],
-   "received_at": "2026-12-19T06:45:24.556097Z",
-   "sequence": 53,
-   "server": 2,
+   "received_at": "2026-12-19T07:15:03.417843Z",
+   "sequence": 93,
+   "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-19T06:45:24.698218Z",
+   "timestamp": "2026-12-19T07:15:22.937361Z",
    "puntos": [
-    "0",
-    "15"
+    "15",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -55625,26 +55627,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-19T06:30:00Z",
+  "horario": "2026-12-19T06:55:00Z",
   "j1": {
-   "id": 826,
-   "nombre": "Marat Sharipov",
-   "pais": "rus",
-   "ranking": 229
-  },
-  "j2": {
    "id": 479,
    "nombre": "James Kent Trotter",
    "pais": "jpn",
-   "ranking": 466
+   "ranking": 474
+  },
+  "j2": {
+   "id": 826,
+   "nombre": "Marat Sharipov",
+   "pais": "rus",
+   "ranking": 226
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-19T01:46:16.578Z",
+  "visto": "2026-12-19T07:15:53.557Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": false
+  "importante": false,
+  "torneoId": "11755",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-19T07:15:43.552695Z",
+   "age_seconds": 9,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 9,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "15"
+   ],
+   "received_at": "2026-12-19T07:15:43.360615Z",
+   "sequence": 37,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-19T07:15:51.925771Z",
+   "puntos": [
+    "0",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "233952": {
   "id": 233952,
