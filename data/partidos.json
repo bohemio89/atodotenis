@@ -57040,14 +57040,14 @@
  },
  "234287": {
   "id": 234287,
-  "tour": "challenger_women",
+  "tour": "challenger",
   "torneo": "Limoges",
   "ronda": "Limoges - Final",
   "rondaCod": "F",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2026-12-20T14:30:00Z",
+  "horario": "2026-12-20T15:00:00Z",
   "j1": {
    "id": 45,
    "nombre": "Ekaterina Alexandrova",
@@ -57061,12 +57061,59 @@
    "ranking": 137
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-20T14:01:01.076Z",
-  "torneoClave": "challenger_women|Limoges",
+  "visto": "2026-12-20T15:30:46.418Z",
+  "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
-  "importante": true
+  "importante": true,
+  "torneoId": "2249",
+  "cubierto": true,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-20T15:30:40.590344Z",
+   "age_seconds": 5,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "30",
+    "30"
+   ],
+   "received_at": "2026-12-20T15:30:40.211634Z",
+   "sequence": 48,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-20T15:30:40.590339Z",
+   "puntos": [
+    "30",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "234288": {
   "id": 234288,
@@ -57093,7 +57140,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-20T14:45:36.559Z",
+  "visto": "2026-12-20T15:30:46.418Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": true,
@@ -57101,11 +57148,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-20T14:45:16.934553Z",
-   "age_seconds": 19,
+   "accepted_at": "2026-12-20T15:29:57.133035Z",
+   "age_seconds": 49,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 9,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -57113,34 +57160,36 @@
    },
    "games": [
     [
-     3
+     4,
+     2
     ],
     [
-     3
+     6,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "40",
-    "30"
+    "30",
+    "40"
    ],
-   "received_at": "2026-12-20T14:45:16.840107Z",
-   "sequence": 50,
-   "server": 1,
+   "received_at": "2026-12-20T15:29:56.743936Z",
+   "sequence": 95,
+   "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-20T14:45:33.985963Z",
+   "timestamp": "2026-12-20T15:30:38.810155Z",
    "puntos": [
-    "40",
-    "30"
+    "30",
+    "40"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
