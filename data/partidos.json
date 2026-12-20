@@ -56593,7 +56593,7 @@
    ]
   },
   "dobles": true,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2026-12-20T14:01:01.076Z",
   "torneoClave": "challenger_women|Limoges",
@@ -57077,26 +57077,73 @@
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-20T14:00:00Z",
+  "horario": "2026-12-20T14:05:00Z",
   "j1": {
    "id": 555,
    "nombre": "Oriol Roca Batalla",
    "pais": "esp",
-   "ranking": 276
+   "ranking": 232
   },
   "j2": {
    "id": 626,
    "nombre": "Nicolas Kicker",
    "pais": "arg",
-   "ranking": 293
+   "ranking": 295
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-20T14:01:01.076Z",
+  "visto": "2026-12-20T14:45:36.559Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
-  "importante": true
+  "importante": true,
+  "torneoId": "15286",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-20T14:45:16.934553Z",
+   "age_seconds": 19,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 9,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "40",
+    "30"
+   ],
+   "received_at": "2026-12-20T14:45:16.840107Z",
+   "sequence": 50,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2026-12-20T14:45:33.985963Z",
+   "puntos": [
+    "40",
+    "30"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "null": {
   "id": null,
