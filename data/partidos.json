@@ -55964,7 +55964,7 @@
  },
  "233973": {
   "id": 233973,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Guanzate (Italy)",
   "ronda": "Guanzate - Final",
   "rondaCod": "F",
@@ -55995,7 +55995,7 @@
   "dobles": true,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-19T20:00:46.036Z",
+  "visto": "2026-12-20T04:30:40.528Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -56003,12 +56003,12 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-19T11:15:19.516771Z",
-   "age_seconds": 16,
-   "changing_sources_count": 2,
+   "accepted_at": "2026-12-19T11:22:50.696846Z",
+   "age_seconds": 61669,
+   "changing_sources_count": 0,
    "corroborated": false,
    "corroborated_age_seconds": null,
-   "deciding_match_tiebreak_next": true,
+   "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "confirmed",
     "rule": "match_tiebreak"
@@ -56017,39 +56017,39 @@
     [
      3,
      6,
-     0
+     4
     ],
     [
      6,
      2,
-     4
+     10
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 16,
+   "is_tiebreak": false,
+   "observed_age_seconds": 61669,
    "origin": "observed",
    "points": [
     "0",
-    "4"
+    "0"
    ],
-   "received_at": "2026-12-19T11:15:19.455066Z",
-   "sequence": 99,
-   "server": 1,
+   "received_at": "2026-12-19T11:22:50.431793Z",
+   "sequence": 118,
+   "server": 2,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-19T11:15:19.516766Z",
+   "timestamp": "2026-12-19T11:22:50.696840Z",
    "puntos": [
     "0",
-    "4"
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "233987": {
   "id": 233987,
@@ -56723,9 +56723,9 @@
    ]
   },
   "dobles": true,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-19T20:36:31.692Z",
+  "visto": "2026-12-20T04:30:40.485Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": false,
@@ -56733,11 +56733,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-19T20:36:26.265889Z",
-   "age_seconds": 5,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 5,
+   "accepted_at": "2026-12-19T21:06:01.214157Z",
+   "age_seconds": 26679,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -56746,38 +56746,38 @@
    "games": [
     [
      4,
-     1
+     4
     ],
     [
      6,
-     0
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 26679,
    "origin": "observed",
    "points": [
     "0",
-    "15"
+    "0"
    ],
-   "received_at": "2026-12-19T20:36:26.196394Z",
-   "sequence": 60,
-   "server": 2,
+   "received_at": "2026-12-19T21:05:57.181185Z",
+   "sequence": 105,
+   "server": 1,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-19T20:36:26.265880Z",
+   "timestamp": "2026-12-19T21:06:01.214149Z",
    "puntos": [
     "0",
-    "15"
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "234115": {
   "id": 234115,
@@ -56788,26 +56788,73 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-20T04:00:00Z",
+  "horario": "2026-12-20T04:10:00Z",
   "j1": {
    "id": 458,
    "nombre": "Hiroki Moriya",
    "pais": "jpn",
-   "ranking": 416
+   "ranking": 417
   },
   "j2": {
    "id": 826,
    "nombre": "Marat Sharipov",
    "pais": "rus",
-   "ranking": 229
+   "ranking": 226
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-20T01:45:52.793Z",
+  "visto": "2026-12-20T04:30:40.446Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
-  "importante": true
+  "importante": true,
+  "torneoId": "11755",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-20T04:30:29.812726Z",
+   "age_seconds": 10,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "0",
+    "15"
+   ],
+   "received_at": "2026-12-20T04:30:29.769111Z",
+   "sequence": 34,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-20T04:30:29.812722Z",
+   "puntos": [
+    "0",
+    "15"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "234142": {
   "id": 234142,
