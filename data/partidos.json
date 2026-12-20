@@ -57013,32 +57013,79 @@
  "234143": {
   "id": 234143,
   "tour": "challenger",
-  "torneo": "La Paz 2 (Bolivia) - Qualification",
+  "torneo": "La Paz 2 (Bolivia)",
   "ronda": "La Paz 2 - Final",
   "rondaCod": "F",
   "superficie": "clay",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2026-12-20T16:00:00Z",
+  "horario": "2026-12-20T16:10:00Z",
   "j1": {
-   "id": 434,
-   "nombre": "Mateus Alves",
-   "pais": "bra",
-   "ranking": 412
-  },
-  "j2": {
    "id": 141,
    "nombre": "Juan Pablo Ficovich",
    "pais": "arg",
-   "ranking": 389
+   "ranking": 374
+  },
+  "j2": {
+   "id": 434,
+   "nombre": "Mateus Alves",
+   "pais": "bra",
+   "ranking": 381
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-20T14:01:01.076Z",
-  "torneoClave": "challenger|La Paz 2 (Bolivia) - Qualification",
+  "visto": "2026-12-20T16:45:45.068Z",
+  "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
-  "importante": true
+  "importante": true,
+  "torneoId": "15285",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2026-12-20T16:45:09.489826Z",
+   "age_seconds": 35,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2026-12-20T16:45:09.332511Z",
+   "sequence": 50,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2026-12-20T16:45:19.030349Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "234287": {
   "id": 234287,
@@ -57065,7 +57112,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-20T16:01:08.152Z",
+  "visto": "2026-12-20T16:45:45.068Z",
   "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
   "importante": true,
@@ -57073,11 +57120,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-20T16:00:46.230675Z",
+   "accepted_at": "2026-12-20T16:45:23.187317Z",
    "age_seconds": 21,
-   "changing_sources_count": 2,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 8,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -57086,9 +57133,11 @@
    "games": [
     [
      7,
-     0
+     4,
+     1
     ],
     [
+     6,
      6,
      0
     ]
@@ -57097,24 +57146,24 @@
    "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
-    "15",
-    "40"
+    "30",
+    "15"
    ],
-   "received_at": "2026-12-20T16:00:46.021565Z",
-   "sequence": 92,
-   "server": 1,
+   "received_at": "2026-12-20T16:45:23.071517Z",
+   "sequence": 152,
+   "server": 2,
    "sets": [
     1,
-    0
+    1
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2026-12-20T16:01:02.470809Z",
+   "timestamp": "2026-12-20T16:45:39.537837Z",
    "puntos": [
-    "15",
-    "40"
+    "30",
+    "15"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -57144,7 +57193,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-20T16:01:08.152Z",
+  "visto": "2026-12-20T16:45:45.068Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": true,
@@ -57152,11 +57201,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-20T16:00:24.777196Z",
-   "age_seconds": 43,
+   "accepted_at": "2026-12-20T16:45:06.826243Z",
+   "age_seconds": 38,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -57165,33 +57214,35 @@
    "games": [
     [
      4,
-     5
+     6,
+     4
     ],
     [
      6,
+     3,
      3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "15",
+    "0"
    ],
-   "received_at": "2026-12-20T16:00:24.219503Z",
-   "sequence": 134,
+   "received_at": "2026-12-20T16:45:06.730770Z",
+   "sequence": 174,
    "server": 1,
    "sets": [
-    0,
+    1,
     1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-20T16:01:07.136143Z",
+   "timestamp": "2026-12-20T16:45:41.992785Z",
    "puntos": [
-    "30",
-    "40"
+    "15",
+    "0"
    ],
    "saca": 1
   },
