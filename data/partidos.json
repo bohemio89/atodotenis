@@ -57035,7 +57035,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2026-12-20T16:45:45.068Z",
+  "visto": "2026-12-20T17:30:38.084Z",
   "torneoClave": "challenger|La Paz 2 (Bolivia)",
   "tier": "challenger_50",
   "importante": true,
@@ -57043,8 +57043,8 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-20T16:45:09.489826Z",
-   "age_seconds": 35,
+   "accepted_at": "2026-12-20T17:30:12.232111Z",
+   "age_seconds": 25,
    "changing_sources_count": 1,
    "corroborated": true,
    "corroborated_age_seconds": 0,
@@ -57055,10 +57055,12 @@
    },
    "games": [
     [
-     3
+     3,
+     5
     ],
     [
-     4
+     6,
+     3
     ]
    ],
    "is_tiebreak": false,
@@ -57068,16 +57070,16 @@
     "0",
     "0"
    ],
-   "received_at": "2026-12-20T16:45:09.332511Z",
-   "sequence": 50,
+   "received_at": "2026-12-20T17:30:12.112443Z",
+   "sequence": 107,
    "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2026-12-20T16:45:19.030349Z",
+   "timestamp": "2026-12-20T17:30:21.942199Z",
    "puntos": [
     "0",
     "0"
@@ -57110,9 +57112,9 @@
    "ranking": 137
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-20T16:45:45.068Z",
+  "visto": "2026-12-20T17:30:38.217Z",
   "torneoClave": "challenger|Limoges",
   "tier": "wta_125",
   "importante": true,
@@ -57120,11 +57122,11 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-20T16:45:23.187317Z",
-   "age_seconds": 21,
+   "accepted_at": "2026-12-20T17:29:08.868379Z",
+   "age_seconds": 89,
    "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 8,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -57134,39 +57136,52 @@
     [
      7,
      4,
-     1
+     6
     ],
     [
      6,
      6,
-     0
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 89,
    "origin": "observed",
    "points": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-20T16:45:23.071517Z",
-   "sequence": 152,
+   "received_at": "2026-12-20T17:29:08.626945Z",
+   "sequence": 207,
    "server": 2,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-20T16:45:39.537837Z",
+   "tiebreaks": [
+    {
+     "p1": 7,
+     "p2": 5
+    },
+    null,
+    null
+   ],
+   "tiebreaks_source": [
+    "summary",
+    null,
+    null
+   ],
+   "timestamp": "2026-12-20T17:29:08.868373Z",
    "puntos": [
-    "30",
-    "15"
+    "0",
+    "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "234288": {
   "id": 234288,
@@ -57191,9 +57206,9 @@
    "ranking": 295
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-20T16:45:45.068Z",
+  "visto": "2026-12-20T17:30:38.258Z",
   "torneoClave": "challenger|Blumenau (Brazil) - Qualification",
   "tier": "challenger_50",
   "importante": true,
@@ -57201,11 +57216,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-20T16:45:06.826243Z",
-   "age_seconds": 38,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "accepted_at": "2026-12-20T16:58:09.481566Z",
+   "age_seconds": 1948,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -57215,7 +57230,7 @@
     [
      4,
      6,
-     4
+     6
     ],
     [
      6,
@@ -57224,30 +57239,30 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 1948,
    "origin": "observed",
    "points": [
-    "15",
+    "0",
     "0"
    ],
-   "received_at": "2026-12-20T16:45:06.730770Z",
-   "sequence": 174,
+   "received_at": "2026-12-20T16:58:09.003815Z",
+   "sequence": 184,
    "server": 1,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-20T16:45:41.992785Z",
+   "timestamp": "2026-12-20T16:58:09.481560Z",
    "puntos": [
-    "15",
+    "0",
     "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "null": {
   "id": null,
