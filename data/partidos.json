@@ -51271,7 +51271,7 @@
  },
  "233424": {
   "id": 233424,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Nonthaburi 4",
   "ronda": "Nonthaburi 4 - Quarter-finals",
   "rondaCod": "QF",
@@ -51302,7 +51302,7 @@
   "dobles": true,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T19:45:36.316Z",
+  "visto": "2026-12-21T00:00:44.451Z",
   "torneoClave": "challenger|Nonthaburi 4",
   "tier": "challenger_50",
   "importante": false,
@@ -51310,11 +51310,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T13:45:32.697079Z",
-   "age_seconds": 0,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "accepted_at": "2026-12-17T13:50:15.212945Z",
+   "age_seconds": 295829,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "inferred",
@@ -51323,7 +51323,7 @@
    "games": [
     [
      7,
-     5
+     6
     ],
     [
      5,
@@ -51331,30 +51331,30 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 295829,
    "origin": "observed",
    "points": [
     "0",
-    "15"
+    "0"
    ],
-   "received_at": "2026-12-17T13:45:32.354240Z",
-   "sequence": 113,
-   "server": 1,
+   "received_at": "2026-12-17T13:50:03.265848Z",
+   "sequence": 118,
+   "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-17T13:45:32.697072Z",
+   "timestamp": "2026-12-17T13:50:15.212937Z",
    "puntos": [
     "0",
-    "15"
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "233437": {
   "id": 233437,
@@ -52602,10 +52602,10 @@
  },
  "233559": {
   "id": 233559,
-  "tour": "challenger_doubles",
+  "tour": "challenger",
   "torneo": "Guanzate (Italy)",
-  "ronda": "Quarterfinals",
-  "rondaCod": null,
+  "ronda": "Guanzate - Quarter-finals",
+  "rondaCod": "QF",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -52633,7 +52633,7 @@
   "dobles": true,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2026-12-17T19:45:36.316Z",
+  "visto": "2026-12-21T00:00:44.581Z",
   "torneoClave": "challenger|Guanzate (Italy)",
   "tier": "challenger_50",
   "importante": false,
@@ -52641,51 +52641,66 @@
   "cubierto": true,
   "resultado": null,
   "score": {
-   "accepted_at": "2026-12-17T12:30:10.706826Z",
-   "age_seconds": 26,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "accepted_at": "2026-12-17T12:57:43.411345Z",
+   "age_seconds": 298981,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
-    "basis": "inferred",
+    "basis": "confirmed",
     "rule": "match_tiebreak"
    },
    "games": [
     [
      6,
-     4
+     7,
+     7
     ],
     [
      7,
-     4
+     5,
+     10
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 298981,
    "origin": "observed",
    "points": [
-    "30",
-    "30"
+    "0",
+    "0"
    ],
-   "received_at": "2026-12-17T12:30:10.143161Z",
-   "sequence": 122,
+   "received_at": "2026-12-17T12:57:42.902847Z",
+   "sequence": 168,
    "server": 2,
    "sets": [
-    0,
-    1
+    1,
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2026-12-17T12:30:29.606107Z",
+   "tiebreaks": [
+    {
+     "p1": 4,
+     "p2": 7
+    },
+    null,
+    null
+   ],
+   "tiebreaks_source": [
+    "summary",
+    null,
+    null
+   ],
+   "timestamp": "2026-12-17T12:57:43.411341Z",
    "puntos": [
-    "30",
-    "30"
+    "0",
+    "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "233560": {
   "id": 233560,
