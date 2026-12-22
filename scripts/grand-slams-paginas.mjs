@@ -44,16 +44,15 @@ export function generarGrandSlams({ datos, rankingDe, partidos, esc, paisTag, pa
     if (!T.filas.length) return '';
     const fila = (f) => `<tr><td class="pos">${f.ranking}</td><td class="jug">${paisTag(f)}${esc(f.nombre)}</td><td>${num(f.puntos)}</td>
 <td>${f.rondaDefendida ? esc(RONDA_TXT[f.rondaDefendida] || f.rondaDefendida) : '<span class="sd">s/d</span>'}</td><td class="def">${num(f.defiende)}</td>
-${T.enJuego ? `<td>${f.enVivo ? esc(RONDA_TXT[f.enVivo.ronda]) + (f.enVivo.vivo ? '' : ' <span class="sd">(eliminado)</span>') : '—'}</td>` : ''}
-<td>${f.siCampeon ? `N° ${f.siCampeon}${f.siCampeon < f.ranking ? ' <span class="sube">▲</span>' : f.siCampeon > f.ranking ? ' <span class="baja">▼</span>' : ''}` : '—'}</td></tr>`;
+${T.enJuego ? `<td>${f.enVivo ? esc(RONDA_TXT[f.enVivo.ronda]) + (f.enVivo.vivo ? '' : ' <span class="sd">(eliminado)</span>') : '—'}</td>` : ''}</tr>`;
     return `<div class="pts-bloque"><h3>${titulo}</h3><div class="tabla-scroll"><table class="pts-tabla">
-<thead><tr><th>N°</th><th>Jugador</th><th>Puntos</th><th>Ronda ${T.anterior ? T.anterior.anio : 'anterior'}</th><th>Defiende</th>${T.enJuego ? '<th>Ronda actual</th>' : ''}<th>Si es campeón</th></tr></thead>
+<thead><tr><th>N°</th><th>Jugador</th><th>Puntos</th><th>Ronda ${T.anterior ? T.anterior.anio : 'anterior'}</th><th>Defiende</th>${T.enJuego ? '<th>Ronda actual</th>' : ''}</tr></thead>
 <tbody>${T.filas.map(fila).join('')}</tbody></table></div>
 ${T.completo ? '' : `<p class="cuadro-ayuda">Por ahora solo está cargada la final de la edición ${T.anterior?.anio ?? 'anterior'}: los puntos de los demás jugadores se completan al cargar el cuadro entero.</p>`}</div>`;
   };
   const T0 = tablaTopTen({ ranking: [], partidos: [], grandSlams: datos, tour: 'atp' });
   const seccionPuntos = rankingDe ? `<section class="sec pts"><div class="sec-tit"><h2>Puntos que defiende el Top Ten en el ${esc(T0.slam.nombre)} ${T0.slam.anio}</h2></div>
-<p class="meta" style="margin:-6px 0 12px">Lo que cada uno sumó en la edición anterior y que pierde del ranking al terminar el torneo. "Si es campeón" muestra el puesto al que llegaría ganando el título, con el resto en los puntos que ya tiene asegurados.</p>
+<p class="meta" style="margin:-6px 0 12px">Lo que cada uno sumó en la edición anterior y que pierde del ranking al terminar el torneo.</p>
 <div class="pts-grid">${tablaPuntos('atp', 'ATP')}${tablaPuntos('wta', 'WTA')}</div>
 <p class="meta">Puntos por ronda: ATP (Media Guide 2025) y WTA (tabla de puntos 2026). Ranking y puntos actuales: Live Tennis API.</p></section>` : '';
   escribir('grand-slams.html', pagina({
