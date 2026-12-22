@@ -1,53 +1,3399 @@
 {
-  "_ayuda": "Datos cargados a mano desde fuentes oficiales (ATP, WTA y sitios de cada Grand Slam). Cada partido: ronda (R128, R64, R32, R16, QF, SF, F), ganador y perdedor con país (código de 3 letras) y preclasificación, y marcador desde el ganador.",
-  "torneos": [
-    {
-      "slug": "australian-open-2026", "nombre": "Australian Open", "anio": 2026, "ciudad": "Melbourne", "pais": "AU",
-      "superficie": "hard", "fechas": "18 de enero al 1 de febrero de 2026",
-      "cuadros": {
-        "masculino": { "partidos": [
-          { "ronda": "F", "ganador": { "nombre": "Carlos Alcaraz", "pais": "esp", "seed": 1 }, "perdedor": { "nombre": "Novak Djokovic", "pais": "srb", "seed": 4 }, "marcador": "2-6 6-2 6-3 7-5" }
-        ] },
-        "femenino": { "partidos": [
-          { "ronda": "F", "ganador": { "nombre": "Elena Rybakina", "pais": "kaz", "seed": 5 }, "perdedor": { "nombre": "Aryna Sabalenka", "pais": "blr", "seed": 1 }, "marcador": "6-4 4-6 6-4" }
-        ] }
+ "_ayuda": "Datos cargados a mano desde fuentes oficiales (ATP, WTA y sitios de cada Grand Slam). Cada partido: ronda (R128, R64, R32, R16, QF, SF, F), ganador y perdedor con país (código de 3 letras) y preclasificación, y marcador desde el ganador.",
+ "torneos": [
+  {
+   "slug": "australian-open-2026",
+   "nombre": "Australian Open",
+   "anio": 2026,
+   "ciudad": "Melbourne",
+   "pais": "AU",
+   "superficie": "hard",
+   "fechas": "18 de enero al 1 de febrero de 2026",
+   "cuadros": {
+    "masculino": {
+     "partidos": [
+      {
+       "ronda": "F",
+       "ganador": {
+        "nombre": "Carlos Alcaraz",
+        "seed": 1,
+        "pais": "esp"
+       },
+       "perdedor": {
+        "nombre": "Novak Djokovic",
+        "seed": 4,
+        "pais": "srb"
+       },
+       "marcador": "2-6 6-2 6-3 7-5"
+      },
+      {
+       "ronda": "SF",
+       "ganador": {
+        "nombre": "Carlos Alcaraz",
+        "seed": 1,
+        "pais": "esp"
+       },
+       "perdedor": {
+        "nombre": "Alexander Zverev",
+        "seed": 3,
+        "pais": "ger"
+       },
+       "marcador": "6-4 7-6(5) 6-7(3) 6-7(4) 7-5"
+      },
+      {
+       "ronda": "SF",
+       "ganador": {
+        "nombre": "Novak Djokovic",
+        "seed": 4,
+        "pais": "srb"
+       },
+       "perdedor": {
+        "nombre": "Jannik Sinner",
+        "seed": 2,
+        "pais": "ita"
+       },
+       "marcador": "3-6 6-3 4-6 6-4 6-4"
+      },
+      {
+       "ronda": "QF",
+       "ganador": {
+        "nombre": "Carlos Alcaraz",
+        "seed": 1,
+        "pais": "esp"
+       },
+       "perdedor": {
+        "nombre": "Alex De Minaur",
+        "seed": 6,
+        "pais": "aus"
+       },
+       "marcador": "7-5 6-2 6-1"
+      },
+      {
+       "ronda": "QF",
+       "ganador": {
+        "nombre": "Alexander Zverev",
+        "seed": 3,
+        "pais": "ger"
+       },
+       "perdedor": {
+        "nombre": "Learner Tien",
+        "seed": 25,
+        "pais": "usa"
+       },
+       "marcador": "6-3 6-7(5) 6-1 7-6(3)"
+      },
+      {
+       "ronda": "QF",
+       "ganador": {
+        "nombre": "Novak Djokovic",
+        "seed": 4,
+        "pais": "srb"
+       },
+       "perdedor": {
+        "nombre": "Lorenzo Musetti",
+        "seed": 5,
+        "pais": "ita"
+       },
+       "marcador": "4-6 3-6 3-1"
+      },
+      {
+       "ronda": "QF",
+       "ganador": {
+        "nombre": "Jannik Sinner",
+        "seed": 2,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Ben Shelton",
+        "seed": 8,
+        "pais": "usa"
+       },
+       "marcador": "6-3 6-4 6-4"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Carlos Alcaraz",
+        "seed": 1,
+        "pais": "esp"
+       },
+       "perdedor": {
+        "nombre": "Tommy Paul",
+        "seed": 19,
+        "pais": "usa"
+       },
+       "marcador": "7-6(6) 6-4 7-5"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Alex De Minaur",
+        "seed": 6,
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Alexander Bublik",
+        "seed": 10,
+        "pais": "kaz"
+       },
+       "marcador": "6-4 6-1 6-1"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Alexander Zverev",
+        "seed": 3,
+        "pais": "ger"
+       },
+       "perdedor": {
+        "nombre": "Francisco Cerundolo",
+        "seed": 18,
+        "pais": "arg"
+       },
+       "marcador": "6-2 6-4 6-4"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Learner Tien",
+        "seed": 25,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Daniil Medvedev",
+        "seed": 11,
+        "pais": "rus"
+       },
+       "marcador": "6-4 6-0 6-3"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Lorenzo Musetti",
+        "seed": 5,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Taylor Fritz",
+        "seed": 9,
+        "pais": "usa"
+       },
+       "marcador": "6-2 7-5 6-4"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Novak Djokovic",
+        "seed": 4,
+        "pais": "srb"
+       },
+       "perdedor": {
+        "nombre": "Jakub Mensik",
+        "seed": 16,
+        "pais": "cze"
+       },
+       "marcador": ""
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Ben Shelton",
+        "seed": 8,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Casper Ruud",
+        "seed": 12,
+        "pais": "nor"
+       },
+       "marcador": "3-6 6-4 6-3 6-4"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Jannik Sinner",
+        "seed": 2,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Luciano Darderi",
+        "seed": 22,
+        "pais": "ita"
+       },
+       "marcador": "6-1 6-3 7-6(2)"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Carlos Alcaraz",
+        "seed": 1,
+        "pais": "esp"
+       },
+       "perdedor": {
+        "nombre": "Corentin Moutet",
+        "seed": 32,
+        "pais": "fra"
+       },
+       "marcador": "6-2 6-4 6-1"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Tommy Paul",
+        "seed": 19,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Alejandro Davidovich Fokina",
+        "seed": 14,
+        "pais": "esp"
+       },
+       "marcador": "6-1 6-1"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Alexander Bublik",
+        "seed": 10,
+        "pais": "kaz"
+       },
+       "perdedor": {
+        "nombre": "Tomas Martin Etcheverry",
+        "pais": "arg"
+       },
+       "marcador": "7-6(4) 7-6(5) 6-4"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Alex De Minaur",
+        "seed": 6,
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Frances Tiafoe",
+        "seed": 29,
+        "pais": "usa"
+       },
+       "marcador": "6-3 6-4 7-5"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Alexander Zverev",
+        "seed": 3,
+        "pais": "ger"
+       },
+       "perdedor": {
+        "nombre": "Cameron Norrie",
+        "seed": 26,
+        "pais": "gbr"
+       },
+       "marcador": "7-5 4-6 6-3 6-1"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Francisco Cerundolo",
+        "seed": 18,
+        "pais": "arg"
+       },
+       "perdedor": {
+        "nombre": "Andrey Rublev",
+        "seed": 13,
+        "pais": "rus"
+       },
+       "marcador": "6-3 7-6(4) 6-3"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Daniil Medvedev",
+        "seed": 11,
+        "pais": "rus"
+       },
+       "perdedor": {
+        "nombre": "Fabian Marozsan",
+        "pais": "hun"
+       },
+       "marcador": "6-7(5) 4-6 7-5 6-0 6-3"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Learner Tien",
+        "seed": 25,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Nuno Borges",
+        "pais": "por"
+       },
+       "marcador": "7-6(9) 6-4 6-2"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Lorenzo Musetti",
+        "seed": 5,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Tomas Machac",
+        "pais": "cze"
+       },
+       "marcador": "5-7 6-4 6-2 5-7 6-2"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Taylor Fritz",
+        "seed": 9,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Stan Wawrinka",
+        "pais": "sui"
+       },
+       "marcador": "7-6(5) 2-6 6-4 6-4"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Jakub Mensik",
+        "seed": 16,
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Ethan Quinn",
+        "pais": "usa"
+       },
+       "marcador": "6-2 7-6(5) 7-6(5)"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Novak Djokovic",
+        "seed": 4,
+        "pais": "srb"
+       },
+       "perdedor": {
+        "nombre": "Botic Van De Zandschulp",
+        "pais": "ned"
+       },
+       "marcador": "6-3 6-4 7-6(4)"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Ben Shelton",
+        "seed": 8,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Valentin Vacherot",
+        "seed": 30,
+        "pais": "mon"
+       },
+       "marcador": "6-4 6-4 7-6(5)"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Casper Ruud",
+        "seed": 12,
+        "pais": "nor"
+       },
+       "perdedor": {
+        "nombre": "Marin Cilic",
+        "pais": "cro"
+       },
+       "marcador": "6-4 6-4 3-6 7-5"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Luciano Darderi",
+        "seed": 22,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Karen Khachanov",
+        "seed": 15,
+        "pais": "rus"
+       },
+       "marcador": "7-6(5) 3-6 6-3 6-4"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Jannik Sinner",
+        "seed": 2,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Eliot Spizzirri",
+        "pais": "usa"
+       },
+       "marcador": "4-6 6-3 6-4 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Carlos Alcaraz",
+        "seed": 1,
+        "pais": "esp"
+       },
+       "perdedor": {
+        "nombre": "Yannick Hanfmann",
+        "pais": "ger"
+       },
+       "marcador": "7-6(4) 6-3 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Corentin Moutet",
+        "seed": 32,
+        "pais": "fra"
+       },
+       "perdedor": {
+        "nombre": "Michael Zheng",
+        "pais": "usa"
+       },
+       "marcador": "3-6 6-1 6-3 2-0"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Tommy Paul",
+        "seed": 19,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Thiago Agustin Tirante",
+        "pais": "arg"
+       },
+       "marcador": "6-3 6-4 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Alejandro Davidovich Fokina",
+        "seed": 14,
+        "pais": "esp"
+       },
+       "perdedor": {
+        "nombre": "Reilly Opelka",
+        "pais": "usa"
+       },
+       "marcador": "6-3 7-6(3) 5-7 4-6 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Alexander Bublik",
+        "seed": 10,
+        "pais": "kaz"
+       },
+       "perdedor": {
+        "nombre": "Marton Fucsovics",
+        "pais": "hun"
+       },
+       "marcador": "7-5 6-4 7-5"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Tomas Martin Etcheverry",
+        "pais": "arg"
+       },
+       "perdedor": {
+        "nombre": "Arthur Fery",
+        "pais": "gbr"
+       },
+       "marcador": "7-6(4) 6-1 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Frances Tiafoe",
+        "seed": 29,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Francisco Comesana",
+        "pais": "arg"
+       },
+       "marcador": "6-4 6-3 4-6 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Alex De Minaur",
+        "seed": 6,
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Hamad Medjedovic",
+        "pais": "srb"
+       },
+       "marcador": "6-7(5) 6-2 6-2 6-1"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Alexander Zverev",
+        "seed": 3,
+        "pais": "ger"
+       },
+       "perdedor": {
+        "nombre": "Alexandre Muller",
+        "pais": "fra"
+       },
+       "marcador": "6-3 4-6 6-3 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Cameron Norrie",
+        "seed": 26,
+        "pais": "gbr"
+       },
+       "perdedor": {
+        "nombre": "Emilio Nava",
+        "pais": "usa"
+       },
+       "marcador": "6-1 7-6(3) 4-6 7-6(5)"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Francisco Cerundolo",
+        "seed": 18,
+        "pais": "arg"
+       },
+       "perdedor": {
+        "nombre": "Damir Dzumhur",
+        "pais": "bih"
+       },
+       "marcador": "6-3 6-2 6-1"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Andrey Rublev",
+        "seed": 13,
+        "pais": "rus"
+       },
+       "perdedor": {
+        "nombre": "Jaime Faria",
+        "pais": "por"
+       },
+       "marcador": "6-4 6-3 4-6 7-5"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Daniil Medvedev",
+        "seed": 11,
+        "pais": "rus"
+       },
+       "perdedor": {
+        "nombre": "Quentin Halys",
+        "pais": "fra"
+       },
+       "marcador": "6-7(9) 6-3 6-4 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Fabian Marozsan",
+        "pais": "hun"
+       },
+       "perdedor": {
+        "nombre": "Kamil Majchrzak",
+        "pais": "pol"
+       },
+       "marcador": "6-3 6-4 7-6(5)"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Learner Tien",
+        "seed": 25,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Alexander Shevchenko",
+        "pais": "kaz"
+       },
+       "marcador": "6-2 5-7 6-1 6-0"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Nuno Borges",
+        "pais": "por"
+       },
+       "perdedor": {
+        "nombre": "Jordan Thompson",
+        "pais": "aus"
+       },
+       "marcador": "6-7(9) 6-3 6-2 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Lorenzo Musetti",
+        "seed": 5,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Lorenzo Sonego",
+        "pais": "ita"
+       },
+       "marcador": "6-3 6-3 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Tomas Machac",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Stefanos Tsitsipas",
+        "seed": 31,
+        "pais": "gre"
+       },
+       "marcador": "6-4 3-6 7-6(5) 7-6(5)"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Stan Wawrinka",
+        "pais": "sui"
+       },
+       "perdedor": {
+        "nombre": "Arthur Gea",
+        "pais": "fra"
+       },
+       "marcador": "4-6 6-3 3-6 7-5 7-6(3)"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Taylor Fritz",
+        "seed": 9,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Vit Kopriva",
+        "pais": "cze"
+       },
+       "marcador": "6-1 6-4 7-6(4)"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Jakub Mensik",
+        "seed": 16,
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Rafael Jódar",
+        "pais": "esp"
+       },
+       "marcador": "6-2 6-4 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Ethan Quinn",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Hubert Hurkacz",
+        "pais": "pol"
+       },
+       "marcador": "6-4 7-6(5) 6-1"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Botic Van De Zandschulp",
+        "pais": "ned"
+       },
+       "perdedor": {
+        "nombre": "Juncheng Shang",
+        "pais": "chn"
+       },
+       "marcador": "7-6(6) 6-2 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Novak Djokovic",
+        "seed": 4,
+        "pais": "srb"
+       },
+       "perdedor": {
+        "nombre": "Francesco Maestrelli",
+        "pais": "ita"
+       },
+       "marcador": "6-3 6-2 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Ben Shelton",
+        "seed": 8,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Dane Sweeny",
+        "pais": "aus"
+       },
+       "marcador": "6-3 6-2 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Valentin Vacherot",
+        "seed": 30,
+        "pais": "mon"
+       },
+       "perdedor": {
+        "nombre": "Rinky Hijikata",
+        "pais": "aus"
+       },
+       "marcador": "6-1 6-3 4-6 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Marin Cilic",
+        "pais": "cro"
+       },
+       "perdedor": {
+        "nombre": "Denis Shapovalov",
+        "seed": 21,
+        "pais": "can"
+       },
+       "marcador": "6-4 6-3 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Casper Ruud",
+        "seed": 12,
+        "pais": "nor"
+       },
+       "perdedor": {
+        "nombre": "Jaume Munar",
+        "pais": "esp"
+       },
+       "marcador": "6-3 7-5 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Karen Khachanov",
+        "seed": 15,
+        "pais": "rus"
+       },
+       "perdedor": {
+        "nombre": "Nishesh Basavareddy",
+        "pais": "usa"
+       },
+       "marcador": "6-1 6-4 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Luciano Darderi",
+        "seed": 22,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Sebastian Baez",
+        "pais": "arg"
+       },
+       "marcador": "6-3 1-6 6-4 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Eliot Spizzirri",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Yibing Wu",
+        "pais": "chn"
+       },
+       "marcador": "6-2 6-4 6-7(4) 4-6 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Jannik Sinner",
+        "seed": 2,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "James Duckworth",
+        "pais": "aus"
+       },
+       "marcador": "6-1 6-4 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Carlos Alcaraz",
+        "seed": 1,
+        "pais": "esp"
+       },
+       "perdedor": {
+        "nombre": "Adam Walton",
+        "pais": "aus"
+       },
+       "marcador": "6-3 7-6(2) 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Yannick Hanfmann",
+        "pais": "ger"
+       },
+       "perdedor": {
+        "nombre": "Zachary Svajda",
+        "pais": "usa"
+       },
+       "marcador": "7-5 4-6 6-4 7-6(3)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Michael Zheng",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Sebastian Korda",
+        "pais": "usa"
+       },
+       "marcador": "6-4 6-4 3-6 6-7(0) 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Corentin Moutet",
+        "seed": 32,
+        "pais": "fra"
+       },
+       "perdedor": {
+        "nombre": "Tristan Schoolkate",
+        "pais": "aus"
+       },
+       "marcador": "6-4 7-6(1) 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Tommy Paul",
+        "seed": 19,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Aleksandar Kovacevic",
+        "pais": "usa"
+       },
+       "marcador": "6-4 6-3 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Thiago Agustin Tirante",
+        "pais": "arg"
+       },
+       "perdedor": {
+        "nombre": "Aleksandar Vukic",
+        "pais": "aus"
+       },
+       "marcador": "7-5 6-2 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Reilly Opelka",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Nicolai Budkov Kjaer",
+        "pais": "nor"
+       },
+       "marcador": "6-4 6-3 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Alejandro Davidovich Fokina",
+        "seed": 14,
+        "pais": "esp"
+       },
+       "perdedor": {
+        "nombre": "Filip Misolic",
+        "pais": "aut"
+       },
+       "marcador": "6-2 6-3 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Alexander Bublik",
+        "seed": 10,
+        "pais": "kaz"
+       },
+       "perdedor": {
+        "nombre": "Jenson Brooksby",
+        "pais": "usa"
+       },
+       "marcador": "6-4 6-4 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Marton Fucsovics",
+        "pais": "hun"
+       },
+       "perdedor": {
+        "nombre": "Camilo Ugo Carabelli",
+        "pais": "arg"
+       },
+       "marcador": "7-6(5) 6-1 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Tomas Martin Etcheverry",
+        "pais": "arg"
+       },
+       "perdedor": {
+        "nombre": "Miomir Kecmanovic",
+        "pais": "srb"
+       },
+       "marcador": "6-2 3-6 4-6 6-3 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Arthur Fery",
+        "pais": "gbr"
+       },
+       "perdedor": {
+        "nombre": "Flavio Cobolli",
+        "seed": 20,
+        "pais": "ita"
+       },
+       "marcador": "7-6(1) 6-4 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Frances Tiafoe",
+        "seed": 29,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Jason Kubler",
+        "pais": "aus"
+       },
+       "marcador": "7-6(4) 6-3 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Francisco Comesana",
+        "pais": "arg"
+       },
+       "perdedor": {
+        "nombre": "Patrick Kypson",
+        "pais": "usa"
+       },
+       "marcador": "6-2 6-3 3-6 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Hamad Medjedovic",
+        "pais": "srb"
+       },
+       "perdedor": {
+        "nombre": "Mariano Navone",
+        "pais": "arg"
+       },
+       "marcador": "6-2 6-7(3) 6-4 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Alex De Minaur",
+        "seed": 6,
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Mackenzie Mcdonald",
+        "pais": "usa"
+       },
+       "marcador": "6-2 6-2 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Alexander Zverev",
+        "seed": 3,
+        "pais": "ger"
+       },
+       "perdedor": {
+        "nombre": "Gabriel Diallo",
+        "pais": "can"
+       },
+       "marcador": "6-7(1) 6-1 6-4 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Alexandre Muller",
+        "pais": "fra"
+       },
+       "perdedor": {
+        "nombre": "Alexei Popyrin",
+        "pais": "aus"
+       },
+       "marcador": "2-6 6-3 3-6 7-6(5) 7-6(4)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Emilio Nava",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Kyrian Jacquet",
+        "pais": "fra"
+       },
+       "marcador": "6-2 7-5 6-7(5) 4-6 7-6(6)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Cameron Norrie",
+        "seed": 26,
+        "pais": "gbr"
+       },
+       "perdedor": {
+        "nombre": "Benjamin Bonzi",
+        "pais": "fra"
+       },
+       "marcador": "6-0 6-7(2) 4-6 6-3 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Francisco Cerundolo",
+        "seed": 18,
+        "pais": "arg"
+       },
+       "perdedor": {
+        "nombre": "Zhizhen Zhang",
+        "pais": "chn"
+       },
+       "marcador": "6-3 7-6(0) 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Damir Dzumhur",
+        "pais": "bih"
+       },
+       "perdedor": {
+        "nombre": "Liam Draxl",
+        "pais": "can"
+       },
+       "marcador": "7-5 6-0 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Jaime Faria",
+        "pais": "por"
+       },
+       "perdedor": {
+        "nombre": "Alexander Blockx",
+        "pais": "bel"
+       },
+       "marcador": "6-3 3-6 6-3 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Andrey Rublev",
+        "seed": 13,
+        "pais": "rus"
+       },
+       "perdedor": {
+        "nombre": "Matteo Arnaldi",
+        "pais": "ita"
+       },
+       "marcador": "6-4 6-2 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Daniil Medvedev",
+        "seed": 11,
+        "pais": "rus"
+       },
+       "perdedor": {
+        "nombre": "Jesper De Jong",
+        "pais": "ned"
+       },
+       "marcador": "7-5 6-2 7-6(2)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Quentin Halys",
+        "pais": "fra"
+       },
+       "perdedor": {
+        "nombre": "Alejandro Tabilo",
+        "pais": "chi"
+       },
+       "marcador": "6-2 6-2 7-6(2)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Kamil Majchrzak",
+        "pais": "pol"
+       },
+       "perdedor": {
+        "nombre": "Jacob Fearnley",
+        "pais": "gbr"
+       },
+       "marcador": "7-6(2) 7-5 3-6 7-6(3)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Fabian Marozsan",
+        "pais": "hun"
+       },
+       "perdedor": {
+        "nombre": "Arthur Rinderknech",
+        "seed": 24,
+        "pais": "fra"
+       },
+       "marcador": "6-3 6-4 6-7(2) 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Learner Tien",
+        "seed": 25,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Marcos Giron",
+        "pais": "usa"
+       },
+       "marcador": "7-6(2) 4-6 3-6 7-6(3) 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Alexander Shevchenko",
+        "pais": "kaz"
+       },
+       "perdedor": {
+        "nombre": "Elias Ymer",
+        "pais": "swe"
+       },
+       "marcador": "3-6 7-5 6-4 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Jordan Thompson",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Juan Manuel Cerundolo",
+        "pais": "arg"
+       },
+       "marcador": "6-7(3) 7-5 6-1 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Nuno Borges",
+        "pais": "por"
+       },
+       "perdedor": {
+        "nombre": "Felix Auger Aliassime",
+        "seed": 7,
+        "pais": "can"
+       },
+       "marcador": "3-6 6-4 6-4 0-0"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Lorenzo Musetti",
+        "seed": 5,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Raphael Collignon",
+        "pais": "bel"
+       },
+       "marcador": "4-6 7-6(3) 7-5 3-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Lorenzo Sonego",
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Carlos Taberner",
+        "pais": "esp"
+       },
+       "marcador": "6-4 6-0 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Tomas Machac",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Grigor Dimitrov",
+        "pais": "bul"
+       },
+       "marcador": "6-4 6-4 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Stefanos Tsitsipas",
+        "seed": 31,
+        "pais": "gre"
+       },
+       "perdedor": {
+        "nombre": "Shintaro Mochizuki",
+        "pais": "jpn"
+       },
+       "marcador": "4-6 6-3 6-2 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Arthur Gea",
+        "pais": "fra"
+       },
+       "perdedor": {
+        "nombre": "Jiri Lehecka",
+        "seed": 17,
+        "pais": "cze"
+       },
+       "marcador": "7-5 7-6(1) 7-5"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Stan Wawrinka",
+        "pais": "sui"
+       },
+       "perdedor": {
+        "nombre": "Laslo Djere",
+        "pais": "srb"
+       },
+       "marcador": "5-7 6-3 6-4 7-6(4)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Vit Kopriva",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Jan Lennard Struff",
+        "pais": "ger"
+       },
+       "marcador": "4-6 6-2 2-6 6-3 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Taylor Fritz",
+        "seed": 9,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Valentin Royer",
+        "pais": "fra"
+       },
+       "marcador": "7-6(5) 5-7 6-1 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Jakub Mensik",
+        "seed": 16,
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Pablo Carreno Busta",
+        "pais": "esp"
+       },
+       "marcador": "7-5 4-6 2-6 7-6(1) 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Rafael Jódar",
+        "pais": "esp"
+       },
+       "perdedor": {
+        "nombre": "Rei Sakamoto",
+        "pais": "jpn"
+       },
+       "marcador": "7-6(6) 6-1 5-7 4-6 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Hubert Hurkacz",
+        "pais": "pol"
+       },
+       "perdedor": {
+        "nombre": "Zizou Bergs",
+        "pais": "bel"
+       },
+       "marcador": "6-7(6) 7-6(6) 6-3 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Ethan Quinn",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Tallon Griekspoor",
+        "seed": 23,
+        "pais": "ned"
+       },
+       "marcador": "6-2 6-3 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Botic Van De Zandschulp",
+        "pais": "ned"
+       },
+       "perdedor": {
+        "nombre": "Brandon Nakashima",
+        "seed": 27,
+        "pais": "usa"
+       },
+       "marcador": "6-3 4-6 7-6(1) 7-6(3)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Juncheng Shang",
+        "pais": "chn"
+       },
+       "perdedor": {
+        "nombre": "Roberto Bautista Agut",
+        "pais": "esp"
+       },
+       "marcador": "6-4 6-7(2) 6-4 6-0"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Francesco Maestrelli",
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Terence Atmane",
+        "pais": "fra"
+       },
+       "marcador": "6-4 3-6 6-7(4) 6-1 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Novak Djokovic",
+        "seed": 4,
+        "pais": "srb"
+       },
+       "perdedor": {
+        "nombre": "Pedro Martinez",
+        "pais": "esp"
+       },
+       "marcador": "6-3 6-2 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Ben Shelton",
+        "seed": 8,
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Ugo Humbert",
+        "pais": "fra"
+       },
+       "marcador": "6-3 7-6(2) 7-6(5)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Dane Sweeny",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Gael Monfils",
+        "pais": "fra"
+       },
+       "marcador": "6-7(3) 7-5 6-4 7-5"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Rinky Hijikata",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Adrian Mannarino",
+        "pais": "fra"
+       },
+       "marcador": "6-3 6-3 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Valentin Vacherot",
+        "seed": 30,
+        "pais": "mon"
+       },
+       "perdedor": {
+        "nombre": "Martin Damm Jr",
+        "pais": "usa"
+       },
+       "marcador": "6-4 6-4 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Denis Shapovalov",
+        "seed": 21,
+        "pais": "can"
+       },
+       "perdedor": {
+        "nombre": "Yunchaokete Bu",
+        "pais": "chn"
+       },
+       "marcador": "6-3 7-6(3) 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Marin Cilic",
+        "pais": "cro"
+       },
+       "perdedor": {
+        "nombre": "Daniel Altmaier",
+        "pais": "ger"
+       },
+       "marcador": "6-0 6-0 7-6(3)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Jaume Munar",
+        "pais": "esp"
+       },
+       "perdedor": {
+        "nombre": "Dalibor Svrcina",
+        "pais": "cze"
+       },
+       "marcador": "3-6 6-2 6-7(5) 7-5 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Casper Ruud",
+        "seed": 12,
+        "pais": "nor"
+       },
+       "perdedor": {
+        "nombre": "Mattia Bellucci",
+        "pais": "ita"
+       },
+       "marcador": "6-1 6-2 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Karen Khachanov",
+        "seed": 15,
+        "pais": "rus"
+       },
+       "perdedor": {
+        "nombre": "Alex Michelsen",
+        "pais": "usa"
+       },
+       "marcador": "4-6 6-4 6-3 5-7 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Nishesh Basavareddy",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Christopher O Connell",
+        "pais": "aus"
+       },
+       "marcador": "4-6 7-6(7) 6-7(3) 6-2 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Sebastian Baez",
+        "pais": "arg"
+       },
+       "perdedor": {
+        "nombre": "Giovanni Mpetshi Perricard",
+        "pais": "fra"
+       },
+       "marcador": "6-4 6-4 3-6 5-7 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Luciano Darderi",
+        "seed": 22,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Cristian Garin",
+        "pais": "chi"
+       },
+       "marcador": "7-6(5) 7-5 7-6(3)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Eliot Spizzirri",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Joao Fonseca",
+        "seed": 28,
+        "pais": "bra"
+       },
+       "marcador": "6-4 2-6 6-1 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Yibing Wu",
+        "pais": "chn"
+       },
+       "perdedor": {
+        "nombre": "Luca Nardi",
+        "pais": "ita"
+       },
+       "marcador": "7-5 4-6 6-4 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "James Duckworth",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Dino Prizmic",
+        "pais": "cro"
+       },
+       "marcador": "7-6(4) 3-6 1-6 7-5 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Jannik Sinner",
+        "seed": 2,
+        "pais": "ita"
+       },
+       "perdedor": {
+        "nombre": "Hugo Gaston",
+        "pais": "fra"
+       },
+       "marcador": "6-2 6-1"
       }
+     ],
+     "fuente": "ATP Tour"
     },
-    {
-      "slug": "roland-garros-2026", "nombre": "Roland Garros", "anio": 2026, "ciudad": "París", "pais": "FR",
-      "superficie": "clay", "fechas": "24 de mayo al 7 de junio de 2026",
-      "cuadros": {
-        "masculino": { "partidos": [
-          { "ronda": "F", "ganador": { "nombre": "Alexander Zverev", "pais": "ger", "seed": 2 }, "perdedor": { "nombre": "Flavio Cobolli", "pais": "ita", "seed": 10 }, "marcador": "6-1 4-6 6-4 6-7(5) 6-1" }
-        ] },
-        "femenino": { "partidos": [
-          { "ronda": "F", "ganador": { "nombre": "Mirra Andreeva", "pais": "rus", "seed": 8 }, "perdedor": { "nombre": "Maja Chwalinska", "pais": "pol", "seed": null }, "marcador": "6-3 6-2" }
-        ] }
+    "femenino": {
+     "partidos": [
+      {
+       "ronda": "F",
+       "ganador": {
+        "nombre": "Elena Rybakina",
+        "pais": "kaz",
+        "seed": 5
+       },
+       "perdedor": {
+        "nombre": "Aryna Sabalenka",
+        "seed": 1
+       },
+       "marcador": "6-4 4-6 6-4"
+      },
+      {
+       "ronda": "SF",
+       "ganador": {
+        "nombre": "Aryna Sabalenka",
+        "seed": 1
+       },
+       "perdedor": {
+        "nombre": "Elina Svitolina",
+        "pais": "ukr",
+        "seed": 12
+       },
+       "marcador": "6-2 6-3"
+      },
+      {
+       "ronda": "SF",
+       "ganador": {
+        "nombre": "Elena Rybakina",
+        "pais": "kaz",
+        "seed": 5
+       },
+       "perdedor": {
+        "nombre": "Jessica Pegula",
+        "pais": "usa",
+        "seed": 6
+       },
+       "marcador": "6-3 7-6(7)"
+      },
+      {
+       "ronda": "QF",
+       "ganador": {
+        "nombre": "Aryna Sabalenka",
+        "seed": 1
+       },
+       "perdedor": {
+        "nombre": "Iva Jovic",
+        "pais": "usa",
+        "seed": 29
+       },
+       "marcador": "6-3 6-0"
+      },
+      {
+       "ronda": "QF",
+       "ganador": {
+        "nombre": "Elina Svitolina",
+        "pais": "ukr",
+        "seed": 12
+       },
+       "perdedor": {
+        "nombre": "Coco Gauff",
+        "pais": "usa",
+        "seed": 3
+       },
+       "marcador": "6-1 6-2"
+      },
+      {
+       "ronda": "QF",
+       "ganador": {
+        "nombre": "Elena Rybakina",
+        "pais": "kaz",
+        "seed": 5
+       },
+       "perdedor": {
+        "nombre": "Iga Swiatek",
+        "pais": "pol",
+        "seed": 2
+       },
+       "marcador": "7-5 6-1"
+      },
+      {
+       "ronda": "QF",
+       "ganador": {
+        "nombre": "Jessica Pegula",
+        "pais": "usa",
+        "seed": 6
+       },
+       "perdedor": {
+        "nombre": "Amanda Anisimova",
+        "pais": "usa",
+        "seed": 4
+       },
+       "marcador": "6-2 7-6(1)"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Aryna Sabalenka",
+        "seed": 1
+       },
+       "perdedor": {
+        "nombre": "Victoria Mboko",
+        "pais": "can",
+        "seed": 17
+       },
+       "marcador": "6-1 7-6(1)"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Iva Jovic",
+        "pais": "usa",
+        "seed": 29
+       },
+       "perdedor": {
+        "nombre": "Yulia Putintseva",
+        "pais": "kaz"
+       },
+       "marcador": "6-0 6-1"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Coco Gauff",
+        "pais": "usa",
+        "seed": 3
+       },
+       "perdedor": {
+        "nombre": "Karolina Muchova",
+        "pais": "cze",
+        "seed": 19
+       },
+       "marcador": "6-1 3-6 6-3"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Elina Svitolina",
+        "pais": "ukr",
+        "seed": 12
+       },
+       "perdedor": {
+        "nombre": "Mirra Andreeva",
+        "seed": 8
+       },
+       "marcador": "6-2 6-4"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Jessica Pegula",
+        "pais": "usa",
+        "seed": 6
+       },
+       "perdedor": {
+        "nombre": "Madison Keys",
+        "pais": "usa",
+        "seed": 9
+       },
+       "marcador": "6-3 6-4"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Amanda Anisimova",
+        "pais": "usa",
+        "seed": 4
+       },
+       "perdedor": {
+        "nombre": "Xinyu Wang",
+        "pais": "chn"
+       },
+       "marcador": "7-6(4) 6-4"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Elena Rybakina",
+        "pais": "kaz",
+        "seed": 5
+       },
+       "perdedor": {
+        "nombre": "Elise Mertens",
+        "pais": "bel",
+        "seed": 21
+       },
+       "marcador": "6-1 6-3"
+      },
+      {
+       "ronda": "R16",
+       "ganador": {
+        "nombre": "Iga Swiatek",
+        "pais": "pol",
+        "seed": 2
+       },
+       "perdedor": {
+        "nombre": "Maddison Inglis",
+        "pais": "aus"
+       },
+       "marcador": "6-0 6-3"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Victoria Mboko",
+        "pais": "can",
+        "seed": 17
+       },
+       "perdedor": {
+        "nombre": "Clara Tauson",
+        "pais": "dnk",
+        "seed": 14
+       },
+       "marcador": "7-6(5) 5-7 6-3"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Aryna Sabalenka",
+        "seed": 1
+       },
+       "perdedor": {
+        "nombre": "Anastasia Potapova",
+        "pais": "aut"
+       },
+       "marcador": "7-6(4) 7-6(7)"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Yulia Putintseva",
+        "pais": "kaz"
+       },
+       "perdedor": {
+        "nombre": "Zeynep Sonmez",
+        "pais": "tur"
+       },
+       "marcador": "6-3 6-7(3) 6-3"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Coco Gauff",
+        "pais": "usa",
+        "seed": 3
+       },
+       "perdedor": {
+        "nombre": "Hailey Baptiste",
+        "pais": "usa"
+       },
+       "marcador": "3-6 6-0 6-3"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Karolina Muchova",
+        "pais": "cze",
+        "seed": 19
+       },
+       "perdedor": {
+        "nombre": "Magda Linette",
+        "pais": "pol"
+       },
+       "marcador": "6-1 6-1"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Iva Jovic",
+        "pais": "usa",
+        "seed": 29
+       },
+       "perdedor": {
+        "nombre": "Jasmine Paolini",
+        "pais": "ita",
+        "seed": 7
+       },
+       "marcador": "6-2 7-6(3)"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Elina Svitolina",
+        "pais": "ukr",
+        "seed": 12
+       },
+       "perdedor": {
+        "nombre": "Diana Shnaider",
+        "seed": 23
+       },
+       "marcador": "7-6(4) 6-3"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Mirra Andreeva",
+        "seed": 8
+       },
+       "perdedor": {
+        "nombre": "Elena-Gabriela Ruse",
+        "pais": "rou"
+       },
+       "marcador": "6-3 6-4"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Jessica Pegula",
+        "pais": "usa",
+        "seed": 6
+       },
+       "perdedor": {
+        "nombre": "Oksana Selekhmeteva"
+       },
+       "marcador": "6-3 6-2"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Madison Keys",
+        "pais": "usa",
+        "seed": 9
+       },
+       "perdedor": {
+        "nombre": "Karolina Pliskova",
+        "pais": "cze"
+       },
+       "marcador": "6-3 6-3"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Amanda Anisimova",
+        "pais": "usa",
+        "seed": 4
+       },
+       "perdedor": {
+        "nombre": "Peyton Stearns",
+        "pais": "usa"
+       },
+       "marcador": "6-1 6-4"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Xinyu Wang",
+        "pais": "chn"
+       },
+       "perdedor": {
+        "nombre": "Linda Noskova",
+        "pais": "cze",
+        "seed": 13
+       },
+       "marcador": "7-5 6-4"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Elise Mertens",
+        "pais": "bel",
+        "seed": 21
+       },
+       "perdedor": {
+        "nombre": "Nikola Bartunkova",
+        "pais": "cze"
+       },
+       "marcador": "6-0 6-4"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Iga Swiatek",
+        "pais": "pol",
+        "seed": 2
+       },
+       "perdedor": {
+        "nombre": "Anna Kalinskaya",
+        "seed": 31
+       },
+       "marcador": "6-1 1-6 6-1"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Elena Rybakina",
+        "pais": "kaz",
+        "seed": 5
+       },
+       "perdedor": {
+        "nombre": "Tereza Valentova",
+        "pais": "cze"
+       },
+       "marcador": "6-2 6-3"
+      },
+      {
+       "ronda": "R32",
+       "ganador": {
+        "nombre": "Maddison Inglis",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Naomi Osaka",
+        "pais": "jpn",
+        "seed": 16
+       },
+       "marcador": ""
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Zeynep Sonmez",
+        "pais": "tur"
+       },
+       "perdedor": {
+        "nombre": "Anna Bondar",
+        "pais": "hun"
+       },
+       "marcador": "6-2 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Elina Svitolina",
+        "pais": "ukr",
+        "seed": 12
+       },
+       "perdedor": {
+        "nombre": "Linda Klimovicova",
+        "pais": "pol"
+       },
+       "marcador": "7-5 6-1"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Diana Shnaider",
+        "seed": 23
+       },
+       "perdedor": {
+        "nombre": "Talia Gibson",
+        "pais": "aus"
+       },
+       "marcador": "3-6 7-5 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Aryna Sabalenka",
+        "seed": 1
+       },
+       "perdedor": {
+        "nombre": "Zhuoxuan Bai",
+        "pais": "chn"
+       },
+       "marcador": "6-3 6-1"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Yulia Putintseva",
+        "pais": "kaz"
+       },
+       "perdedor": {
+        "nombre": "Elsa Jacquemot",
+        "pais": "fra"
+       },
+       "marcador": "6-1 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Hailey Baptiste",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Storm Hunter",
+        "pais": "aus"
+       },
+       "marcador": "6-2 6-1"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Victoria Mboko",
+        "pais": "can",
+        "seed": 17
+       },
+       "perdedor": {
+        "nombre": "Caty McNally",
+        "pais": "usa"
+       },
+       "marcador": "6-4 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Clara Tauson",
+        "pais": "dnk",
+        "seed": 14
+       },
+       "perdedor": {
+        "nombre": "Polina Kudermetova",
+        "pais": "uzb"
+       },
+       "marcador": "6-3 3-6 7-5"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Anastasia Potapova",
+        "pais": "aut"
+       },
+       "perdedor": {
+        "nombre": "Emma Raducanu",
+        "pais": "gbr",
+        "seed": 28
+       },
+       "marcador": "7-6(3) 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Coco Gauff",
+        "pais": "usa",
+        "seed": 3
+       },
+       "perdedor": {
+        "nombre": "Olga Danilovic",
+        "pais": "srb"
+       },
+       "marcador": "6-2 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Elena-Gabriela Ruse",
+        "pais": "rou"
+       },
+       "perdedor": {
+        "nombre": "Ajla Tomljanovic",
+        "pais": "aus"
+       },
+       "marcador": "6-4 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Magda Linette",
+        "pais": "pol"
+       },
+       "perdedor": {
+        "nombre": "Ann Li",
+        "pais": "usa"
+       },
+       "marcador": "6-3 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Karolina Muchova",
+        "pais": "cze",
+        "seed": 19
+       },
+       "perdedor": {
+        "nombre": "Alycia Parks",
+        "pais": "usa"
+       },
+       "marcador": "4-6 6-4 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Mirra Andreeva",
+        "seed": 8
+       },
+       "perdedor": {
+        "nombre": "Maria Sakkari",
+        "pais": "grc"
+       },
+       "marcador": "6-0 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Jasmine Paolini",
+        "pais": "ita",
+        "seed": 7
+       },
+       "perdedor": {
+        "nombre": "Magdalena Frech",
+        "pais": "pol"
+       },
+       "marcador": "6-2 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Iva Jovic",
+        "pais": "usa",
+        "seed": 29
+       },
+       "perdedor": {
+        "nombre": "Priscilla Hon",
+        "pais": "aus"
+       },
+       "marcador": "6-1 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Madison Keys",
+        "pais": "usa",
+        "seed": 9
+       },
+       "perdedor": {
+        "nombre": "Ashlyn Krueger",
+        "pais": "usa"
+       },
+       "marcador": "6-1 7-5"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Oksana Selekhmeteva"
+       },
+       "perdedor": {
+        "nombre": "Paula Badosa",
+        "pais": "esp",
+        "seed": 25
+       },
+       "marcador": "6-4 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Jessica Pegula",
+        "pais": "usa",
+        "seed": 6
+       },
+       "perdedor": {
+        "nombre": "McCartney Kessler",
+        "pais": "usa"
+       },
+       "marcador": "6-0 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Karolina Pliskova",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Janice Tjen",
+        "pais": "idn"
+       },
+       "marcador": "6-4 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Maddison Inglis",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Laura Siegemund",
+        "pais": "deu"
+       },
+       "marcador": "6-4 6-7(3) 7-6(7)"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Anna Kalinskaya",
+        "seed": 31
+       },
+       "perdedor": {
+        "nombre": "Julia Grabher",
+        "pais": "aut"
+       },
+       "marcador": "6-3 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Xinyu Wang",
+        "pais": "chn"
+       },
+       "perdedor": {
+        "nombre": "Jelena Ostapenko",
+        "pais": "lva",
+        "seed": 24
+       },
+       "marcador": "4-6 6-4 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Linda Noskova",
+        "pais": "cze",
+        "seed": 13
+       },
+       "perdedor": {
+        "nombre": "Taylah Preston",
+        "pais": "aus"
+       },
+       "marcador": "6-2 4-6 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Peyton Stearns",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Petra Marcinko",
+        "pais": "hrv"
+       },
+       "marcador": "6-2 7-5"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Amanda Anisimova",
+        "pais": "usa",
+        "seed": 4
+       },
+       "perdedor": {
+        "nombre": "Katerina Siniakova",
+        "pais": "cze"
+       },
+       "marcador": "6-1 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Elise Mertens",
+        "pais": "bel",
+        "seed": 21
+       },
+       "perdedor": {
+        "nombre": "Moyuka Uchijima",
+        "pais": "jpn"
+       },
+       "marcador": "6-3 6-1"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Iga Swiatek",
+        "pais": "pol",
+        "seed": 2
+       },
+       "perdedor": {
+        "nombre": "Marie Bouzkova",
+        "pais": "cze"
+       },
+       "marcador": "6-2 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Tereza Valentova",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Linda Fruhvirtova",
+        "pais": "cze"
+       },
+       "marcador": "7-5 2-6 6-3"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Naomi Osaka",
+        "pais": "jpn",
+        "seed": 16
+       },
+       "perdedor": {
+        "nombre": "Sorana Cirstea",
+        "pais": "rou"
+       },
+       "marcador": "6-3 4-6 6-2"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Nikola Bartunkova",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Belinda Bencic",
+        "pais": "che",
+        "seed": 10
+       },
+       "marcador": "6-3 0-6 6-4"
+      },
+      {
+       "ronda": "R64",
+       "ganador": {
+        "nombre": "Elena Rybakina",
+        "pais": "kaz",
+        "seed": 5
+       },
+       "perdedor": {
+        "nombre": "Varvara Gracheva",
+        "pais": "fra"
+       },
+       "marcador": "7-5 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Elena-Gabriela Ruse",
+        "pais": "rou"
+       },
+       "perdedor": {
+        "nombre": "Dayana Yastremska",
+        "pais": "ukr",
+        "seed": 26
+       },
+       "marcador": "6-4 7-5"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Talia Gibson",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Anna Blinkova"
+       },
+       "marcador": "6-1 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Yulia Putintseva",
+        "pais": "kaz"
+       },
+       "perdedor": {
+        "nombre": "Beatriz Haddad Maia",
+        "pais": "bra"
+       },
+       "marcador": "3-6 7-5 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Maria Sakkari",
+        "pais": "grc"
+       },
+       "perdedor": {
+        "nombre": "Leolia Jeanjean",
+        "pais": "fra"
+       },
+       "marcador": "6-4 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Jasmine Paolini",
+        "pais": "ita",
+        "seed": 7
+       },
+       "perdedor": {
+        "nombre": "Aliaksandra Sasnovich"
+       },
+       "marcador": "6-1 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Caty McNally",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Himeno Sakatsume",
+        "pais": "jpn"
+       },
+       "marcador": "6-3 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Elsa Jacquemot",
+        "pais": "fra"
+       },
+       "perdedor": {
+        "nombre": "Marta Kostyuk",
+        "pais": "ukr",
+        "seed": 20
+       },
+       "marcador": "6-7(4) 7-6(4) 7-6(7)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Elina Svitolina",
+        "pais": "ukr",
+        "seed": 12
+       },
+       "perdedor": {
+        "nombre": "Cristina Bucsa",
+        "pais": "esp"
+       },
+       "marcador": "6-4 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Hailey Baptiste",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Taylor Townsend",
+        "pais": "usa"
+       },
+       "marcador": "6-3 6-7(3) 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Zeynep Sonmez",
+        "pais": "tur"
+       },
+       "perdedor": {
+        "nombre": "Ekaterina Alexandrova",
+        "seed": 11
+       },
+       "marcador": "7-5 4-6 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Polina Kudermetova",
+        "pais": "uzb"
+       },
+       "perdedor": {
+        "nombre": "Guiomar Maristany Zuleta de Reales",
+        "pais": "esp"
+       },
+       "marcador": "6-2 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Aryna Sabalenka",
+        "seed": 1
+       },
+       "perdedor": {
+        "nombre": "Tiantsoa Sarah Rakotomanga Rajaonah",
+        "pais": "fra"
+       },
+       "marcador": "6-4 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Anastasia Potapova",
+        "pais": "aut"
+       },
+       "perdedor": {
+        "nombre": "Suzan Lamens",
+        "pais": "nld"
+       },
+       "marcador": "3-6 7-5 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Olga Danilovic",
+        "pais": "srb"
+       },
+       "perdedor": {
+        "nombre": "Venus Williams",
+        "pais": "usa"
+       },
+       "marcador": "6-7(5) 6-3 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Zhuoxuan Bai",
+        "pais": "chn"
+       },
+       "perdedor": {
+        "nombre": "Anastasia Pavlyuchenkova"
+       },
+       "marcador": "6-4 2-6 7-6(10)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Emma Raducanu",
+        "pais": "gbr",
+        "seed": 28
+       },
+       "perdedor": {
+        "nombre": "Mananchaya Sawangkaew",
+        "pais": "tha"
+       },
+       "marcador": "6-4 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Petra Marcinko",
+        "pais": "hrv"
+       },
+       "perdedor": {
+        "nombre": "Tatjana Maria",
+        "pais": "deu"
+       },
+       "marcador": "6-3 7-5"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "McCartney Kessler",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Emiliana Arango",
+        "pais": "col"
+       },
+       "marcador": "6-3 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Magda Linette",
+        "pais": "pol"
+       },
+       "perdedor": {
+        "nombre": "Emma Navarro",
+        "pais": "usa",
+        "seed": 15
+       },
+       "marcador": "3-6 6-3 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Magdalena Frech",
+        "pais": "pol"
+       },
+       "perdedor": {
+        "nombre": "Veronika Erjavec",
+        "pais": "svn"
+       },
+       "marcador": "6-1 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Anna Bondar",
+        "pais": "hun"
+       },
+       "perdedor": {
+        "nombre": "Elizabeth Mandlik",
+        "pais": "usa"
+       },
+       "marcador": "6-0 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Storm Hunter",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Jessica Bouzas Maneiro",
+        "pais": "esp"
+       },
+       "marcador": "6-4 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Peyton Stearns",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Sofia Kenin",
+        "pais": "usa",
+        "seed": 27
+       },
+       "marcador": "6-3 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Ann Li",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Camila Osorio",
+        "pais": "col"
+       },
+       "marcador": "6-4 6-7(5) 7-5"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Coco Gauff",
+        "pais": "usa",
+        "seed": 3
+       },
+       "perdedor": {
+        "nombre": "Kamilla Rakhimova",
+        "pais": "uzb"
+       },
+       "marcador": "6-2 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Priscilla Hon",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Marina Stakusic",
+        "pais": "can"
+       },
+       "marcador": "1-6 6-4 5-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Linda Klimovicova",
+        "pais": "pol"
+       },
+       "perdedor": {
+        "nombre": "Francesca Jones",
+        "pais": "gbr"
+       },
+       "marcador": "6-2 3-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Jessica Pegula",
+        "pais": "usa",
+        "seed": 6
+       },
+       "perdedor": {
+        "nombre": "Anastasia Zakharova"
+       },
+       "marcador": "6-2 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Clara Tauson",
+        "pais": "dnk",
+        "seed": 14
+       },
+       "perdedor": {
+        "nombre": "Dalma Galfi",
+        "pais": "hun"
+       },
+       "marcador": "6-3 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Karolina Muchova",
+        "pais": "cze",
+        "seed": 19
+       },
+       "perdedor": {
+        "nombre": "Jaqueline Cristian",
+        "pais": "rou"
+       },
+       "marcador": "6-3 7-6(6)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Alycia Parks",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Alexandra Eala",
+        "pais": "phl"
+       },
+       "marcador": "0-6 6-3 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Amanda Anisimova",
+        "pais": "usa",
+        "seed": 4
+       },
+       "perdedor": {
+        "nombre": "Simona Waltert",
+        "pais": "che"
+       },
+       "marcador": "6-3 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Oksana Selekhmeteva"
+       },
+       "perdedor": {
+        "nombre": "Ella Seidel",
+        "pais": "deu"
+       },
+       "marcador": "6-3 3-6 6-0"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Iva Jovic",
+        "pais": "usa",
+        "seed": 29
+       },
+       "perdedor": {
+        "nombre": "Katie Volynets",
+        "pais": "usa"
+       },
+       "marcador": "6-2 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Linda Noskova",
+        "pais": "cze",
+        "seed": 13
+       },
+       "perdedor": {
+        "nombre": "Darja Semenistaja",
+        "pais": "lva"
+       },
+       "marcador": "6-3 6-0"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Victoria Mboko",
+        "pais": "can",
+        "seed": 17
+       },
+       "perdedor": {
+        "nombre": "Emerson Jones",
+        "pais": "aus"
+       },
+       "marcador": "6-4 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Ajla Tomljanovic",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Yuliia Starodubtseva",
+        "pais": "ukr"
+       },
+       "marcador": "4-6 7-6(3) 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Paula Badosa",
+        "pais": "esp",
+        "seed": 25
+       },
+       "perdedor": {
+        "nombre": "Zarina Diyas",
+        "pais": "kaz"
+       },
+       "marcador": "6-2 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Marie Bouzkova",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Renata Zarazua",
+        "pais": "mex"
+       },
+       "marcador": "6-2 7-5"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Diana Shnaider",
+        "seed": 23
+       },
+       "perdedor": {
+        "nombre": "Barbora Krejcikova",
+        "pais": "cze"
+       },
+       "marcador": "2-6 6-3 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Mirra Andreeva",
+        "seed": 8
+       },
+       "perdedor": {
+        "nombre": "Donna Vekic",
+        "pais": "hrv"
+       },
+       "marcador": "4-6 6-3 6-0"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Iga Swiatek",
+        "pais": "pol",
+        "seed": 2
+       },
+       "perdedor": {
+        "nombre": "Yue Yuan",
+        "pais": "chn"
+       },
+       "marcador": "7-6(5) 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Moyuka Uchijima",
+        "pais": "jpn"
+       },
+       "perdedor": {
+        "nombre": "Solana Sierra",
+        "pais": "arg"
+       },
+       "marcador": "6-3 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Elise Mertens",
+        "pais": "bel",
+        "seed": 21
+       },
+       "perdedor": {
+        "nombre": "Lanlana Tararudee",
+        "pais": "tha"
+       },
+       "marcador": "7-5 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Tereza Valentova",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Maya Joint",
+        "pais": "aus",
+        "seed": 30
+       },
+       "marcador": "6-4 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Varvara Gracheva",
+        "pais": "fra"
+       },
+       "perdedor": {
+        "nombre": "Viktorija Golubic",
+        "pais": "che"
+       },
+       "marcador": "6-1 2-6 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Katerina Siniakova",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Panna Udvardy",
+        "pais": "hun"
+       },
+       "marcador": "6-1 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Taylah Preston",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Shuai Zhang",
+        "pais": "chn"
+       },
+       "marcador": "6-3 2-6 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Ashlyn Krueger",
+        "pais": "usa"
+       },
+       "perdedor": {
+        "nombre": "Sara Bejlek",
+        "pais": "cze"
+       },
+       "marcador": "6-3 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Janice Tjen",
+        "pais": "idn"
+       },
+       "perdedor": {
+        "nombre": "Leylah Fernandez",
+        "pais": "can",
+        "seed": 22
+       },
+       "marcador": "6-2 7-6(1)"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Madison Keys",
+        "pais": "usa",
+        "seed": 9
+       },
+       "perdedor": {
+        "nombre": "Oleksandra Oliynykova",
+        "pais": "ukr"
+       },
+       "marcador": "7-6(6) 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Julia Grabher",
+        "pais": "aut"
+       },
+       "perdedor": {
+        "nombre": "Elisabetta Cocciaretto",
+        "pais": "ita"
+       },
+       "marcador": "7-5 2-6 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Xinyu Wang",
+        "pais": "chn"
+       },
+       "perdedor": {
+        "nombre": "Anhelina Kalinina",
+        "pais": "ukr"
+       },
+       "marcador": "6-3 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Linda Fruhvirtova",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Lulu Sun",
+        "pais": "nzl"
+       },
+       "marcador": "6-3 7-5"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Karolina Pliskova",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Sloane Stephens",
+        "pais": "usa"
+       },
+       "marcador": "7-6(7) 6-2"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Anna Kalinskaya",
+        "seed": 31
+       },
+       "perdedor": {
+        "nombre": "Sonay Kartal",
+        "pais": "gbr"
+       },
+       "marcador": "7-6(3) 6-1"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Elena Rybakina",
+        "pais": "kaz",
+        "seed": 5
+       },
+       "perdedor": {
+        "nombre": "Kaja Juvan",
+        "pais": "svn"
+       },
+       "marcador": "6-4 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Sorana Cirstea",
+        "pais": "rou"
+       },
+       "perdedor": {
+        "nombre": "Eva Lys",
+        "pais": "deu"
+       },
+       "marcador": "3-6 6-4 6-3"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Jelena Ostapenko",
+        "pais": "lva",
+        "seed": 24
+       },
+       "perdedor": {
+        "nombre": "Rebecca Sramkova",
+        "pais": "svk"
+       },
+       "marcador": "6-4 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Laura Siegemund",
+        "pais": "deu"
+       },
+       "perdedor": {
+        "nombre": "Liudmila Samsonova",
+        "seed": 18
+       },
+       "marcador": "0-6 7-5 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Belinda Bencic",
+        "pais": "che",
+        "seed": 10
+       },
+       "perdedor": {
+        "nombre": "Katie Boulter",
+        "pais": "gbr"
+       },
+       "marcador": "6-0 7-5"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Naomi Osaka",
+        "pais": "jpn",
+        "seed": 16
+       },
+       "perdedor": {
+        "nombre": "Antonia Ruzic",
+        "pais": "hrv"
+       },
+       "marcador": "6-3 3-6 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Maddison Inglis",
+        "pais": "aus"
+       },
+       "perdedor": {
+        "nombre": "Kimberly Birrell",
+        "pais": "aus"
+       },
+       "marcador": "7-6(6) 6-7(9) 6-4"
+      },
+      {
+       "ronda": "R128",
+       "ganador": {
+        "nombre": "Nikola Bartunkova",
+        "pais": "cze"
+       },
+       "perdedor": {
+        "nombre": "Daria Kasatkina",
+        "pais": "aus"
+       },
+       "marcador": "7-6(7) 0-6 6-3"
       }
-    },
-    {
-      "slug": "wimbledon-2026", "nombre": "Wimbledon", "anio": 2026, "ciudad": "Londres", "pais": "GB",
-      "superficie": "grass", "fechas": "29 de junio al 12 de julio de 2026",
-      "cuadros": {
-        "masculino": { "partidos": [
-          { "ronda": "F", "ganador": { "nombre": "Jannik Sinner", "pais": "ita", "seed": 1 }, "perdedor": { "nombre": "Alexander Zverev", "pais": "ger", "seed": 2 }, "marcador": "6-7(7) 7-6(2) 6-3 6-4" }
-        ] },
-        "femenino": { "partidos": [
-          { "ronda": "F", "ganador": { "nombre": "Linda Noskova", "pais": "cze", "seed": 9 }, "perdedor": { "nombre": "Karolina Muchova", "pais": "cze", "seed": 10 }, "marcador": "6-2 5-7 6-3" }
-        ] }
-      }
-    },
-    {
-      "slug": "us-open-2026", "nombre": "US Open", "anio": 2026, "ciudad": "Nueva York", "pais": "US",
-      "superficie": "hard", "fechas": "30 de agosto al 13 de septiembre de 2026",
-      "cuadros": {
-        "masculino": { "partidos": [
-          { "ronda": "F", "ganador": { "nombre": "Alexander Zverev", "pais": "ger", "seed": 1 }, "perdedor": { "nombre": "Ben Shelton", "pais": "usa", "seed": 8 }, "marcador": "6-3 7-6(2) 5-7 6-2" }
-        ] },
-        "femenino": { "partidos": [
-          { "ronda": "F", "ganador": { "nombre": "Elena Rybakina", "pais": "kaz", "seed": 2 }, "perdedor": { "nombre": "Aryna Sabalenka", "pais": "blr", "seed": 1 }, "marcador": "6-4 5-7 6-2" }
-        ] }
-      }
+     ],
+     "fuente": "WTA"
     }
-  ]
+   }
+  },
+  {
+   "slug": "roland-garros-2026",
+   "nombre": "Roland Garros",
+   "anio": 2026,
+   "ciudad": "París",
+   "pais": "FR",
+   "superficie": "clay",
+   "fechas": "24 de mayo al 7 de junio de 2026",
+   "cuadros": {
+    "masculino": {
+     "partidos": [
+      {
+       "ronda": "F",
+       "ganador": {
+        "nombre": "Alexander Zverev",
+        "pais": "ger",
+        "seed": 2
+       },
+       "perdedor": {
+        "nombre": "Flavio Cobolli",
+        "pais": "ita",
+        "seed": 10
+       },
+       "marcador": "6-1 4-6 6-4 6-7(5) 6-1"
+      }
+     ]
+    },
+    "femenino": {
+     "partidos": [
+      {
+       "ronda": "F",
+       "ganador": {
+        "nombre": "Mirra Andreeva",
+        "pais": "rus",
+        "seed": 8
+       },
+       "perdedor": {
+        "nombre": "Maja Chwalinska",
+        "pais": "pol",
+        "seed": null
+       },
+       "marcador": "6-3 6-2"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slug": "wimbledon-2026",
+   "nombre": "Wimbledon",
+   "anio": 2026,
+   "ciudad": "Londres",
+   "pais": "GB",
+   "superficie": "grass",
+   "fechas": "29 de junio al 12 de julio de 2026",
+   "cuadros": {
+    "masculino": {
+     "partidos": [
+      {
+       "ronda": "F",
+       "ganador": {
+        "nombre": "Jannik Sinner",
+        "pais": "ita",
+        "seed": 1
+       },
+       "perdedor": {
+        "nombre": "Alexander Zverev",
+        "pais": "ger",
+        "seed": 2
+       },
+       "marcador": "6-7(7) 7-6(2) 6-3 6-4"
+      }
+     ]
+    },
+    "femenino": {
+     "partidos": [
+      {
+       "ronda": "F",
+       "ganador": {
+        "nombre": "Linda Noskova",
+        "pais": "cze",
+        "seed": 9
+       },
+       "perdedor": {
+        "nombre": "Karolina Muchova",
+        "pais": "cze",
+        "seed": 10
+       },
+       "marcador": "6-2 5-7 6-3"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slug": "us-open-2026",
+   "nombre": "US Open",
+   "anio": 2026,
+   "ciudad": "Nueva York",
+   "pais": "US",
+   "superficie": "hard",
+   "fechas": "30 de agosto al 13 de septiembre de 2026",
+   "cuadros": {
+    "masculino": {
+     "partidos": [
+      {
+       "ronda": "F",
+       "ganador": {
+        "nombre": "Alexander Zverev",
+        "pais": "ger",
+        "seed": 1
+       },
+       "perdedor": {
+        "nombre": "Ben Shelton",
+        "pais": "usa",
+        "seed": 8
+       },
+       "marcador": "6-3 7-6(2) 5-7 6-2"
+      }
+     ]
+    },
+    "femenino": {
+     "partidos": [
+      {
+       "ronda": "F",
+       "ganador": {
+        "nombre": "Elena Rybakina",
+        "pais": "kaz",
+        "seed": 2
+       },
+       "perdedor": {
+        "nombre": "Aryna Sabalenka",
+        "pais": "blr",
+        "seed": 1
+       },
+       "marcador": "6-4 5-7 6-2"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
