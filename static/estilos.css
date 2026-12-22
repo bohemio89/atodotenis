@@ -749,3 +749,28 @@ body{background:#0F1317}
 .t-sigue-links{display:flex;flex-wrap:wrap;gap:10px}.t-sigue-links a{padding:10px 14px;border-radius:8px;background:var(--lima,#C6F432);color:#0B0E12;font-weight:800;text-decoration:none}
 .nota-sigue{margin:28px 0 8px;padding:16px 18px;border-radius:10px;background:var(--panel);border-left:4px solid var(--lima,#C6F432)}
 .nota-sigue div{display:flex;flex-direction:column;gap:8px;margin-top:10px}.nota-sigue a{color:var(--lima,#C6F432);font-weight:700;text-decoration:none}
+
+/* Matriz de puntos por instancia (Grand Slam) */
+.mx-bloque{margin:0 0 22px}
+.mx-bloque h3{margin:0 0 8px;font:700 18px var(--cond);text-transform:uppercase;letter-spacing:.04em;color:var(--lima)}
+.mx-scroll{overflow-x:auto;border:1px solid var(--linea);border-radius:12px;background:var(--panel)}
+.mx{border-collapse:separate;border-spacing:0;width:100%;min-width:980px;font-variant-numeric:tabular-nums}
+.mx th,.mx td{padding:8px 6px;text-align:center;border-bottom:1px solid rgba(255,255,255,.05)}
+.mx thead th{background:#161D24;vertical-align:bottom;padding:12px 6px 10px;border-bottom:2px solid var(--linea)}
+.mx thead th .bandera{display:block;margin:4px auto 5px}
+.mx-pos{display:block;font:700 11px Montserrat,sans-serif;color:var(--tenue)}
+.mx-ape{display:block;font:800 italic 17px var(--cond);text-transform:uppercase;letter-spacing:.01em;white-space:nowrap}
+.mx tbody th{position:sticky;left:0;z-index:1;background:#161D24;text-align:left;font:700 14px var(--cond);text-transform:uppercase;letter-spacing:.03em;color:var(--suave);white-space:nowrap;padding-left:14px;border-right:1px solid var(--linea)}
+.mx-esq{position:sticky;left:0;z-index:2;text-align:left!important;font:600 12px Inter,sans-serif;color:var(--tenue);padding-left:14px!important;border-right:1px solid var(--linea)}
+.mx td b{display:block;font:700 17px var(--cond)}
+.mx td small{display:block;font-size:11px;color:var(--tenue)}
+.mx-mas{background:rgba(198,244,50,calc(.05 + var(--a)*.22))}
+.mx-mas small{color:#C6F432}
+.mx-menos{background:rgba(248,113,113,calc(.04 + var(--a)*.2))}
+.mx-menos small{color:#f9a3a3}
+.mx-def{box-shadow:inset 0 0 0 2px var(--lima);background:#1F2A1A}
+.mx-def b{color:var(--lima)}
+.mx-base td{font:700 15px var(--cond);color:var(--suave);background:#141A20}
+.mx-base th{color:var(--tenue)!important;font-size:12px!important}
+.mx-pie td{font:700 13px var(--cond);text-transform:uppercase;color:var(--lima);background:#141A20}
+@media (max-width:600px){.mx{min-width:720px}.mx tbody th,.mx-esq{padding-left:8px!important;font-size:11px!important;max-width:78px;white-space:normal}.mx td b{font-size:15px}.mx th,.mx td{padding:7px 4px}.mx-ape{font-size:14px}}

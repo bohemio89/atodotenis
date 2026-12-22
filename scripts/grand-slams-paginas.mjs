@@ -50,10 +50,35 @@ ${T.enJuego ? `<td>${f.enVivo ? esc(RONDA_TXT[f.enVivo.ronda]) + (f.enVivo.vivo 
 <tbody>${T.filas.map(fila).join('')}</tbody></table></div>
 ${T.completo ? '' : `<p class="cuadro-ayuda">Por ahora solo está cargada la final de la edición ${T.anterior?.anio ?? 'anterior'}: los puntos de los demás jugadores se completan al cargar el cuadro entero.</p>`}</div>`;
   };
+  // Matriz "cuántos puntos tendría según hasta dónde llegue" (formato clásico de A Todo Tenis, versión visual)
+  const FILAS_M = ['W', 'F', 'SF', 'QF', 'R16', 'R32', 'R64', 'R128'];
+  const ETQ_M = { W: 'Título', F: 'Final', SF: 'Semifinal', QF: 'Cuartos', R16: 'Octavos', R32: '3° ronda', R64: '2° ronda', R128: '1° ronda' };
+  const matriz = (tour, titulo) => {
+    const T = tablaTopTen({ ranking: rankingDe ? rankingDe(tour) : [], partidos: partidos || [], grandSlams: datos, tour });
+    const F = T.filas.filter((f) => f.defiende != null);
+    if (F.length < T.filas.length || !F.length) return '';
+    const P = T.puntosRonda;
+    const ape = (n) => { const w = String(n).trim().split(/\s+/); return w.length > 2 && /^(de|del|van|da)$/i.test(w[w.length - 2]) ? w.slice(-2).join(' ') : w[w.length - 1]; };
+    const cab = F.map((f) => `<th><span class="mx-pos">${f.ranking}</span>${f.pais === 'blr' ? '<span style="display:block;height:15px;margin:4px auto 5px"></span>' : paisTag(f)}<span class="mx-ape">${esc(ape(f.nombre))}</span></th>`).join('');
+    const base = F.map((f) => `<td>${num(f.puntos - f.defiende)}</td>`).join('');
+    const filas = FILAS_M.map((r) => `<tr><th scope="row">${esc(ETQ_M[r])}</th>${F.map((f) => {
+      const tot = f.puntos - f.defiende + P[r], dif = tot - f.puntos;
+      const cls = f.rondaDefendida === r ? 'mx-def' : dif > 0 ? 'mx-mas' : 'mx-menos';
+      const a = Math.min(1, Math.abs(dif) / 1600);
+      return `<td class="${cls}" style="--a:${a.toFixed(2)}"><b>${num(tot)}</b><small>${dif === 0 ? '=' : (dif > 0 ? '+' : '−') + num(Math.abs(dif))}</small></td>`;
+    }).join('')}</tr>`).join('');
+    const defi = F.map((f) => `<td class="mx-qd">${esc(f.rondaDefendida && ETQ_M[f.rondaDefendida] ? ETQ_M[f.rondaDefendida] : (f.rondaDefendida === 'no jugó' ? 'No jugó' : '—'))}</td>`).join('');
+    return `<div class="mx-bloque"><h3>${titulo}</h3><div class="mx-scroll"><table class="mx">
+<thead><tr><th class="mx-esq">Si llega a…</th>${cab}</tr></thead>
+<tbody><tr class="mx-base"><th scope="row">Sin los puntos de ${T.anterior?.anio ?? ''}</th>${base}</tr>${filas}<tr class="mx-pie"><th scope="row">¿Qué defiende?</th>${defi}</tr></tbody></table></div></div>`;
+  };
   const T0 = tablaTopTen({ ranking: [], partidos: [], grandSlams: datos, tour: 'atp' });
   const seccionPuntos = rankingDe ? `<section class="sec pts"><div class="sec-tit"><h2>Puntos que defiende el Top Ten en el ${esc(T0.slam.nombre)} ${T0.slam.anio}</h2></div>
 <p class="meta" style="margin:-6px 0 12px">Lo que cada uno sumó en la edición anterior y que pierde del ranking al terminar el torneo.</p>
 <div class="pts-grid">${tablaPuntos('atp', 'ATP')}${tablaPuntos('wta', 'WTA')}</div>
+${datos.matrizPuntos ? `<div class="sec-tit" style="margin-top:28px"><h2>Cuántos puntos tendría cada uno según hasta dónde llegue</h2></div>
+<p class="meta" style="margin:-6px 0 12px">Puntos de ranking al terminar el torneo: lo que tiene hoy, menos lo que defiende de la edición anterior, más lo que sume en esta. El recuadro marca la instancia que defiende: si llega más lejos suma (verde), si se queda antes resta (rojo).</p>
+${matriz('atp', 'ATP')}${matriz('wta', 'WTA')}` : ''}
 <p class="meta">Puntos por ronda: ATP (Media Guide 2025) y WTA (tabla de puntos 2026). Ranking y puntos actuales: Live Tennis API.</p></section>` : '';
   escribir('grand-slams.html', pagina({
     titulo: 'Grand Slam', descripcion: 'Los cuatro Grand Slam de la temporada: campeones, finales y cuadros completos.', ruta: '/grand-slams', activo: 'grand-slam',
