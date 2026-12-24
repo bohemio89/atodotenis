@@ -308,7 +308,7 @@ function imagenNota(n, dentro = false) {
   // Si falla el thumbnail de Wikimedia, probar el archivo original en upload.wikimedia.org.
   const alternativa = url.replace(/^https:\/\/thumb\.wikimedia\.org\/wikipedia\/commons\/thumb\/(.+)\/[^/]+(?:\?.*)?$/, 'https://upload.wikimedia.org/wikipedia/commons/$1');
   const fallback = n.imagen.urlFallback || (alternativa !== url ? alternativa : '');
-  return `<div class="foto${fotoLlena(n) ? '' : ' marco'}"><img src="${esc(url)}"${srcsetCommons(url)}${fallback ? ` data-fallback="${esc(fallback)}" onerror="var f=this.dataset.fallback;if(f){this.dataset.fallback='';this.removeAttribute('srcset');this.src=f}"` : ''} alt="${esc(EN ? n.titulo : n.imagen.alt || '')}" loading="${dentro ? 'eager' : 'lazy'}"></div>`;
+  return `<div class="foto${fotoLlena(n) ? '' : ' marco'}"><img src="${esc(url)}"${srcsetCommons(url)}${fallback ? ` data-fallback="${esc(fallback)}" onerror="var f=this.dataset.fallback;if(f){this.dataset.fallback='';this.removeAttribute('srcset');this.src=f}"` : ''} alt="${esc(EN ? n.titulo : n.imagen.alt || '')}" loading="${dentro ? 'eager' : 'lazy'}"${n.imagen.foco || n.imagen.alto > n.imagen.ancho ? ` style="object-position:${esc(n.imagen.foco || '50% 12%')}"` : ''}></div>`;
 }
 
 function pagina({ titulo, descripcion, ruta, activo, cuerpo, extraHead = '', imagen = '' }) {
