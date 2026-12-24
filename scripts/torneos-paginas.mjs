@@ -282,8 +282,8 @@ ${!lista.length ? '<p class="vacio">No hay torneos en juego en este momento.</p>
       titulo: `${nombre} ${t.anio}: ${LANG === 'en' ? 'draw and results' : 'cuadro y resultados'}`, descripcion: desc, ruta: `/torneo/${t.slug}`, activo: 'torneos', extraHead: t.vacia ? '<meta name="robots" content="noindex,follow">' : '',
       cuerpo: `<section class="t-hero">${cancha(sup(t))}<div class="t-hero-in">
 <span class="etiqueta">${esc(t.cat)}</span><h1>${esc(nombre)}</h1>
-${t.meta ? `<div class="t-lugar">${cp.html}</div>` : ''}<div class="tc-chips">${chipSup(t)}<span class="chip">${esc(circuito(t))}</span>${t.enJuego ? '<span class="chip vivo"><span class="vivo-dot"></span>En juego</span>' : ''}</div></div>${campeonHTML}</section>
-<p class="t-desc">${esc(desc)}</p>
+${t.meta && cp.html.replace(/<[^>]+>/g, '').trim() !== esc(nombre) ? `<div class="t-lugar">${cp.html}</div>` : ''}<div class="tc-chips">${chipSup(t)}<span class="chip">${esc(circuito(t))}</span>${t.enJuego ? '<span class="chip vivo"><span class="vivo-dot"></span>En juego</span>' : ''}</div></div>${campeonHTML}</section>
+<p class="t-desc">${esc(desc).replace(/\b\d{1,2}-\d{1,2}(?: ?\(\d+\))?(?![\d-])/g, '<span class="marc">$&</span>')}</p>
 ${t.singles.some((p) => p.rondaCod === 'RR') ? `<section class="sec"><div class="sec-tit"><h2>Fase de grupos</h2></div><div class="panel"><div class="grupo">${t.singles.filter((p) => p.rondaCod === 'RR').sort((a, b) => String(b.horario).localeCompare(String(a.horario))).map(filaPartido).join('')}</div></div></section>` : ''}
 ${!t.singles.length && !t.enJuego ? `<section class="sec"><div class="sec-tit"><h2>${EN ? 'Draw' : 'Cuadro'}</h2></div><div class="panel"><div class="vacio" style="border:0">${EN ? 'The draw for this edition is not available.' : 'El cuadro de esta edición no está disponible.'}</div></div></section>` : `<section class="sec"><div class="sec-tit"><h2>${t.singles.some((p) => p.rondaCod === 'RR') ? 'Etapa final' : 'Cuadro'}</h2></div>
 <div data-tabs>${tabs}<div id="cs" role="tabpanel"${t.dobles.length ? ' aria-labelledby="t-s"' : ''}>${htmlCuadro(t.singles, 'cs', t.deMujeres ? 'Campeona' : 'Campeón')}</div>
