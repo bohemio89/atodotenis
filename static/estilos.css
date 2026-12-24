@@ -503,6 +503,7 @@ body{background:#0F1317}
 .bq-cita{margin:28px 0;padding:22px 24px;border-left:4px solid var(--lima);background:rgba(255,255,255,.04);border-radius:0 12px 12px 0}
 .bq-cita blockquote{margin:0;font:700 20px/1.45 Montserrat,sans-serif;color:var(--texto)}
 .bq-cita blockquote::before{content:'\201C';color:var(--lima);font-size:40px;line-height:0;vertical-align:-14px;margin-right:4px}
+.bq-cita blockquote::after{content:'\201D';color:var(--lima);font-size:40px;line-height:0;vertical-align:-14px;margin-left:4px}
 .bq-cita figcaption{margin-top:12px;font-size:13px;color:var(--tenue)}
 .bq-cita figcaption strong{color:var(--lima)}
 .cm-lista{list-style:none;margin:0;padding:6px 0 2px;display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:12px}
