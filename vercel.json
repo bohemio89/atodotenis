@@ -67,5 +67,5 @@
       "permanent": true
     }
   ],
-  "ignoreCommand": "git diff --quiet \"$VERCEL_GIT_PREVIOUS_SHA\" HEAD -- . ':(exclude)data/instagram.json' ':(exclude)data/tiktok.json' ':(exclude)data/ig-series-estado.json'"
+  "ignoreCommand": "sh scripts/vercel-ignorar.sh"
 }
