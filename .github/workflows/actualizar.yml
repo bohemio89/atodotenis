@@ -80,12 +80,6 @@ jobs:
         run: node scripts/videos.mjs
       - name: Fotos para el ranking
         run: node scripts/avatares.mjs
-      - name: TikTok (generar videos para descarga)
-        continue-on-error: true
-        timeout-minutes: 4
-        run: |
-          npm i --no-save --no-audit --no-fund --silent playwright-core @fontsource/inter @fontsource/montserrat @fontsource/roboto-condensed @fontsource/barlow-condensed @fontsource/anton @fontsource/dm-serif-display
-          node scripts/tiktok.mjs || echo "TikTok: se reintentará en la próxima corrida"
       - name: Instagram (publicar y preparar la siguiente)
         timeout-minutes: 3
         env:
@@ -111,11 +105,11 @@ jobs:
         run: |
           git config user.name "A Todo Tenis bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data content static/ig static/tiktok
+          git add data content static/ig
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           # Vercel (plan gratis) admite 100 publicaciones por día. Si solo cambiaron datos de resultados,
           # se publica como mucho cada 30 minutos; notas, imágenes y estado de Instagram se guardan siempre.
-          IMPORTANTE=$(git diff --cached --name-only | grep -E '^(content/|static/|data/instagram.json|data/ig-carruseles.json|data/tiktok.json)' || true)
+          IMPORTANTE=$(git diff --cached --name-only | grep -E '^(content/|static/|data/instagram.json|data/ig-carruseles.json)' || true)
           ULTIMA=$(git log -1 --format=%ct --author="A Todo Tenis bot" 2>/dev/null || echo 0)
           ULTIMA=${ULTIMA:-0}
           # Con partidos importantes en vivo, el marcador se publica en cada corrida

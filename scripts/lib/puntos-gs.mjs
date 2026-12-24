@@ -85,3 +85,15 @@ export function tablaTopTen({ ranking, partidos, grandSlams, tour, hoy = new Dat
   }
   return { slam, anterior, completo, enJuego, filas: filas.slice(0, 10), puntosRonda: P };
 }
+
+// Quienes más puntos defienden: de cuartos en adelante en la edición anterior.
+// No usa el ranking actual a propósito: antes de cada Grand Slam hay torneos que lo cambian.
+export function puntosQueDefienden({ partidos, grandSlams, tour, hoy = new Date() }) {
+  const { slam, anterior } = tablaTopTen({ ranking: [], partidos, grandSlams, tour, hoy });
+  const cuadro = anterior?.cuadros?.[tour === 'atp' ? 'masculino' : 'femenino'];
+  const { mapa, completo } = rondasDeEdicion(cuadro), vivo = rondasEnVivo(partidos, slam.re, tour), P = PUNTOS[tour];
+  const jug = new Map(); for (const m of cuadro?.partidos || []) for (const j of [m.ganador, m.perdedor]) jug.set(clave(j.nombre), j);
+  const filas = [...mapa].filter(([, r]) => ORDEN.indexOf(r) >= ORDEN.indexOf('QF')).map(([k, r]) => ({ ...jug.get(k), ronda: r, defiende: P[r], enVivo: vivo.get(k) }))
+    .sort((a, b) => b.defiende - a.defiende || a.nombre.localeCompare(b.nombre));
+  return { slam, anterior, completo, filas, puntosRonda: P };
+}

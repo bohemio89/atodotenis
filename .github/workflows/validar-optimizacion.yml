@@ -21,7 +21,6 @@ jobs:
         run: |
           node --check scripts/update.mjs
           node --check scripts/instagram.mjs
-          node --check scripts/tiktok.mjs
           node --check scripts/ig-reel.mjs
           node --check scripts/lib/ig-render.mjs
       - name: Ejecutar pruebas de planificación
