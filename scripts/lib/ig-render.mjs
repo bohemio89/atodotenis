@@ -126,6 +126,10 @@ export const CSS_V2 = `
 export const marco = (n, total, cred = '', aviso = '') => `<div class="nlogo"><b>A TODO<br>TENIS</b><i></i></div><div class="ncont">${n}/${total}</div>${cred ? `<div class="ncred">${cred}</div>` : ''}<div class="nbarra">${aviso ? `<em>${esc(aviso)}</em>` : ''}<span>@ATODOTENIS_WEB</span></div>`;
 // Caja de título inclinada; el tamaño baja solo con textos largos
 export const caja = (txt, { size, oro = false } = {}) => { const t = String(txt); const z = size || (t.length <= 22 ? 112 : t.length <= 40 ? 96 : t.length <= 60 ? 82 : 70); return `<div class="ncaja${oro ? ' oro' : ''}"><h1 style="font-size:${z}px">${esc(t)}</h1></div>`; };
+// Frases textuales: SIEMPRE entre comillas de apertura y de cierre (regla de Joni). Usar esto para cualquier cita.
+export const entreComillas = (txt) => `<span class="ndor">“</span>${esc(String(txt).replace(/^[\s"“”«»]+|[\s"“”«»]+$/g, ''))}<span class="ndor">”</span>`;
+// Control: ninguna placa puede tener una comilla que abre sin la que cierra (o al revés).
+export const comillasParejas = (html) => { const t = String(html).replace(/<[^>]+>/g, ''); return (t.match(/“/g) || []).length === (t.match(/”/g) || []).length && (t.match(/«/g) || []).length === (t.match(/»/g) || []).length; };
 export const etiqueta = (txt) => `<div class="netq"><span>${esc(txt)}</span></div>`;
 export const fondoFoto = (url, foco = 'center 30%', alto = 1000) => `<div class="nfoto" style="height:${alto}px;background-image:url('${url}');background-position:${foco}"></div><div class="nsombra" style="height:${alto}px"></div>`;
 
@@ -134,6 +138,8 @@ export const pie = (izq, der) => `<div class="pie"><span>${izq}</span><b>${esc(d
 
 // Recibe el HTML de cada placa (<div class="s">…</div>) y devuelve los JPEG escritos, o null si algo falló.
 export async function dibujar(placas, salidas) {
+  const malas = placas.map((h, i) => (comillasParejas(h) ? 0 : i + 1)).filter(Boolean);
+  if (malas.length) { log('Placa descartada: comillas sin cerrar en la placa', malas.join(', ')); return null; }
   const { chromium } = await import('playwright-core');
   const nav = await chromium.launch({ executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome' });
   try {
