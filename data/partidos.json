@@ -247,7 +247,7 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2027-01-01T10:30:00Z",
+  "horario": "2027-01-01T12:00:00Z",
   "j1": {
    "id": 532,
    "nombre": "Hubert Hurkacz",
@@ -261,12 +261,59 @@
    "ranking": 147
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.571Z",
+  "visto": "2027-01-01T12:15:35.832Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
-  "importante": false
+  "importante": false,
+  "torneoId": "8455",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-01T12:14:40.445213Z",
+   "age_seconds": 55,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 3,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2027-01-01T12:14:40.346828Z",
+   "sequence": 26,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2027-01-01T12:14:40.445207Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235016": {
   "id": 235016,
