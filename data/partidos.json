@@ -24,7 +24,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false,
@@ -103,7 +103,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T11:45:34.302Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false,
@@ -182,7 +182,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.571Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false,
@@ -261,9 +261,9 @@
    "ranking": 147
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T13:45:31.885Z",
+  "visto": "2027-01-01T14:30:56.422Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false,
@@ -271,11 +271,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-01T13:44:45.839308Z",
-   "age_seconds": 46,
+   "accepted_at": "2027-01-01T14:26:29.833796Z",
+   "age_seconds": 265,
    "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 4,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -285,39 +285,52 @@
     [
      6,
      6,
-     1
+     4
     ],
     [
      7,
      1,
-     0
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 4,
+   "observed_age_seconds": 214,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2027-01-01T13:44:45.615874Z",
-   "sequence": 142,
-   "server": 1,
+   "received_at": "2027-01-01T14:26:29.699478Z",
+   "sequence": 197,
+   "server": 2,
    "sets": [
     1,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2027-01-01T13:44:45.839300Z",
+   "tiebreaks": [
+    {
+     "p1": 5,
+     "p2": 7
+    },
+    null,
+    null
+   ],
+   "tiebreaks_source": [
+    "summary",
+    null,
+    null
+   ],
+   "timestamp": "2027-01-01T14:27:20.352789Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "235016": {
   "id": 235016,
@@ -344,7 +357,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -374,7 +387,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -402,9 +415,9 @@
    "ranking": 29
   },
   "dobles": false,
-  "estado": "programado",
-  "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "estado": "cancelado",
+  "motivo": "cancelled",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -434,7 +447,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -464,7 +477,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.571Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -494,7 +507,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.571Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -524,7 +537,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.571Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -554,7 +567,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.571Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -584,7 +597,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -614,7 +627,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -644,7 +657,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -674,7 +687,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -704,7 +717,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -734,7 +747,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -764,7 +777,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -794,7 +807,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -824,7 +837,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -854,7 +867,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -884,7 +897,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -914,7 +927,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -944,7 +957,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -974,7 +987,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -1004,7 +1017,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -1034,7 +1047,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -1064,7 +1077,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -1094,7 +1107,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -1124,7 +1137,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -1154,7 +1167,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -1184,7 +1197,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -1214,7 +1227,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -1244,7 +1257,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false
@@ -1274,7 +1287,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false
@@ -1304,7 +1317,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -1397,7 +1410,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -1475,7 +1488,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -1553,7 +1566,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -1642,7 +1655,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -1720,7 +1733,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -1798,7 +1811,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -1887,7 +1900,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -1965,7 +1978,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -2057,7 +2070,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -2146,7 +2159,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -2224,7 +2237,7 @@
   "dobles": false,
   "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
@@ -2302,7 +2315,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "tier": "wta_500",
   "importante": false
  },
@@ -2331,7 +2344,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2361,7 +2374,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2391,7 +2404,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2421,7 +2434,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2451,7 +2464,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2481,7 +2494,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2511,7 +2524,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2541,7 +2554,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2571,7 +2584,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2601,7 +2614,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2610,10 +2623,10 @@
   "id": 235868,
   "tour": "wta",
   "torneo": "WTA Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Brisbane - Final",
+  "rondaCod": "F",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-02T01:30:00Z",
   "j1": {
@@ -2631,7 +2644,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2640,10 +2653,10 @@
   "id": 235870,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-01T22:00:00Z",
   "j1": {
@@ -2661,7 +2674,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -2670,10 +2683,10 @@
   "id": 235871,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-01T22:00:00Z",
   "j1": {
@@ -2690,7 +2703,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -2699,10 +2712,10 @@
   "id": 235872,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-01T22:00:00Z",
   "j1": {
@@ -2720,7 +2733,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -2729,10 +2742,10 @@
   "id": 235873,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-01T23:30:00Z",
   "j1": {
@@ -2749,7 +2762,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -2758,10 +2771,10 @@
   "id": 235874,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-01T23:30:00Z",
   "j1": {
@@ -2779,7 +2792,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -2788,10 +2801,10 @@
   "id": 235875,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-01T23:30:00Z",
   "j1": {
@@ -2809,7 +2822,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -2818,10 +2831,10 @@
   "id": 235878,
   "tour": "wta",
   "torneo": "WTA Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Brisbane - Final",
+  "rondaCod": "F",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-02T00:00:00Z",
   "j1": {
@@ -2839,7 +2852,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2848,10 +2861,10 @@
   "id": 235879,
   "tour": "wta",
   "torneo": "WTA Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Brisbane - Final",
+  "rondaCod": "F",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-02T01:30:00Z",
   "j1": {
@@ -2869,7 +2882,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -2878,10 +2891,10 @@
   "id": 235881,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-02T01:00:00Z",
   "j1": {
@@ -2898,7 +2911,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -2907,10 +2920,10 @@
   "id": 235882,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-02T01:00:00Z",
   "j1": {
@@ -2928,7 +2941,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -2937,10 +2950,10 @@
   "id": 235883,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-02T01:00:00Z",
   "j1": {
@@ -2958,7 +2971,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -2967,10 +2980,10 @@
   "id": 235884,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-02T02:30:00Z",
   "j1": {
@@ -2988,7 +3001,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -2997,10 +3010,10 @@
   "id": 235885,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-02T02:30:00Z",
   "j1": {
@@ -3018,7 +3031,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -3027,10 +3040,10 @@
   "id": 235886,
   "tour": "wta",
   "torneo": "WTA Auckland",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Auckland - Semi-finals",
+  "rondaCod": "SF",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-02T02:30:00Z",
   "j1": {
@@ -3048,7 +3061,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": null,
   "importante": false
@@ -3057,10 +3070,10 @@
   "id": 235887,
   "tour": "wta",
   "torneo": "WTA Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "WTA Brisbane - Final",
+  "rondaCod": "F",
   "superficie": "hard",
-  "clasificacion": false,
+  "clasificacion": true,
   "genero": "women",
   "horario": "2027-01-02T03:00:00Z",
   "j1": {
@@ -3078,7 +3091,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.654Z",
+  "visto": "2027-01-01T14:30:56.185Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false
@@ -3087,8 +3100,8 @@
   "id": 235888,
   "tour": "atp",
   "torneo": "Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "ATP Brisbane - 1/16-finals",
+  "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -3108,7 +3121,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.571Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|Brisbane",
   "tier": null,
   "importante": false
@@ -3117,8 +3130,8 @@
   "id": 235889,
   "tour": "atp",
   "torneo": "Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "ATP Brisbane - 1/16-finals",
+  "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -3138,7 +3151,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.571Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|Brisbane",
   "tier": null,
   "importante": false
@@ -3147,8 +3160,8 @@
   "id": 235890,
   "tour": "atp",
   "torneo": "Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "ATP Brisbane - 1/16-finals",
+  "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -3168,7 +3181,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.571Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|Brisbane",
   "tier": null,
   "importante": false
@@ -3177,8 +3190,8 @@
   "id": 235891,
   "tour": "atp",
   "torneo": "Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "ATP Brisbane - 1/16-finals",
+  "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -3198,7 +3211,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|Brisbane",
   "tier": null,
   "importante": false
@@ -3207,8 +3220,8 @@
   "id": 235892,
   "tour": "atp",
   "torneo": "Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "ATP Brisbane - 1/16-finals",
+  "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -3228,7 +3241,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|Brisbane",
   "tier": null,
   "importante": false
@@ -3237,8 +3250,8 @@
   "id": 235893,
   "tour": "atp",
   "torneo": "Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "ATP Brisbane - 1/16-finals",
+  "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -3258,7 +3271,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|Brisbane",
   "tier": null,
   "importante": false
@@ -3267,8 +3280,8 @@
   "id": 235894,
   "tour": "atp",
   "torneo": "Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "ATP Brisbane - 1/16-finals",
+  "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -3288,7 +3301,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|Brisbane",
   "tier": null,
   "importante": false
@@ -3297,8 +3310,8 @@
   "id": 235895,
   "tour": "atp",
   "torneo": "Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "ATP Brisbane - 1/16-finals",
+  "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -3318,7 +3331,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|Brisbane",
   "tier": null,
   "importante": false
@@ -3327,8 +3340,8 @@
   "id": 235896,
   "tour": "atp",
   "torneo": "Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "ATP Brisbane - 1/16-finals",
+  "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -3348,7 +3361,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|Brisbane",
   "tier": null,
   "importante": false
@@ -3357,8 +3370,8 @@
   "id": 235897,
   "tour": "atp",
   "torneo": "Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "ATP Brisbane - 1/16-finals",
+  "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -3378,7 +3391,7 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|Brisbane",
   "tier": null,
   "importante": false
@@ -3387,8 +3400,8 @@
   "id": 235898,
   "tour": "atp",
   "torneo": "Brisbane",
-  "ronda": null,
-  "rondaCod": null,
+  "ronda": "ATP Brisbane - 1/16-finals",
+  "rondaCod": "R32",
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
@@ -3408,9 +3421,720 @@
   "dobles": false,
   "estado": "programado",
   "motivo": null,
-  "visto": "2027-01-01T08:30:49.572Z",
+  "visto": "2027-01-01T14:30:56.047Z",
   "torneoClave": "atp|Brisbane",
   "tier": null,
+  "importante": false
+ },
+ "235906": {
+  "id": 235906,
+  "tour": "wta",
+  "torneo": "WTA Brisbane",
+  "ronda": "WTA Brisbane - Final",
+  "rondaCod": "F",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "women",
+  "horario": "2027-01-02T03:00:00Z",
+  "j1": {
+   "id": 540,
+   "nombre": "Maria Timofeeva",
+   "pais": "uzb",
+   "ranking": 69
+  },
+  "j2": {
+   "id": 880,
+   "nombre": "Jil Teichmann",
+   "pais": "sui",
+   "ranking": 153
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.185Z",
+  "tier": "wta_500",
+  "importante": false
+ },
+ "235913": {
+  "id": 235913,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T04:30:00Z",
+  "j1": {
+   "id": 201,
+   "nombre": "Titouan Droguet",
+   "pais": "fra",
+   "ranking": 80
+  },
+  "j2": {
+   "id": 655,
+   "nombre": "Philip Sekulic",
+   "pais": "aus",
+   "ranking": 332
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235914": {
+  "id": 235914,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T01:30:00Z",
+  "j1": {
+   "id": 1179,
+   "nombre": "Jacob Fearnley",
+   "pais": "gbr",
+   "ranking": 90
+  },
+  "j2": {
+   "id": 91,
+   "nombre": "Alexandre Muller",
+   "pais": "fra",
+   "ranking": 158
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235915": {
+  "id": 235915,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T04:30:00Z",
+  "j1": {
+   "id": 140,
+   "nombre": "Borna Gojo",
+   "pais": "cro",
+   "ranking": 124
+  },
+  "j2": {
+   "id": 501,
+   "nombre": "Otto Virtanen",
+   "pais": "fin",
+   "ranking": 97
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235916": {
+  "id": 235916,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T01:30:00Z",
+  "j1": {
+   "id": 4872,
+   "nombre": "Cruz Hewitt",
+   "pais": "aus",
+   "ranking": 339
+  },
+  "j2": {
+   "id": 840,
+   "nombre": "Yunchaokete Bu",
+   "pais": "chn",
+   "ranking": 94
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235917": {
+  "id": 235917,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T00:00:00Z",
+  "j1": {
+   "id": 146,
+   "nombre": "Soonwoo Kwon",
+   "pais": "kor",
+   "ranking": 140
+  },
+  "j2": {
+   "id": 184,
+   "nombre": "Henrique Rocha",
+   "pais": "por",
+   "ranking": 116
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235918": {
+  "id": 235918,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T03:00:00Z",
+  "j1": {
+   "id": 618,
+   "nombre": "Aidan Mayo",
+   "pais": "usa",
+   "ranking": 227
+  },
+  "j2": {
+   "id": 522,
+   "nombre": "Benjamin Bonzi",
+   "pais": "fra",
+   "ranking": 93
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235919": {
+  "id": 235919,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T04:30:00Z",
+  "j1": {
+   "id": 21,
+   "nombre": "Ethan Quinn",
+   "pais": "usa",
+   "ranking": 67
+  },
+  "j2": {
+   "id": 14056,
+   "nombre": "Casey Hoole",
+   "pais": "aus",
+   "ranking": 554
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235920": {
+  "id": 235920,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T00:00:00Z",
+  "j1": {
+   "id": 397,
+   "nombre": "Toby Samuel",
+   "pais": "gbr",
+   "ranking": 89
+  },
+  "j2": {
+   "id": 219,
+   "nombre": "Stefano Travaglia",
+   "pais": "ita",
+   "ranking": 177
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235921": {
+  "id": 235921,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T04:30:00Z",
+  "j1": {
+   "id": 844,
+   "nombre": "Sho Shimabukuro",
+   "pais": "jpn",
+   "ranking": 126
+  },
+  "j2": {
+   "id": 447,
+   "nombre": "Nishesh Basavareddy",
+   "pais": "usa",
+   "ranking": 109
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235922": {
+  "id": 235922,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T01:30:00Z",
+  "j1": {
+   "id": 198,
+   "nombre": "Zachary Svajda",
+   "pais": "usa",
+   "ranking": 77
+  },
+  "j2": {
+   "id": 529,
+   "nombre": "Grigor Dimitrov",
+   "pais": "bul",
+   "ranking": 137
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235923": {
+  "id": 235923,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T03:00:00Z",
+  "j1": {
+   "id": 842,
+   "nombre": "Dane Sweeny",
+   "pais": "aus",
+   "ranking": 117
+  },
+  "j2": {
+   "id": 177,
+   "nombre": "Lloyd Harris",
+   "pais": "rsa",
+   "ranking": 105
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235924": {
+  "id": 235924,
+  "tour": "atp",
+  "torneo": "Brisbane",
+  "ronda": "ATP Brisbane - Semi-finals",
+  "rondaCod": "SF",
+  "superficie": "hard",
+  "clasificacion": true,
+  "genero": "men",
+  "horario": "2027-01-02T00:00:00Z",
+  "j1": {
+   "id": 164,
+   "nombre": "Marco Trungelliti",
+   "pais": "arg",
+   "ranking": 92
+  },
+  "j2": {
+   "id": 9149,
+   "nombre": "Max Purcell",
+   "pais": "aus",
+   "ranking": 501
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "tier": null,
+  "importante": false
+ },
+ "235929": {
+  "id": 235929,
+  "tour": "atp_doubles",
+  "torneo": "ATP Brisbane",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2027-01-03T00:00:00Z",
+  "j1": {
+   "id": 50046,
+   "nombre": "Collignon/ Faria",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "bel",
+    "por"
+   ]
+  },
+  "j2": {
+   "id": 50047,
+   "nombre": "Diaz Acosta/ Kubler",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "arg",
+    "aus"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "torneoClave": "atp|ATP Brisbane",
+  "tier": null,
+  "importante": false
+ },
+ "235930": {
+  "id": 235930,
+  "tour": "atp_doubles",
+  "torneo": "ATP Brisbane",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2027-01-03T00:00:00Z",
+  "j1": {
+   "id": 40553,
+   "nombre": "Arneodo/ Jebens",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "mon",
+    "ger"
+   ]
+  },
+  "j2": {
+   "id": 11964,
+   "nombre": "Behar/ Tirante",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "uru",
+    "arg"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "torneoClave": "atp|ATP Brisbane",
+  "tier": null,
+  "importante": false
+ },
+ "235931": {
+  "id": 235931,
+  "tour": "atp_doubles",
+  "torneo": "ATP Brisbane",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2027-01-03T00:00:00Z",
+  "j1": {
+   "id": 50048,
+   "nombre": "Balaji/ Melo",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "ind",
+    null
+   ]
+  },
+  "j2": {
+   "id": 10979,
+   "nombre": "Buse/ Trungelliti",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "per",
+    "arg"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "torneoClave": "atp|ATP Brisbane",
+  "tier": null,
+  "importante": false
+ },
+ "235932": {
+  "id": 235932,
+  "tour": "atp_doubles",
+  "torneo": "ATP Brisbane",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2027-01-03T00:00:00Z",
+  "j1": {
+   "id": 21982,
+   "nombre": "Borges/ Rinderknech",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "por",
+    "fra"
+   ]
+  },
+  "j2": {
+   "id": 50049,
+   "nombre": "De Minaur/ Hewitt",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "aus",
+    null
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "torneoClave": "atp|ATP Brisbane",
+  "tier": null,
+  "importante": false
+ },
+ "235933": {
+  "id": 235933,
+  "tour": "atp_doubles",
+  "torneo": "ATP Brisbane",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2027-01-03T00:00:00Z",
+  "j1": {
+   "id": 50050,
+   "nombre": "Baez/ Vallejo",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "arg",
+    null
+   ]
+  },
+  "j2": {
+   "id": 14238,
+   "nombre": "Purcell/ Thompson",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "aus",
+    null
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "torneoClave": "atp|ATP Brisbane",
+  "tier": null,
+  "importante": false
+ },
+ "235934": {
+  "id": 235934,
+  "tour": "atp_doubles",
+  "torneo": "ATP Brisbane",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2027-01-03T00:00:00Z",
+  "j1": {
+   "id": 50051,
+   "nombre": "Erler/ Venus",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "aut",
+    "nzl"
+   ]
+  },
+  "j2": {
+   "id": 14437,
+   "nombre": "Ho/ Kaliyanda Poonacha",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    null,
+    "ind"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "torneoClave": "atp|ATP Brisbane",
+  "tier": null,
+  "importante": false
+ },
+ "235935": {
+  "id": 235935,
+  "tour": "atp_doubles",
+  "torneo": "ATP Brisbane",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2027-01-03T00:00:00Z",
+  "j1": {
+   "id": 1770,
+   "nombre": "Machac/ Vocel",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "cze",
+    "cze"
+   ]
+  },
+  "j2": {
+   "id": 8769,
+   "nombre": "Quinn/ Tien",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "usa",
+    "usa"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "torneoClave": "atp|ATP Brisbane",
+  "tier": null,
+  "importante": false
+ },
+ "235936": {
+  "id": 235936,
+  "tour": "atp_doubles",
+  "torneo": "ATP Brisbane",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "men",
+  "horario": "2027-01-03T00:00:00Z",
+  "j1": {
+   "id": 4989,
+   "nombre": "Reynolds/ Watt",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "nzl",
+    "nzl"
+   ]
+  },
+  "j2": {
+   "id": 16922,
+   "nombre": "Arnaldi/ Nakashima",
+   "pais": null,
+   "ranking": null,
+   "paises": [
+    "ita",
+    "usa"
+   ]
+  },
+  "dobles": true,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.047Z",
+  "torneoClave": "atp|ATP Brisbane",
+  "tier": null,
+  "importante": false
+ },
+ "235941": {
+  "id": 235941,
+  "tour": "wta",
+  "torneo": "WTA United Cup",
+  "ronda": null,
+  "rondaCod": null,
+  "superficie": "hard",
+  "clasificacion": false,
+  "genero": "women",
+  "horario": "2027-01-02T06:30:00Z",
+  "j1": {
+   "id": 680,
+   "nombre": "Laura Samson",
+   "pais": "cze",
+   "ranking": 115
+  },
+  "j2": {
+   "id": 509,
+   "nombre": "Maria Sakkari",
+   "pais": "gre",
+   "ranking": 29
+  },
+  "dobles": false,
+  "estado": "programado",
+  "motivo": null,
+  "visto": "2027-01-01T14:30:56.185Z",
+  "torneoClave": "wta|WTA United Cup",
+  "tier": "united_cup",
   "importante": false
  },
  "null": {
