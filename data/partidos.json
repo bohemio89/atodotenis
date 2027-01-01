@@ -84,7 +84,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T03:30:59.669Z",
+  "visto": "2027-01-01T04:15:34.459Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false,
@@ -92,11 +92,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-01T03:30:32.524113Z",
-   "age_seconds": 26,
+   "accepted_at": "2027-01-01T04:15:05.196010Z",
+   "age_seconds": 28,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -105,33 +105,35 @@
    "games": [
     [
      6,
+     3,
      3
     ],
     [
      4,
-     3
+     6,
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "0",
-    "15"
+    "15",
+    "30"
    ],
-   "received_at": "2027-01-01T03:30:32.422465Z",
-   "sequence": 99,
+   "received_at": "2027-01-01T04:15:05.114907Z",
+   "sequence": 155,
    "server": 2,
    "sets": [
     1,
-    0
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2027-01-01T03:30:32.524110Z",
+   "timestamp": "2027-01-01T04:15:31.534975Z",
    "puntos": [
-    "0",
-    "15"
+    "15",
+    "30"
    ],
    "saca": 2
   },
@@ -1324,18 +1326,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T03:30:59.669Z",
+  "visto": "2027-01-01T04:15:34.460Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-01T03:30:36.886929Z",
-   "age_seconds": 21,
+   "accepted_at": "2027-01-01T04:14:44.123437Z",
+   "age_seconds": 49,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 20,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -1343,32 +1345,34 @@
    },
    "games": [
     [
+     6,
      3
     ],
     [
-     3
+     4,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "15",
-    "0"
+    "40",
+    "40"
    ],
-   "received_at": "2027-01-01T03:30:36.686443Z",
-   "sequence": 40,
+   "received_at": "2027-01-01T04:14:44.046908Z",
+   "sequence": 104,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2027-01-01T03:30:53.107593Z",
+   "timestamp": "2027-01-01T04:15:26.136801Z",
    "puntos": [
-    "15",
-    "0"
+    "40",
+    "40"
    ],
    "saca": 2
   },
@@ -1643,20 +1647,20 @@
    "ranking": 170
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T03:30:59.669Z",
+  "visto": "2027-01-01T04:15:34.790Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-01T03:30:35.223780Z",
-   "age_seconds": 23,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 14,
+   "accepted_at": "2027-01-01T04:09:08.643223Z",
+   "age_seconds": 386,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -1665,38 +1669,49 @@
    "games": [
     [
      7,
-     0
+     6
     ],
     [
      6,
-     0
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 386,
    "origin": "observed",
    "points": [
-    "30",
+    "0",
     "0"
    ],
-   "received_at": "2027-01-01T03:30:34.870775Z",
-   "sequence": 103,
+   "received_at": "2027-01-01T04:09:08.499024Z",
+   "sequence": 141,
    "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2027-01-01T03:30:51.656857Z",
+   "tiebreaks": [
+    {
+     "p1": 9,
+     "p2": 7
+    },
+    null
+   ],
+   "tiebreaks_source": [
+    "summary",
+    null
+   ],
+   "timestamp": "2027-01-01T04:09:08.643217Z",
    "puntos": [
-    "30",
+    "0",
     "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "235757": {
   "id": 235757,
@@ -1736,25 +1751,72 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "women",
-  "horario": "2027-01-01T03:45:00Z",
+  "horario": "2027-01-01T04:40:00Z",
   "j1": {
-   "id": 540,
-   "nombre": "Maria Timofeeva",
-   "pais": "uzb",
-   "ranking": 69
-  },
-  "j2": {
    "id": 147,
    "nombre": "Teodora Kostovic",
    "pais": "srb",
    "ranking": 141
   },
+  "j2": {
+   "id": 540,
+   "nombre": "Maria Timofeeva",
+   "pais": "uzb",
+   "ranking": 69
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T02:01:05.523Z",
+  "visto": "2027-01-01T04:15:34.460Z",
   "tier": "wta_500",
-  "importante": false
+  "importante": false,
+  "torneoId": "1227",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-01T04:15:12.738675Z",
+   "age_seconds": 20,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 9,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
+   "origin": "observed",
+   "points": [
+    "40",
+    "40"
+   ],
+   "received_at": "2027-01-01T04:15:12.538307Z",
+   "sequence": 8,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2027-01-01T04:15:29.303800Z",
+   "puntos": [
+    "40",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235759": {
   "id": 235759,
@@ -1765,25 +1827,72 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "women",
-  "horario": "2027-01-01T03:20:00Z",
+  "horario": "2027-01-01T03:50:00Z",
   "j1": {
-   "id": 49550,
-   "nombre": "M. Wan",
-   "pais": null,
-   "ranking": null
-  },
-  "j2": {
    "id": 969,
    "nombre": "Elizara Yaneva",
    "pais": "bul",
    "ranking": 130
   },
+  "j2": {
+   "id": 49550,
+   "nombre": "Mia Wan",
+   "pais": "aus",
+   "ranking": null
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T02:01:05.523Z",
+  "visto": "2027-01-01T04:15:34.460Z",
   "tier": "wta_500",
-  "importante": false
+  "importante": false,
+  "torneoId": "1227",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-01T04:15:10.683011Z",
+   "age_seconds": 22,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 9,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 6,
+   "origin": "observed",
+   "points": [
+    "AD",
+    "40"
+   ],
+   "received_at": "2027-01-01T04:15:10.574653Z",
+   "sequence": 49,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2027-01-01T04:15:27.035947Z",
+   "puntos": [
+    "AD",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235760": {
   "id": 235760,
@@ -1886,18 +1995,18 @@
    "ranking": 187
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T03:30:59.669Z",
+  "visto": "2027-01-01T04:15:34.622Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-01T03:30:58.323245Z",
-   "age_seconds": 0,
-   "changing_sources_count": 2,
+   "accepted_at": "2027-01-01T03:56:06.708187Z",
+   "age_seconds": 1167,
+   "changing_sources_count": 0,
    "corroborated": false,
    "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
@@ -1908,38 +2017,38 @@
    "games": [
     [
      6,
-     2
+     6
     ],
     [
      3,
-     0
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 1167,
    "origin": "observed",
    "points": [
-    "15",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2027-01-01T03:30:58.224038Z",
-   "sequence": 67,
-   "server": 2,
+   "received_at": "2027-01-01T03:56:06.675483Z",
+   "sequence": 107,
+   "server": 1,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2027-01-01T03:30:58.323242Z",
+   "timestamp": "2027-01-01T03:56:06.708182Z",
    "puntos": [
-    "15",
-    "40"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "null": {
   "id": null,
