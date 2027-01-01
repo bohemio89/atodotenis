@@ -263,7 +263,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T13:00:44.250Z",
+  "visto": "2027-01-01T13:45:31.885Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false,
@@ -271,11 +271,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-01T13:00:32.688887Z",
-   "age_seconds": 11,
+   "accepted_at": "2027-01-01T13:44:45.839308Z",
+   "age_seconds": 46,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "corroborated_age_seconds": 4,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -283,34 +283,38 @@
    },
    "games": [
     [
-     6
+     6,
+     6,
+     1
     ],
     [
-     6
+     7,
+     1,
+     0
     ]
    ],
-   "is_tiebreak": true,
-   "observed_age_seconds": 2,
+   "is_tiebreak": false,
+   "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
-    "5",
-    "3"
+    "0",
+    "0"
    ],
-   "received_at": "2027-01-01T13:00:32.643753Z",
-   "sequence": 85,
-   "server": 2,
+   "received_at": "2027-01-01T13:44:45.615874Z",
+   "sequence": 142,
+   "server": 1,
    "sets": [
-    0,
-    0
+    1,
+    1
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2027-01-01T13:00:32.688886Z",
+   "timestamp": "2027-01-01T13:44:45.839300Z",
    "puntos": [
-    "5",
-    "3"
+    "0",
+    "0"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
