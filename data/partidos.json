@@ -3835,7 +3835,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T07:01:01.632Z",
+  "visto": "2027-01-02T07:45:33.567Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
   "importante": false,
@@ -3843,11 +3843,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T06:57:25.186976Z",
-   "age_seconds": 214,
+   "accepted_at": "2027-01-02T07:45:18.925651Z",
+   "age_seconds": 13,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 10,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -3857,7 +3857,7 @@
     [
      6,
      4,
-     2
+     3
     ],
     [
      4,
@@ -3869,24 +3869,24 @@
    "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "40",
+    "15",
     "15"
    ],
-   "received_at": "2027-01-02T06:57:25.013047Z",
-   "sequence": 204,
-   "server": 2,
+   "received_at": "2027-01-02T07:45:18.850143Z",
+   "sequence": 212,
+   "server": 1,
    "sets": [
     1,
     1
    ],
    "sources_count": 2,
-   "stale": true,
-   "timestamp": "2027-01-02T07:00:57.684559Z",
+   "stale": false,
+   "timestamp": "2027-01-02T07:45:27.596328Z",
    "puntos": [
-    "40",
+    "15",
     "15"
    ],
-   "saca": 2
+   "saca": 1
   },
   "confirmado": false,
   "ganador": null
@@ -4402,7 +4402,7 @@
    "ranking": 153
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2027-01-02T07:01:01.632Z",
   "tier": "wta_500",
@@ -4586,7 +4586,7 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2027-01-02T06:55:00Z",
+  "horario": "2027-01-02T07:00:00Z",
   "j1": {
    "id": 140,
    "nombre": "Borna Gojo",
@@ -4602,18 +4602,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T07:01:01.632Z",
+  "visto": "2027-01-02T07:45:33.567Z",
   "tier": "atp_250",
   "importante": false,
   "torneoId": "1804",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T07:00:55.139245Z",
-   "age_seconds": 4,
-   "changing_sources_count": 2,
+   "accepted_at": "2027-01-02T07:44:51.840963Z",
+   "age_seconds": 40,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 6,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -4621,32 +4621,34 @@
    },
    "games": [
     [
-     1
+     4,
+     2
     ],
     [
-     0
+     6,
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 6,
    "origin": "observed",
    "points": [
     "0",
-    "30"
+    "0"
    ],
-   "received_at": "2027-01-02T07:00:54.794504Z",
-   "sequence": 8,
+   "received_at": "2027-01-02T07:44:51.366292Z",
+   "sequence": 76,
    "server": 2,
    "sets": [
     0,
-    0
+    1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2027-01-02T07:00:55.139238Z",
+   "timestamp": "2027-01-02T07:45:01.933361Z",
    "puntos": [
     "0",
-    "30"
+    "0"
    ],
    "saca": 2
   },
@@ -4914,7 +4916,7 @@
    "ranking": 552
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2027-01-02T07:01:01.632Z",
   "tier": "atp_250",
@@ -5065,31 +5067,80 @@
  "235921": {
   "id": 235921,
   "tour": "atp",
-  "torneo": "Brisbane",
+  "torneo": "ATP Brisbane",
   "ronda": "ATP Brisbane - Semi-finals",
   "rondaCod": "SF",
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2027-01-02T05:20:00Z",
+  "horario": "2027-01-02T07:05:00Z",
   "j1": {
-   "id": 844,
-   "nombre": "Sho Shimabukuro",
-   "pais": "jpn",
-   "ranking": 126
-  },
-  "j2": {
    "id": 447,
    "nombre": "Nishesh Basavareddy",
    "pais": "usa",
    "ranking": 109
   },
+  "j2": {
+   "id": 844,
+   "nombre": "Sho Shimabukuro",
+   "pais": "jpn",
+   "ranking": 126
+  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T03:15:28.844Z",
+  "visto": "2027-01-02T07:45:33.567Z",
   "tier": "atp_250",
-  "importante": false
+  "importante": false,
+  "torneoId": "1804",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-02T07:45:14.711705Z",
+   "age_seconds": 17,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     6,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "15",
+    "0"
+   ],
+   "received_at": "2027-01-02T07:45:14.501008Z",
+   "sequence": 63,
+   "server": 1,
+   "sets": [
+    1,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2027-01-02T07:45:24.203777Z",
+   "puntos": [
+    "15",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235922": {
   "id": 235922,
@@ -5672,7 +5723,7 @@
    "ranking": 115
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2027-01-02T07:01:01.632Z",
   "torneoClave": "wta|WTA United Cup",
