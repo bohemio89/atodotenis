@@ -545,9 +545,9 @@
    "ranking": 61
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-02T10:45:59.839Z",
+  "visto": "2027-01-02T11:30:37.758Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false,
@@ -556,8 +556,8 @@
   "resultado": null,
   "score": {
    "accepted_at": "2027-01-02T10:45:46.326639Z",
-   "age_seconds": 10,
-   "changing_sources_count": 3,
+   "age_seconds": 2691,
+   "changing_sources_count": 0,
    "corroborated": false,
    "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
@@ -576,7 +576,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 10,
+   "observed_age_seconds": 2691,
    "origin": "observed",
    "points": [
     "40",
@@ -589,7 +589,7 @@
     2,
     0
    ],
-   "sources_count": 1,
+   "sources_count": 0,
    "stale": false,
    "timestamp": "2027-01-02T10:45:46.326630Z",
    "puntos": [
@@ -598,8 +598,8 @@
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "235027": {
   "id": 235027,
@@ -800,7 +800,7 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2027-01-02T10:30:00Z",
+  "horario": "2027-01-02T11:10:00Z",
   "j1": {
    "id": 11,
    "nombre": "Ben Shelton",
@@ -814,12 +814,59 @@
    "ranking": 102
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T09:15:33.565Z",
+  "visto": "2027-01-02T11:30:37.709Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
-  "importante": false
+  "importante": false,
+  "torneoId": "8455",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-02T11:29:58.004662Z",
+   "age_seconds": 39,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 5,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     4
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 5,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2027-01-02T11:29:57.891215Z",
+   "sequence": 33,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2027-01-02T11:30:24.177181Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235147": {
   "id": 235147,
@@ -3935,7 +3982,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T10:45:59.839Z",
+  "visto": "2027-01-02T11:30:37.709Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
   "importante": false,
@@ -3944,10 +3991,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2027-01-02T08:00:21.726638Z",
-   "age_seconds": 9935,
+   "age_seconds": 12615,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 1548,
+   "corroborated_age_seconds": 4228,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -3966,7 +4013,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
     "40",
@@ -3981,7 +4028,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2027-01-02T10:45:51.882835Z",
+   "timestamp": "2027-01-02T11:30:35.257930Z",
    "puntos": [
     "40",
     "0"
