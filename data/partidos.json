@@ -341,7 +341,7 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "women",
-  "horario": "2027-01-01T23:30:00Z",
+  "horario": "2027-01-01T23:35:00Z",
   "j1": {
    "id": 854,
    "nombre": "Diane Parry",
@@ -355,12 +355,59 @@
    "ranking": 107
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T21:15:34.029Z",
+  "visto": "2027-01-02T00:00:58.354Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
-  "importante": false
+  "importante": false,
+  "torneoId": "8456",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-02T00:00:39.642681Z",
+   "age_seconds": 18,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 1,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "15",
+    "40"
+   ],
+   "received_at": "2027-01-02T00:00:39.517245Z",
+   "sequence": 32,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2027-01-02T00:00:39.642677Z",
+   "puntos": [
+    "15",
+    "40"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235024": {
   "id": 235024,
@@ -2751,9 +2798,9 @@
    "ranking": 826
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-01T23:30:37.438Z",
+  "visto": "2027-01-02T00:00:58.489Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
   "importante": false,
@@ -2761,11 +2808,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-01T23:30:22.480956Z",
-   "age_seconds": 14,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 3,
+   "accepted_at": "2027-01-01T23:32:08.665251Z",
+   "age_seconds": 1729,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -2774,7 +2821,7 @@
    "games": [
     [
      6,
-     5
+     6
     ],
     [
      3,
@@ -2782,30 +2829,30 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 1729,
    "origin": "observed",
    "points": [
-    "40",
+    "0",
     "0"
    ],
-   "received_at": "2027-01-01T23:30:22.211102Z",
-   "sequence": 138,
-   "server": 1,
+   "received_at": "2027-01-01T23:32:08.218908Z",
+   "sequence": 139,
+   "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2027-01-01T23:30:31.278739Z",
+   "timestamp": "2027-01-01T23:32:08.665245Z",
    "puntos": [
-    "40",
+    "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "235872": {
   "id": 235872,
@@ -2911,7 +2958,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T23:30:37.438Z",
+  "visto": "2027-01-02T00:00:58.354Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
   "importante": false,
@@ -2919,11 +2966,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-01T23:29:56.864779Z",
-   "age_seconds": 40,
+   "accepted_at": "2027-01-02T00:00:48.823248Z",
+   "age_seconds": 9,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 10,
+   "corroborated_age_seconds": 7,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -2931,32 +2978,32 @@
    },
    "games": [
     [
-     0
+     2
     ],
     [
-     0
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
-    "15",
-    "15"
+    "0",
+    "40"
    ],
-   "received_at": "2027-01-01T23:29:56.501374Z",
-   "sequence": 4,
+   "received_at": "2027-01-02T00:00:48.419500Z",
+   "sequence": 47,
    "server": 1,
    "sets": [
     0,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2027-01-01T23:30:30.442430Z",
+   "timestamp": "2027-01-02T00:00:57.248087Z",
    "puntos": [
-    "15",
-    "15"
+    "0",
+    "40"
    ],
    "saca": 1
   },
@@ -2972,7 +3019,7 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "women",
-  "horario": "2027-01-01T23:30:00Z",
+  "horario": "2027-01-01T23:40:00Z",
   "j1": {
    "id": 646,
    "nombre": "Julia Grabher",
@@ -2986,12 +3033,59 @@
    "ranking": 211
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T21:15:34.029Z",
+  "visto": "2027-01-02T00:00:58.354Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
-  "importante": false
+  "importante": false,
+  "torneoId": "1230",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-02T00:00:42.055687Z",
+   "age_seconds": 16,
+   "changing_sources_count": 2,
+   "corroborated": true,
+   "corroborated_age_seconds": 15,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     3
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 8,
+   "origin": "observed",
+   "points": [
+    "40",
+    "AD"
+   ],
+   "received_at": "2027-01-02T00:00:41.852792Z",
+   "sequence": 31,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2027-01-02T00:00:50.242599Z",
+   "puntos": [
+    "40",
+    "AD"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235875": {
   "id": 235875,
@@ -3002,7 +3096,7 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "women",
-  "horario": "2027-01-01T23:30:00Z",
+  "horario": "2027-01-01T23:35:00Z",
   "j1": {
    "id": 271,
    "nombre": "Elizabeth Mandlik",
@@ -3016,12 +3110,59 @@
    "ranking": 148
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T21:15:34.029Z",
+  "visto": "2027-01-02T00:00:58.354Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
-  "importante": false
+  "importante": false,
+  "torneoId": "1230",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-02T00:00:58.139399Z",
+   "age_seconds": 0,
+   "changing_sources_count": 1,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 0,
+   "origin": "observed",
+   "points": [
+    "30",
+    "40"
+   ],
+   "received_at": "2027-01-02T00:00:57.991642Z",
+   "sequence": 41,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2027-01-02T00:00:58.139397Z",
+   "puntos": [
+    "30",
+    "40"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235878": {
   "id": 235878,
