@@ -670,7 +670,7 @@
   "superficie": "hard",
   "clasificacion": false,
   "genero": "men",
-  "horario": "2027-01-02T08:00:00Z",
+  "horario": "2027-01-02T08:10:00Z",
   "j1": {
    "id": 22,
    "nombre": "Jiri Lehecka",
@@ -684,12 +684,59 @@
    "ranking": 36
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T03:15:28.844Z",
+  "visto": "2027-01-02T08:30:57.082Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
-  "importante": false
+  "importante": false,
+  "torneoId": "8455",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-02T08:30:51.558512Z",
+   "age_seconds": 4,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 2,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 2,
+   "origin": "observed",
+   "points": [
+    "0",
+    "15"
+   ],
+   "received_at": "2027-01-02T08:30:51.186961Z",
+   "sequence": 36,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2027-01-02T08:30:51.558506Z",
+   "puntos": [
+    "0",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235030": {
   "id": 235030,
@@ -3835,7 +3882,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T07:45:33.567Z",
+  "visto": "2027-01-02T08:30:57.082Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
   "importante": false,
@@ -3843,11 +3890,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T07:45:18.925651Z",
-   "age_seconds": 13,
-   "changing_sources_count": 1,
+   "accepted_at": "2027-01-02T08:00:21.726638Z",
+   "age_seconds": 1834,
+   "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 848,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -3857,36 +3904,36 @@
     [
      6,
      4,
-     3
+     5
     ],
     [
      4,
      6,
-     4
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
-    "15",
-    "15"
+    "40",
+    "0"
    ],
-   "received_at": "2027-01-02T07:45:18.850143Z",
-   "sequence": 212,
-   "server": 1,
+   "received_at": "2027-01-02T08:00:21.220664Z",
+   "sequence": 233,
+   "server": 2,
    "sets": [
     1,
     1
    ],
-   "sources_count": 2,
-   "stale": false,
-   "timestamp": "2027-01-02T07:45:27.596328Z",
+   "sources_count": 1,
+   "stale": true,
+   "timestamp": "2027-01-02T08:30:54.035063Z",
    "puntos": [
-    "15",
-    "15"
+    "40",
+    "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -4462,13 +4509,13 @@
  "235913": {
   "id": 235913,
   "tour": "atp",
-  "torneo": "Brisbane",
+  "torneo": "ATP Brisbane",
   "ronda": "ATP Brisbane - Semi-finals",
   "rondaCod": "SF",
   "superficie": "hard",
   "clasificacion": true,
   "genero": "men",
-  "horario": "2027-01-02T05:00:00Z",
+  "horario": "2027-01-02T08:00:00Z",
   "j1": {
    "id": 201,
    "nombre": "Titouan Droguet",
@@ -4479,14 +4526,61 @@
    "id": 655,
    "nombre": "Philip Sekulic",
    "pais": "aus",
-   "ranking": 332
+   "ranking": 329
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T03:15:28.844Z",
+  "visto": "2027-01-02T08:30:57.082Z",
   "tier": "atp_250",
-  "importante": false
+  "importante": false,
+  "torneoId": "1804",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-02T08:30:40.391480Z",
+   "age_seconds": 16,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 6,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     5
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 6,
+   "origin": "observed",
+   "points": [
+    "30",
+    "15"
+   ],
+   "received_at": "2027-01-02T08:30:39.701585Z",
+   "sequence": 48,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2027-01-02T08:30:40.391470Z",
+   "puntos": [
+    "30",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235914": {
   "id": 235914,
@@ -4600,7 +4694,7 @@
    "ranking": 97
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "por_confirmar",
   "motivo": null,
   "visto": "2027-01-02T07:45:33.567Z",
   "tier": "atp_250",
@@ -5087,20 +5181,20 @@
    "ranking": 126
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-02T07:45:33.567Z",
+  "visto": "2027-01-02T08:30:57.304Z",
   "tier": "atp_250",
   "importante": false,
   "torneoId": "1804",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T07:45:14.711705Z",
-   "age_seconds": 17,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "accepted_at": "2027-01-02T08:27:30.538517Z",
+   "age_seconds": 206,
+   "changing_sources_count": 2,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -5109,38 +5203,38 @@
    "games": [
     [
      6,
-     0
+     6
     ],
     [
      3,
-     1
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 206,
    "origin": "observed",
    "points": [
-    "15",
+    "0",
     "0"
    ],
-   "received_at": "2027-01-02T07:45:14.501008Z",
-   "sequence": 63,
-   "server": 1,
+   "received_at": "2027-01-02T08:27:30.490705Z",
+   "sequence": 145,
+   "server": 2,
    "sets": [
-    1,
+    2,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2027-01-02T07:45:24.203777Z",
+   "timestamp": "2027-01-02T08:27:30.538511Z",
    "puntos": [
-    "15",
+    "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "235922": {
   "id": 235922,
