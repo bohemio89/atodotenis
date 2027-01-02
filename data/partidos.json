@@ -357,7 +357,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T00:45:29.145Z",
+  "visto": "2027-01-02T01:15:31.447Z",
   "torneoClave": "wta|WTA United Cup",
   "tier": "united_cup",
   "importante": false,
@@ -365,11 +365,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T00:44:05.312523Z",
-   "age_seconds": 83,
-   "changing_sources_count": 2,
+   "accepted_at": "2027-01-02T01:15:25.908562Z",
+   "age_seconds": 3,
+   "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -378,22 +378,22 @@
    "games": [
     [
      5,
-     0
+     3
     ],
     [
      7,
-     1
+     4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 1,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2027-01-02T00:44:05.100796Z",
-   "sequence": 80,
+   "received_at": "2027-01-02T01:15:25.769808Z",
+   "sequence": 121,
    "server": 1,
    "sets": [
     0,
@@ -401,7 +401,7 @@
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2027-01-02T00:45:20.219850Z",
+   "timestamp": "2027-01-02T01:15:25.908560Z",
    "puntos": [
     "0",
     "0"
@@ -2364,18 +2364,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T00:45:29.146Z",
+  "visto": "2027-01-02T01:15:31.447Z",
   "tier": "wta_500",
   "importante": false,
   "torneoId": "1227",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T00:44:56.792425Z",
-   "age_seconds": 32,
+   "accepted_at": "2027-01-02T01:14:57.388876Z",
+   "age_seconds": 31,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 8,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -2383,31 +2383,33 @@
    },
    "games": [
     [
-     5
+     6,
+     2
     ],
     [
-     1
+     2,
+     2
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 5,
    "origin": "observed",
    "points": [
-    "15",
+    "40",
     "15"
    ],
-   "received_at": "2027-01-02T00:44:56.437051Z",
-   "sequence": 50,
+   "received_at": "2027-01-02T01:14:57.136945Z",
+   "sequence": 91,
    "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2027-01-02T00:45:21.289896Z",
+   "timestamp": "2027-01-02T01:15:23.252565Z",
    "puntos": [
-    "15",
+    "40",
     "15"
    ],
    "saca": 2
@@ -3005,9 +3007,9 @@
    "ranking": 160
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-02T00:45:29.145Z",
+  "visto": "2027-01-02T01:15:31.856Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
   "importante": false,
@@ -3015,9 +3017,9 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T00:45:22.791319Z",
-   "age_seconds": 6,
-   "changing_sources_count": 1,
+   "accepted_at": "2027-01-02T00:59:21.591616Z",
+   "age_seconds": 970,
+   "changing_sources_count": 0,
    "corroborated": false,
    "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
@@ -3028,38 +3030,38 @@
    "games": [
     [
      2,
-     3
+     4
     ],
     [
      6,
-     5
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 970,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2027-01-02T00:45:22.682629Z",
-   "sequence": 103,
+   "received_at": "2027-01-02T00:59:21.269718Z",
+   "sequence": 121,
    "server": 1,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 3,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2027-01-02T00:45:22.791314Z",
+   "timestamp": "2027-01-02T00:59:21.591612Z",
    "puntos": [
     "0",
     "0"
    ],
    "saca": 1
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "235874": {
   "id": 235874,
@@ -3084,9 +3086,9 @@
    "ranking": 211
   },
   "dobles": false,
-  "estado": "en_vivo",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-02T00:45:29.145Z",
+  "visto": "2027-01-02T01:15:31.601Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
   "importante": false,
@@ -3094,11 +3096,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T00:44:41.870868Z",
-   "age_seconds": 47,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 2,
+   "accepted_at": "2027-01-02T00:52:25.778182Z",
+   "age_seconds": 1385,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -3111,34 +3113,34 @@
     ],
     [
      6,
-     5
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 2,
+   "observed_age_seconds": 1385,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2027-01-02T00:44:41.718812Z",
-   "sequence": 98,
-   "server": 1,
+   "received_at": "2027-01-02T00:52:25.395325Z",
+   "sequence": 106,
+   "server": 2,
    "sets": [
     0,
-    1
+    2
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2027-01-02T00:45:23.407928Z",
+   "timestamp": "2027-01-02T00:52:25.778176Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 2
  },
  "235875": {
   "id": 235875,
@@ -3165,7 +3167,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T00:45:29.145Z",
+  "visto": "2027-01-02T01:15:31.447Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
   "importante": false,
@@ -3173,11 +3175,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T00:45:28.567594Z",
-   "age_seconds": 0,
+   "accepted_at": "2027-01-02T01:15:10.252094Z",
+   "age_seconds": 18,
    "changing_sources_count": 1,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -3186,35 +3188,35 @@
    "games": [
     [
      7,
-     0
+     4
     ],
     [
      6,
-     0
+     3
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 2,
    "origin": "observed",
    "points": [
     "40",
-    "40"
+    "30"
    ],
-   "received_at": "2027-01-02T00:45:28.296495Z",
-   "sequence": 97,
-   "server": 1,
+   "received_at": "2027-01-02T01:15:09.470258Z",
+   "sequence": 145,
+   "server": 2,
    "sets": [
     1,
     0
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "stale": false,
-   "timestamp": "2027-01-02T00:45:28.567586Z",
+   "timestamp": "2027-01-02T01:15:26.598204Z",
    "puntos": [
     "40",
-    "40"
+    "30"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -3244,7 +3246,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T00:45:29.146Z",
+  "visto": "2027-01-02T01:15:31.447Z",
   "torneoClave": "wta|WTA Brisbane",
   "tier": "wta_500",
   "importante": false,
@@ -3252,11 +3254,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T00:45:24.176107Z",
-   "age_seconds": 4,
+   "accepted_at": "2027-01-02T01:15:23.266504Z",
+   "age_seconds": 5,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 0,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -3264,34 +3266,36 @@
    },
    "games": [
     [
-     5
+     7,
+     2
     ],
     [
-     5
+     5,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 0,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "15",
+    "0",
     "0"
    ],
-   "received_at": "2027-01-02T00:45:24.074491Z",
-   "sequence": 57,
-   "server": 1,
+   "received_at": "2027-01-02T01:15:22.926987Z",
+   "sequence": 101,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2027-01-02T00:45:24.176103Z",
+   "timestamp": "2027-01-02T01:15:23.266500Z",
    "puntos": [
-    "15",
+    "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -3335,7 +3339,7 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "women",
-  "horario": "2027-01-02T01:00:00Z",
+  "horario": "2027-01-02T01:15:00Z",
   "j1": {
    "id": 280,
    "nombre": "Caroline Dolehide",
@@ -3345,15 +3349,63 @@
   "j2": {
    "id": 714,
    "nombre": "Ayla Aksu",
-   "pais": "tur"
+   "pais": "tur",
+   "ranking": 158
   },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T21:15:34.029Z",
+  "visto": "2027-01-02T01:15:31.447Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
-  "importante": false
+  "importante": false,
+  "torneoId": "1230",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-02T01:15:02.908677Z",
+   "age_seconds": 26,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 1,
+   "origin": "observed",
+   "points": [
+    "40",
+    "15"
+   ],
+   "received_at": "2027-01-02T01:15:02.440716Z",
+   "sequence": 11,
+   "server": 1,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 3,
+   "stale": false,
+   "timestamp": "2027-01-02T01:15:27.820427Z",
+   "puntos": [
+    "40",
+    "15"
+   ],
+   "saca": 1
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235882": {
   "id": 235882,
@@ -3394,26 +3446,73 @@
   "superficie": "hard",
   "clasificacion": true,
   "genero": "women",
-  "horario": "2027-01-02T01:00:00Z",
+  "horario": "2027-01-02T01:05:00Z",
   "j1": {
+   "id": 690,
+   "nombre": "Monique Barry",
+   "pais": "nzl",
+   "ranking": 799
+  },
+  "j2": {
    "id": 728,
    "nombre": "Oksana Selekhmeteva",
    "pais": "esp",
    "ranking": 123
   },
-  "j2": {
-   "id": 690,
-   "nombre": "M. Barry",
-   "pais": "nzl",
-   "ranking": null
-  },
   "dobles": false,
-  "estado": "programado",
+  "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-01T21:15:34.029Z",
+  "visto": "2027-01-02T01:15:31.447Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
-  "importante": false
+  "importante": false,
+  "torneoId": "1230",
+  "cubierto": false,
+  "resultado": null,
+  "score": {
+   "accepted_at": "2027-01-02T01:14:17.211344Z",
+   "age_seconds": 71,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 7,
+   "deciding_match_tiebreak_next": false,
+   "deciding_set": {
+    "basis": "default",
+    "rule": "full_set"
+   },
+   "games": [
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "is_tiebreak": false,
+   "observed_age_seconds": 3,
+   "origin": "observed",
+   "points": [
+    "0",
+    "0"
+   ],
+   "received_at": "2027-01-02T01:14:16.327947Z",
+   "sequence": 23,
+   "server": 2,
+   "sets": [
+    0,
+    0
+   ],
+   "sources_count": 2,
+   "stale": false,
+   "timestamp": "2027-01-02T01:15:25.878250Z",
+   "puntos": [
+    "0",
+    "0"
+   ],
+   "saca": 2
+  },
+  "confirmado": false,
+  "ganador": null
  },
  "235884": {
   "id": 235884,
@@ -4035,18 +4134,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T00:45:29.145Z",
+  "visto": "2027-01-02T01:15:31.447Z",
   "tier": "atp_250",
   "importante": false,
   "torneoId": "1804",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T00:43:45.959551Z",
-   "age_seconds": 103,
+   "accepted_at": "2027-01-02T01:14:53.111254Z",
+   "age_seconds": 35,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "corroborated_age_seconds": 1,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -4054,34 +4153,36 @@
    },
    "games": [
     [
-     5
+     6,
+     0
     ],
     [
+     4,
      4
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
     "0",
     "0"
    ],
-   "received_at": "2027-01-02T00:43:45.726639Z",
-   "sequence": 54,
-   "server": 1,
+   "received_at": "2027-01-02T01:14:52.655044Z",
+   "sequence": 95,
+   "server": 2,
    "sets": [
-    0,
+    1,
     0
    ],
-   "sources_count": 1,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2027-01-02T00:43:58.221710Z",
+   "timestamp": "2027-01-02T01:15:28.883963Z",
    "puntos": [
     "0",
     "0"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -4169,18 +4270,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T00:45:29.146Z",
+  "visto": "2027-01-02T01:15:31.447Z",
   "tier": "atp_250",
   "importante": false,
   "torneoId": "1804",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T00:45:04.463203Z",
-   "age_seconds": 24,
+   "accepted_at": "2027-01-02T01:15:22.594912Z",
+   "age_seconds": 6,
    "changing_sources_count": 2,
    "corroborated": true,
-   "corroborated_age_seconds": 7,
+   "corroborated_age_seconds": 3,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -4189,35 +4290,35 @@
    "games": [
     [
      6,
-     1
+     3
     ],
     [
      0,
-     1
+     6
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 7,
+   "observed_age_seconds": 3,
    "origin": "observed",
    "points": [
-    "0",
-    "40"
+    "30",
+    "15"
    ],
-   "received_at": "2027-01-02T00:45:04.301346Z",
-   "sequence": 55,
-   "server": 1,
+   "received_at": "2027-01-02T01:15:22.055809Z",
+   "sequence": 102,
+   "server": 2,
    "sets": [
     1,
-    0
+    1
    ],
    "sources_count": 3,
    "stale": false,
-   "timestamp": "2027-01-02T00:45:20.216511Z",
+   "timestamp": "2027-01-02T01:15:22.594909Z",
    "puntos": [
-    "0",
-    "40"
+    "30",
+    "15"
    ],
-   "saca": 1
+   "saca": 2
   },
   "confirmado": false,
   "ganador": null
@@ -4334,18 +4435,18 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T00:45:29.146Z",
+  "visto": "2027-01-02T01:15:31.447Z",
   "tier": "atp_250",
   "importante": false,
   "torneoId": "1804",
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T00:45:10.297845Z",
-   "age_seconds": 18,
+   "accepted_at": "2027-01-02T01:14:37.687410Z",
+   "age_seconds": 51,
    "changing_sources_count": 1,
    "corroborated": true,
-   "corroborated_age_seconds": 1,
+   "corroborated_age_seconds": 7,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -4353,32 +4454,34 @@
    },
    "games": [
     [
-     4
+     7,
+     0
     ],
     [
-     4
+     6,
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 1,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2027-01-02T00:45:09.952185Z",
-   "sequence": 52,
+   "received_at": "2027-01-02T01:14:37.321387Z",
+   "sequence": 86,
    "server": 1,
    "sets": [
-    0,
+    1,
     0
    ],
    "sources_count": 2,
    "stale": false,
-   "timestamp": "2027-01-02T00:45:20.734578Z",
+   "timestamp": "2027-01-02T01:15:28.832389Z",
    "puntos": [
-    "30",
-    "40"
+    "0",
+    "0"
    ],
    "saca": 1
   },
