@@ -733,9 +733,9 @@
    "ranking": 36
   },
   "dobles": false,
-  "estado": "por_confirmar",
+  "estado": "finalizado",
   "motivo": null,
-  "visto": "2027-01-02T10:00:41.627Z",
+  "visto": "2027-01-02T13:31:04.250Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false,
@@ -743,11 +743,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T10:00:08.457825Z",
-   "age_seconds": 33,
-   "changing_sources_count": 1,
-   "corroborated": true,
-   "corroborated_age_seconds": 6,
+   "accepted_at": "2027-01-02T10:22:16.689249Z",
+   "age_seconds": 11327,
+   "changing_sources_count": 0,
+   "corroborated": false,
+   "corroborated_age_seconds": null,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -757,39 +757,52 @@
     [
      7,
      4,
-     1
+     6
     ],
     [
      6,
      6,
-     0
+     1
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 6,
+   "observed_age_seconds": 11281,
    "origin": "observed",
    "points": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
-   "received_at": "2027-01-02T10:00:07.335130Z",
-   "sequence": 157,
+   "received_at": "2027-01-02T10:22:16.468332Z",
+   "sequence": 189,
    "server": 2,
    "sets": [
-    1,
+    2,
     1
    ],
-   "sources_count": 2,
+   "sources_count": 0,
    "stale": false,
-   "timestamp": "2027-01-02T10:00:27.395730Z",
+   "tiebreaks": [
+    {
+     "p1": 7,
+     "p2": 4
+    },
+    null,
+    null
+   ],
+   "tiebreaks_source": [
+    "summary",
+    null,
+    null
+   ],
+   "timestamp": "2027-01-02T10:23:02.500847Z",
    "puntos": [
-    "AD",
-    "40"
+    "0",
+    "0"
    ],
    "saca": 2
   },
-  "confirmado": false,
-  "ganador": null
+  "confirmado": true,
+  "ganador": 1
  },
  "235030": {
   "id": 235030,
@@ -816,7 +829,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T12:45:49.726Z",
+  "visto": "2027-01-02T13:31:03.917Z",
   "torneoClave": "atp|ATP United Cup",
   "tier": "united_cup",
   "importante": false,
@@ -824,11 +837,11 @@
   "cubierto": false,
   "resultado": null,
   "score": {
-   "accepted_at": "2027-01-02T12:45:43.333130Z",
-   "age_seconds": 5,
-   "changing_sources_count": 2,
-   "corroborated": false,
-   "corroborated_age_seconds": null,
+   "accepted_at": "2027-01-02T13:31:00.352760Z",
+   "age_seconds": 3,
+   "changing_sources_count": 1,
+   "corroborated": true,
+   "corroborated_age_seconds": 0,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -837,32 +850,34 @@
    "games": [
     [
      6,
-     6
+     6,
+     5
     ],
     [
      3,
-     7
+     7,
+     5
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 5,
+   "observed_age_seconds": 0,
    "origin": "observed",
    "points": [
-    "15",
+    "0",
     "0"
    ],
-   "received_at": "2027-01-02T12:45:43.139903Z",
-   "sequence": 128,
+   "received_at": "2027-01-02T13:30:59.836547Z",
+   "sequence": 188,
    "server": 1,
    "sets": [
     1,
     1
    ],
-   "sources_count": 3,
+   "sources_count": 2,
    "stale": false,
-   "timestamp": "2027-01-02T12:45:43.333127Z",
+   "timestamp": "2027-01-02T13:31:00.352754Z",
    "puntos": [
-    "15",
+    "0",
     "0"
    ],
    "saca": 1
@@ -3984,7 +3999,7 @@
   "dobles": false,
   "estado": "en_vivo",
   "motivo": null,
-  "visto": "2027-01-02T12:45:49.726Z",
+  "visto": "2027-01-02T13:31:03.917Z",
   "torneoClave": "wta|WTA Auckland",
   "tier": "wta_250",
   "importante": false,
@@ -3993,10 +4008,10 @@
   "resultado": null,
   "score": {
    "accepted_at": "2027-01-02T08:00:21.726638Z",
-   "age_seconds": 17127,
+   "age_seconds": 19842,
    "changing_sources_count": 0,
    "corroborated": true,
-   "corroborated_age_seconds": 579,
+   "corroborated_age_seconds": 1764,
    "deciding_match_tiebreak_next": false,
    "deciding_set": {
     "basis": "default",
@@ -4015,7 +4030,7 @@
     ]
    ],
    "is_tiebreak": false,
-   "observed_age_seconds": 3,
+   "observed_age_seconds": 4,
    "origin": "observed",
    "points": [
     "40",
@@ -4030,7 +4045,7 @@
    ],
    "sources_count": 1,
    "stale": true,
-   "timestamp": "2027-01-02T12:45:45.967815Z",
+   "timestamp": "2027-01-02T13:30:59.704665Z",
    "puntos": [
     "40",
     "0"
